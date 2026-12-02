@@ -1,353 +1,354 @@
 window.BRIEFING = {
-  "generatedAtPT": "Nov 30, 2026 · 2:36 AM PT",
-  "tradingDate": "Mon Nov 30",
+  "generatedAtPT": "Dec 2, 2026 · 3:19 AM PT",
+  "tradingDate": "Wed Dec 2",
   "futures": [
     {
       "label": "VIX",
-      "value": "23.41",
-      "chg": "-1.68%"
+      "value": "19.70",
+      "chg": "+2.28%"
     },
     {
       "label": "US 10Y",
-      "value": "4.926%",
-      "chg": "-0.1621%"
+      "value": "5.056%",
+      "chg": "+0.0396%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "84.10",
-      "chg": "+1.23%"
+      "value": "87.65",
+      "chg": "+1.44%"
     },
     {
       "label": "GOLD",
-      "value": "3,654.20",
-      "chg": "+0.40%"
+      "value": "3,639.70",
+      "chg": "+0.69%"
     },
     {
       "label": "DXY",
-      "value": "104.327",
-      "chg": "+0.30%"
+      "value": "104.742",
+      "chg": "+0.02%"
     },
     {
       "label": "BITCOIN",
-      "value": "59,604.40",
-      "chg": "-0.99%"
+      "value": "59,676.76",
+      "chg": "-1.33%"
     }
   ],
   "movers": [
     {
-      "ticker": "LAES",
-      "price": "2.29",
-      "chg": "+66.79%",
-      "volume": "7,790,202",
-      "catalyst": "Sealsq ordinary shares approved for trading on Euronext Growth Paris",
+      "ticker": "VGAS",
+      "price": "2.52",
+      "chg": "+152.30%",
+      "volume": "4,582,745",
+      "catalyst": "Verde Clean Fuels announces special dividend of 54c per share",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/sealsq-ordinary-shares-approved-for-trading-on-euronext-growth-paris-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/verde-clean-fuels-announces-special-dividend-of-54c-per-share-thefly-news",
       "spark": [
-        0.96,
-        1.02,
+        0.99,
         0.97,
-        1.07,
-        1.37
+        0.97,
+        1.0,
+        1.0
       ]
     },
     {
-      "ticker": "MNDR",
-      "price": "1.48",
-      "chg": "+60.59%",
-      "volume": "6,902,088",
-      "catalyst": "Mobile-health Network Solutions Launches MaNaDr Health Operating Ecosystem Connecting AI-Powered Virtual and In-Person Care",
-      "source": "newsfilecorp.com",
-      "url": "https://www.newsfilecorp.com/release/321779/Mobilehealth-Network-Solutions-Launches-MaNaDr-Health-Operating-Ecosystem-Connecting-AIPowered-Virtual-and-InPerson-Care",
-      "spark": [
-        0.95,
-        1.02,
-        0.63,
-        0.5,
-        0.92
-      ]
-    },
-    {
-      "ticker": "SLGL",
-      "price": "82.00",
-      "chg": "+49.69%",
-      "volume": "8,599",
-      "catalyst": "Sol-Gel Technologies reports Q3 EPS ($2.13), consensus ($2.07)",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/sol-gel-technologies-reports-q3-eps-2-13-consensus-2-07-thefly-news",
-      "spark": [
-        55.17,
-        53.57,
-        56.0,
-        57.3,
-        54.78
-      ]
-    },
-    {
-      "ticker": "VESI",
-      "price": "1.12",
-      "chg": "+46.71%",
-      "volume": "3,490,625",
-      "catalyst": "Vesicor Therapeutics Holdings Inc. Targets Initiation of Human Clinical Trials in Late 2027 for VES991, a Potential First-in-Class Oral RNA ",
+      "ticker": "BYAH",
+      "price": "2.19",
+      "chg": "+82.50%",
+      "volume": "7,820,579",
+      "catalyst": "PHH, BYAH Deadline: PHH, BYAH Investors with Losses in Excess of $100K Have Opportunity to Lead Park Ha Biological Technology Co., Ltd. Secu",
       "source": "prnewswire.com",
-      "url": "https://www.prnewswire.com/news-releases/vesicor-therapeutics-holdings-inc-targets-initiation-of-human-clinical-trials-in-late-2027-for-ves991-a-potential-first-in-class-oral-rna-therapeutic-for-glioblastoma-302950195.html",
+      "url": "https://www.prnewswire.com/news-releases/phh-byah-deadline-phh-byah-investors-with-losses-in-excess-of-100k-have-opportunity-to-lead-park-ha-biological-technology-co-ltd-securities-lawsuit-302885065.html",
       "spark": [
+        0.8,
+        1.16,
+        1.18,
+        1.18,
+        1.2
+      ]
+    },
+    {
+      "ticker": "WHLR",
+      "price": "1.26",
+      "chg": "+80.03%",
+      "volume": "6,822,460",
+      "catalyst": "Wheeler REIT trading halted, news pending",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/wheeler-reit-trading-halted-news-pending-thefly-news",
+      "spark": [
+        1.3,
+        1.63,
+        1.61,
+        1.24,
+        0.7
+      ]
+    },
+    {
+      "ticker": "JEM",
+      "price": "23.90",
+      "chg": "+70.35%",
+      "volume": "2,268,581",
+      "catalyst": "707 Cayman Holdings trading resumes",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/707-cayman-holdings-trading-resumes-thefly-news",
+      "spark": [
+        2.72,
+        2.79,
+        3.2,
         1.85,
-        1.5,
-        0.98,
-        0.74,
-        0.76
+        14.03
       ]
     },
     {
-      "ticker": "LGHL",
-      "price": "1.16",
-      "chg": "+34.88%",
-      "volume": "3,322,068",
-      "catalyst": "Lion Group announces reallocation of part of its digital-asset treasury",
+      "ticker": "GTLB",
+      "price": "60.33",
+      "chg": "+26.82%",
+      "volume": "61,088",
+      "catalyst": "GitLab up 15% at $54.90 after Q3 earnings beat and guidance raise",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/lion-group-announces-reallocation-of-part-of-its-digital-asset-treasury-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/gitlab-up-15-at-54-90-after-q3-earnings-beat-and-guidance-raise-thefly-news",
       "spark": [
-        0.71,
-        0.65,
-        0.92,
-        0.95,
-        0.86
+        44.96,
+        45.17,
+        45.57,
+        46.22,
+        47.57
       ]
     },
     {
-      "ticker": "BGL",
-      "price": "0.12",
-      "chg": "+31.06%",
-      "volume": "24,000,541",
-      "catalyst": "Blue Gold sign Memorandum of Understanding with Current Technology",
+      "ticker": "SDOT",
+      "price": "4.32",
+      "chg": "+23.78%",
+      "volume": "2,828,353",
+      "catalyst": "Sadot Group Inc trading resumes",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/blue-gold-sign-memorandum-of-understanding-with-current-technology-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/sadot-group-inc-trading-resumes-thefly-news-16",
       "spark": [
-        0.07,
-        0.08,
-        0.09,
-        0.09,
-        0.09
+        3.09,
+        2.9,
+        2.92,
+        2.79,
+        3.49
       ]
     },
     {
-      "ticker": "DOGZ",
-      "price": "0.45",
-      "chg": "+28.55%",
-      "volume": "3,797,794",
-      "catalyst": "Dogness Showcases New AI-Powered Pet Products at CIPS 2026, Highlighting Global Market Expansion",
-      "source": "prnewswire.com",
-      "url": "https://www.prnewswire.com/news-releases/dogness-showcases-new-ai-powered-pet-products-at-cips-2026-highlighting-global-market-expansion-302951718.html",
+      "ticker": "ZNB",
+      "price": "0.27",
+      "chg": "+22.88%",
+      "volume": "9,977,607",
+      "catalyst": "Zeta Network Group files to sell $5M of units on a best-efforts basis",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/zeta-network-group-files-to-sell-5m-of-units-on-a-best-efforts-basis-thefly-news",
       "spark": [
-        0.21,
+        0.28,
+        0.29,
         0.24,
-        0.23,
-        0.23,
-        0.35
+        0.22,
+        0.22
       ]
     },
     {
-      "ticker": "EVRL",
-      "price": "1.07",
-      "chg": "+26.70%",
-      "volume": "1,051,037",
-      "catalyst": "Everli partners with Revolut for Revolut Pay",
+      "ticker": "ARBK",
+      "price": "1.24",
+      "chg": "+17.95%",
+      "volume": "10,223",
+      "catalyst": "Argo Blockchain initiated with a Hold at Jones",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/everli-partners-with-revolut-for-revolut-pay-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/argo-blockchain-initiated-with-a-hold-at-jones-thefly-news",
       "spark": [
-        13.3,
-        2.99,
-        1.25,
-        0.96,
-        0.84
-      ]
-    },
-    {
-      "ticker": "BTQ",
-      "price": "1.62",
-      "chg": "+19.12%",
-      "volume": "983,424",
-      "catalyst": "BTQ Technologies downgraded to Neutral from Buy at Alliance Global",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/btq-technologies-downgraded-to-neutral-from-buy-at-alliance-global-thefly-news",
-      "spark": [
-        1.03,
         1.19,
-        1.07,
-        1.12,
-        1.36
+        1.05,
+        1.05,
+        1.1,
+        1.05
       ]
     },
     {
-      "ticker": "TC",
-      "price": "0.80",
-      "chg": "+19.10%",
-      "volume": "5,892",
-      "catalyst": "Why Did Penny Stock Token Cat Limited (TC) Rally Today?",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-did-penny-stock-token-cat-limited-tc-rally-today",
+      "ticker": "NG",
+      "price": "5.80",
+      "chg": "+17.89%",
+      "volume": "142",
+      "catalyst": "NOVAGOLD EXERCISES PREPAYMENT OPTION AND COMPLETES FULL REPAYMENT OF BARRICK PROMISSORY NOTE",
+      "source": "nasdaq.com",
+      "url": "https://www.nasdaq.com/articles/novagold-exercises-prepayment-option-and-completes-full-repayment-barrick-promissory-note",
       "spark": [
-        0.69,
-        0.69,
-        0.65,
-        0.66,
-        0.67
+        5.17,
+        5.24,
+        5.35,
+        4.93,
+        4.92
+      ]
+    },
+    {
+      "ticker": "TDIC",
+      "price": "2.11",
+      "chg": "+17.22%",
+      "volume": "879,571",
+      "catalyst": "Dreamland Ltd trading resumes",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/dreamland-ltd-trading-resumes-thefly-news-2",
+      "spark": [
+        1.28,
+        1.27,
+        1.3,
+        1.35,
+        1.8
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Mon 6:32 AM ET",
-      "source": "Google News",
-      "title": "Rockwool stock falls after UBS downgrades on weaker outlook - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMVFZZU5aVFYtUlBlNEtHdE1aSWtYaTNFem9zVHRjSlFUaGRnVGlzYlZ3UTRNeTd2V3dkenJ4TUJCWmRmVGRXUlhZLTJQWkhQbmx4MGRxT0MtcENnSmNXdEU2MEk2Z3NXZTdtNFVOWUxTZnpJaHk1TWhwODNBYnVjb05hNzd0ejNMNGxyLXhiMEZJbjFKNEpXVEduZmM0TnVZNk45T0FNMFlHckVsYkptUS0wd2djR3RzTk40bFJR?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 6:31 AM ET",
+      "time": "Wed 7:17 AM ET",
       "source": "CNBC",
-      "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
-      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+      "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+      "tag": "GEOPOLITICS"
+    },
+    {
+      "time": "Wed 7:16 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Cognizant buys Illumifin",
+      "url": "https://seekingalpha.com/news/4678551-cognizant-buys-illumifin?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Mon 6:31 AM ET",
+      "time": "Wed 7:16 AM ET",
+      "source": "Seeking Alpha",
+      "title": "VinFast Auto GAAP EPS of -$0.46 in-line, revenue of $1.25B beats by $30M",
+      "url": "https://seekingalpha.com/news/4678554-vinfast-auto-gaap-eps-of-0_46-in-line-revenue-of-1_25b-beats-by-30m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "EARNINGS"
+    },
+    {
+      "time": "Wed 7:15 AM ET",
+      "source": "MarketWatch",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 7:14 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Playtika announces 15% workforce reduction",
+      "url": "https://seekingalpha.com/news/4678548-playtika-announces-15-workforce-reduction?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 7:13 AM ET",
+      "source": "Google News",
+      "title": "What’s Driving the Canadian Dollar’s Losing Streak? - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN3doZzVmLUp3cXVSeXVnT0JxaTcwb2xyWnZHZkItTUl0ZVN5aXp3bUdOUUJpOWZUN2hIdlFldWRma2ZKZG82QjZqakVzV3B5c3NEeXVzdXZ0ZnlZS3p6dGt0S1Q2UWNxeDFhU3FTUkZMcDkxZjNrSm1PV1NtLTNFNmFJRDRDRjYyaUZGbVA4amd2cFE?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 7:12 AM ET",
+      "source": "Seeking Alpha",
+      "title": "BMO Financial Non-GAAP EPS of C$3.74, revenue of C$9.67B",
+      "url": "https://seekingalpha.com/news/4678552-bmo-financial-non-gaap-eps-of-c374-revenue-of-c967b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "EARNINGS"
+    },
+    {
+      "time": "Wed 7:11 AM ET",
+      "source": "Seeking Alpha",
+      "title": "BMO Financial declares CAD 1.77 dividend",
+      "url": "https://seekingalpha.com/news/4678550-bmo-financial-declares-cad-1_77-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 7:10 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Trump family’s crypto empire lost $650M in paper value in recent days",
+      "url": "https://seekingalpha.com/news/4678540-trump-familys-crypto-empire-lost-650m-in-paper-value-in-recent-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "CRYPTO"
+    },
+    {
+      "time": "Wed 7:08 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Celsius Holdings increases share repurchase plan by $300M",
+      "url": "https://seekingalpha.com/news/4678546-celsius-holdings-increases-share-repurchase-plan-by-300m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 7:07 AM ET",
       "source": "Benzinga",
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground — SNDK, TSLA, SPCX in Focus",
-      "url": "https://www.benzinga.com/markets/equities/26/11/63693396/stock-market-today-dow-sp-500-nasdaq-100-futures-rise-as-tech-stocks-gain-ground-sndk-tsla-spcx-in-focus",
+      "title": "Argenx Stock Hits 52-Week High - Here's Why",
+      "url": "https://www.benzinga.com/markets/biotech/26/12/63781674/argenx-stock-hits-52-week-high-heres-why",
       "tag": "MARKETS"
     },
     {
-      "time": "Mon 6:30 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Orca Energy Group reports Q3 results",
-      "url": "https://seekingalpha.com/news/4677215-orca-energy-group-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Mon 6:30 AM ET",
+      "time": "Wed 7:05 AM ET",
       "source": "Google News",
-      "title": "Prediction: Dec. 1 Will Be a Massive Day for the Stock Market - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFA5Zk5YNDJyQ1NEQ0U2Zm5mODdFRk9kdzBUTzJ2MnRFd0pRN2tnMS0xS1RnTVZVX3ZSNHJOMnh2Q1pHQTJpbWNxZ3JWTnJsclVqeGszXzlzWHh2ZF9Ycl8zY3M3TnZRVkNPd3FjN1YzMEVwWnJUa041ZDM3MVNTMGpUbUVmYjFfNVBoUzdwbE96X1MwbU5nLWozYWY1a2lnVTZJNQ?oc=5",
+      "title": "Opinion | The stock market isn’t a casino. It’s a piggy bank. - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWJiSUhHdjFFRnp0cEt0VjhzWFEwMkVvLTQ2aUdCTjFVUEYxQ1owWnZ6UllfZWFUX2R5OGZmRUN1cm9IVEV2Unk0TFpqZEtHVjdUY0FDTUFHTWFYYk1JQkFXbW1qLWdTOTdNSDBONWNKTGZCamFFbkpwa014eGdQZ2NLMEZ6cUJUN3RXMzcyZ3F0ZE0?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Mon 6:30 AM ET",
-      "source": "Google News",
-      "title": "Nvidia Stock: Congress and GTC Collide This Week - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHlxMExHRHFBeWh1blkwRW1SbW5oY2NCbVhFMlJlbWJTRUNqTXkxYTU0THZrYjBFU2kweWRwQnpLenhNUkc3UWw2T2paa2ZyQ2hocGJhTmNHeXU3WXQwaUV3cGV0M1BROHYtSTlDSmZkeVRYWHZHaTNCb0JoR29EWGJTSDN3WGpJUHA3N1JsSlNtdjhK?oc=5",
-      "tag": "TECH"
+      "time": "Wed 7:05 AM ET",
+      "source": "MarketWatch",
+      "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
+      "url": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
+      "tag": "FED"
     },
     {
-      "time": "Mon 6:27 AM ET",
-      "source": "Seeking Alpha",
-      "title": "International Frontier Resources Corporation GAAP EPS of C$0.02",
-      "url": "https://seekingalpha.com/news/4677214-international-frontier-resources-corporation-gaap-eps-of-c002?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Mon 6:25 AM ET",
+      "time": "Wed 7:03 AM ET",
       "source": "Google News",
-      "title": "Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkgxeXozSVc3N1NsN2dfd0xwM2lBYl9sZUdrbi03S1FLX2xYTmNMZjd4em1oN0xKN2pEcWNWTm1rYk16MGRyQlhrTkQwalN3U1dfWlZCMktMUjBhV0hHTjB6dnNMd2UtMXZjSnFwUXVDemNkckhKemM5M1BPUUgxWkJSenBtMlpnSkx2MXlyVTlsMzVYMUpXMDA1QWE5M0VFckZobWdsSlZXblh4NXlFb2VZcHNJdFJu?oc=5",
+      "title": "India's power expansion puts 19 state utilities on the stock market radar- Moneycontrol.com - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3lYTDVaWGtrSEJqeHp0ZVB6enl0SkdxX1hBQmp6NWgyWEhqWEN2Y2lSb0VabVpybkNaWWtJUW1FSHpZWElFZzNiSVVyRkhJaGNpanBERUlVQkFmUVl6TnhwTHdfc2t5b0ZpQTBuVUxyTEZvMEhBYnkwcWxFa0NOVjJZRDBPWWU0MUlUVk5iY2o3R1hMOElZZlFCbjFINmJfSDBERHlFeEo0M2EzZWVabExsbng1SGlMUHgzQ2xCMk1WUQ?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Mon 6:25 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Beacn Wizardry and Magic reports Q3 results",
-      "url": "https://seekingalpha.com/news/4677213-beacn-wizardry-and-magic-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Mon 6:24 AM ET",
-      "source": "Seeking Alpha",
-      "title": "The Fresh Factory reports Q3 results",
-      "url": "https://seekingalpha.com/news/4677212-the-fresh-factory-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Mon 6:23 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Canada's budget deficit widens to C$5.14B in September, largest since March",
-      "url": "https://seekingalpha.com/news/4677199-canadas-budget-deficit-widens-to-c514b-in-september-largest-since-march?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "Wed 7:01 AM ET",
+      "source": "Benzinga",
+      "title": "Why Is Micron Technology Stock Falling Wednesday?",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63781490/why-is-micron-technology-stock-falling-wednesday-2",
       "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 6:21 AM ET",
-      "source": "Seeking Alpha",
-      "title": "WestBond Enterprises reports Q2 results",
-      "url": "https://seekingalpha.com/news/4677211-westbond-enterprises-reports-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Mon 6:20 AM ET",
-      "source": "Google News",
-      "title": "European stocks rise as tech rebound, Spain lift mood - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDZuYWNHa250Tjl5MHpndE45bGJ3S1FDVDR4Uk9HUXVrSkdTOERKNURvSk5lUUZJODUxLVlhVGZJUUdjZ2NJYWdxRGNzalNNYXFzRGFITHhqWGU1d3d6a2VmbnF3cEFlWUIxV0o3OVBEc1dkZDlGMkJzR2VPa3d4YTRzdU5JanM0dXRtRVlfQjVVVGtnRk9wYmJOZ0lTaGlzdjZQRkl2ZGs?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 6:20 AM ET",
-      "source": "Google News",
-      "title": "SK hynix Is Growing More Than 10 Times Faster Than Apple. But Which Stock Is the Better Buy for 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaGlXMDJQYjc4SjhfOERQbHJrUFNXTGk1RU9ObXM1RXVoZWUtMzEyaGZ5QW9sWXhadzlBcHhjdjlUSjRtYnpkQ2JPUjJMQTk4SWwycEJxU3U1c3U1TXVCNkl6WTVDdjc1RG9IM0xwMzJRRVJqVGlKV3BsaThoQ3F5WVZpUDZveEZXU21oUEJfRE1tV2hfUHlzX3ZnYUZzSjBlN3N5cmJiWTdCVzRnXzBtTFZNekxFcE4wNmMxRDJyd1dyWlBPNjk0UWNaUGRvMFAzQUk4Ykd3bDR6UzUtVHNIQTlISld2WVU?oc=5",
-      "tag": "TECH"
-    },
-    {
-      "time": "Mon 6:18 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Mundoro Capital GAAP EPS of C$0.00",
-      "url": "https://seekingalpha.com/news/4677210-mundoro-capital-gaap-eps-of-c000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
     }
   ],
   "earnings": [
     {
-      "ticker": "RBRK",
+      "ticker": "CRM",
       "when": "AMC",
       "note": ""
     },
     {
-      "ticker": "CHA",
+      "ticker": "BMO",
       "when": "BMO",
       "note": ""
     },
     {
-      "ticker": "NNE",
+      "ticker": "BNS",
+      "when": "BMO",
+      "note": ""
+    },
+    {
+      "ticker": "SNOW",
       "when": "AMC",
       "note": ""
     },
     {
-      "ticker": "CURR",
-      "when": "TIME-NOT-SUPPLIED",
+      "ticker": "FIVE",
+      "when": "AMC",
       "note": ""
     },
     {
-      "ticker": "AIV",
-      "when": "TIME-NOT-SUPPLIED",
+      "ticker": "NTSK",
+      "when": "AMC",
       "note": ""
     },
     {
-      "ticker": "HTT",
-      "when": "TIME-NOT-SUPPLIED",
+      "ticker": "DCI",
+      "when": "BMO",
       "note": ""
     },
     {
-      "ticker": "GDEV",
-      "when": "TIME-NOT-SUPPLIED",
-      "note": ""
-    },
-    {
-      "ticker": "LOT",
-      "when": "TIME-NOT-SUPPLIED",
+      "ticker": "DSGX",
+      "when": "AMC",
       "note": ""
     }
   ],
   "watch": [
-    "Risk snapshot at sweep: VIX 23.41, 10Y 4.926%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: LAES +66.79% on 7,790,202 volume — check its news catalyst before touching it.",
-    "Reporting before the open: CHA — expect gap moves and sympathy reads in their sectors."
+    "Risk snapshot at sweep: VIX 19.70, 10Y 5.056%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: VGAS +152.30% on 4,582,745 volume — check its news catalyst before touching it.",
+    "Reporting before the open: BMO, BNS, DCI — expect gap moves and sympathy reads in their sectors.",
+    "Overnight risk headline: Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders"
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError"
 };
