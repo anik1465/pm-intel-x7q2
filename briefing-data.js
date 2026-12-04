@@ -1,353 +1,352 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 3, 2026 · 7:18 AM PT",
-  "tradingDate": "Thu Dec 3",
+  "generatedAtPT": "Dec 4, 2026 · 1:12 PM PT",
+  "tradingDate": "Fri Dec 4",
   "futures": [
     {
       "label": "VIX",
-      "value": "19.70",
-      "chg": "+7.18%"
+      "value": "21.81",
+      "chg": "+18.15%"
     },
     {
       "label": "US 10Y",
-      "value": "5.064%",
-      "chg": "-0.2364%"
+      "value": "5.016%",
+      "chg": "-1.182%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "84.69",
-      "chg": "-2.64%"
+      "value": "83.22",
+      "chg": "-1.35%"
     },
     {
       "label": "GOLD",
-      "value": "3,791.40",
-      "chg": "+3.04%"
+      "value": "3,809.20",
+      "chg": "+1.02%"
     },
     {
       "label": "DXY",
-      "value": "105.04",
-      "chg": "+0.19%"
+      "value": "104.93",
+      "chg": "-0.10%"
     },
     {
       "label": "BITCOIN",
-      "value": "53,620.69",
-      "chg": "-10.10%"
+      "value": "48,385.50",
+      "chg": "-7.42%"
     }
   ],
   "movers": [
     {
-      "ticker": "QXL",
-      "price": "6.23",
-      "chg": "+211.50%",
-      "volume": "58,865,571",
-      "catalyst": "Why Is Quantum X Labs Stock (QXL) Up 213% Today?",
+      "ticker": "EVRL",
+      "price": "1.47",
+      "chg": "+220.12%",
+      "volume": "90,573,545",
+      "catalyst": "Everli, Visa enter exclusive partnership",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-quantum-x-labs-stock-qxl-up-213-today",
+      "url": "https://www.tipranks.com/news/the-fly/everli-visa-enter-exclusive-partnership-thefly-news",
       "spark": [
-        2.39,
-        2.07,
-        2.01,
-        2.0,
-        5.25
+        0.83,
+        0.7,
+        0.44,
+        0.46,
+        1.28
       ]
     },
     {
-      "ticker": "FGL",
-      "price": "1.02",
-      "chg": "+94.10%",
-      "volume": "84,901,373",
-      "catalyst": "Why Is Penny Stock Founder (FGL) Volatile Today?",
+      "ticker": "POLA",
+      "price": "0.39",
+      "chg": "+100.31%",
+      "volume": "156,715,408",
+      "catalyst": "Why Are Penny Stocks Polar Power (POLA) and T3 Defense Up Today?",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-penny-stock-founder-fgl-volatile-today",
+      "url": "https://www.tipranks.com/news/why-are-penny-stocks-polar-power-pola-and-t3-defense-up-today",
       "spark": [
-        0.68,
-        0.54,
-        0.55,
-        0.53,
-        0.97
+        0.21,
+        0.2,
+        0.2,
+        0.2,
+        0.32
       ]
     },
     {
-      "ticker": "GIXI",
-      "price": "5.65",
-      "chg": "+82.85%",
-      "volume": "8,040,998",
-      "catalyst": "Gix Internet trading resumes",
+      "ticker": "EHGO",
+      "price": "3.62",
+      "chg": "+85.64%",
+      "volume": "21,844,663",
+      "catalyst": "Eshallgo Inc trading halted, news pending",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/gix-internet-trading-resumes-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/eshallgo-inc-trading-halted-news-pending-thefly-news-2",
       "spark": [
-        3.13,
-        2.97,
-        3.02,
-        3.09,
-        3.85
+        1.46,
+        1.45,
+        1.6,
+        1.95,
+        3.03
       ]
     },
     {
-      "ticker": "INV",
-      "price": "0.08",
-      "chg": "+65.03%",
-      "volume": "209,689,452",
-      "catalyst": "Innventure commences voluntary Chapter 11 cases",
+      "ticker": "SXTC",
+      "price": "4.69",
+      "chg": "+51.29%",
+      "volume": "12,320,522",
+      "catalyst": "China SXT Pharmaceuticals Inc trading halted, news pending",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/innventure-commences-voluntary-chapter-11-cases-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/china-sxt-pharmaceuticals-inc-trading-halted-news-pending-thefly-news-2",
       "spark": [
-        0.11,
+        3.19,
+        3.21,
+        3.14,
+        3.1,
+        3.59
+      ]
+    },
+    {
+      "ticker": "ELPW",
+      "price": "1.07",
+      "chg": "+37.71%",
+      "volume": "14,531,136",
+      "catalyst": "Why Is Penny Stock Elong Power (ELPW) Up 30% Today?",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/why-is-penny-stock-elong-power-elpw-up-30-today",
+      "spark": [
+        0.67,
+        1.0,
+        0.77,
+        0.78,
+        1.07
+      ]
+    },
+    {
+      "ticker": "PLAG",
+      "price": "0.54",
+      "chg": "+34.46%",
+      "volume": "12,082,911",
+      "catalyst": "Planet Green Holdings unit obtains right to sell registered lactoferrin tablet",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/planet-green-holdings-unit-obtains-right-to-sell-registered-lactoferrin-tablet-thefly-news",
+      "spark": [
+        0.36,
+        0.38,
+        0.4,
+        0.4,
+        0.41
+      ]
+    },
+    {
+      "ticker": "MIRA",
+      "price": "0.20",
+      "chg": "+31.64%",
+      "volume": "136,906,576",
+      "catalyst": "Mira Pharmaceuticals reports results from laboratory studies evaluating MIRA-55",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/mira-pharmaceuticals-reports-results-from-laboratory-studies-evaluating-mira-55-thefly-news",
+      "spark": [
+        0.22,
+        0.21,
+        0.18,
+        0.15,
+        0.16
+      ]
+    },
+    {
+      "ticker": "CHPT",
+      "price": "10.85",
+      "chg": "+28.56%",
+      "volume": "428,303",
+      "catalyst": "ChargePoint reports Q3 EPS (89c), consensus (51c)",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/chargepoint-reports-q3-eps-89c-consensus-51c-thefly-news",
+      "spark": [
+        9.0,
+        9.57,
+        8.86,
+        8.44,
+        9.47
+      ]
+    },
+    {
+      "ticker": "ABTS",
+      "price": "0.11",
+      "chg": "+23.78%",
+      "volume": "121,232,946",
+      "catalyst": "Abits Group announces 1-for-22 share consolidation",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/abits-group-announces-1-for-22-share-consolidation-thefly-news",
+      "spark": [
         0.12,
-        0.13,
-        0.05,
-        0.12
+        0.12,
+        0.11,
+        0.09,
+        0.08
       ]
     },
     {
-      "ticker": "CCTG",
-      "price": "7.80",
-      "chg": "+55.84%",
-      "volume": "5,697,540",
-      "catalyst": "CCSC Technology trading resumes",
+      "ticker": "OFAL",
+      "price": "2.35",
+      "chg": "+23.04%",
+      "volume": "9,418,317",
+      "catalyst": "OFA Group regains compliance with Nasdaq",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/ccsc-technology-trading-resumes-thefly-news-2",
+      "url": "https://www.tipranks.com/news/the-fly/ofa-group-regains-compliance-with-nasdaq-thefly-news",
       "spark": [
-        4.71,
-        5.85,
-        5.0,
-        5.01,
-        7.29
-      ]
-    },
-    {
-      "ticker": "LOOP",
-      "price": "0.29",
-      "chg": "+54.12%",
-      "volume": "67,802,228",
-      "catalyst": "Loop Industries signs engineering services contract with Infinite Loop Europe",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/loop-industries-signs-engineering-services-contract-with-infinite-loop-europe-thefly-news",
-      "spark": [
-        0.13,
-        0.13,
-        0.19,
-        0.19,
-        0.22
-      ]
-    },
-    {
-      "ticker": "LICN",
-      "price": "2.01",
-      "chg": "+48.89%",
-      "volume": "16,583,600",
-      "catalyst": "Lichen International enters Hong Kong financial market",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/lichen-international-enters-hong-kong-financial-market-thefly-news",
-      "spark": [
-        1.01,
-        1.35,
+        1.78,
         1.79,
-        1.35,
-        1.98
-      ]
-    },
-    {
-      "ticker": "ISPC",
-      "price": "3.68",
-      "chg": "+33.33%",
-      "volume": "3,358,672",
-      "catalyst": "iSpecimen Inc trading halted, news pending",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/ispecimen-inc-trading-halted-news-pending-thefly-news-2",
-      "spark": [
-        3.18,
-        3.38,
-        2.81,
-        2.76,
-        3.46
-      ]
-    },
-    {
-      "ticker": "QNC",
-      "price": "1.92",
-      "chg": "+33.33%",
-      "volume": "1,676,541",
-      "catalyst": "Quantum eMotion Closes Plurilock Acquisition, Adding Commercial Scale and a Customer Base Across Canada, the U.S. and NATO",
-      "source": "newsfilecorp.com",
-      "url": "https://www.newsfilecorp.com/release/325737/Quantum-eMotion-Closes-Plurilock-Acquisition-Adding-Commercial-Scale-and-a-Customer-Base-Across-Canada-the-U.S.-and-NATO",
-      "spark": [
-        0.89,
-        1.07,
-        1.14,
-        1.44,
-        1.7
-      ]
-    },
-    {
-      "ticker": "LAES",
-      "price": "3.94",
-      "chg": "+30.90%",
-      "volume": "55,435,605",
-      "catalyst": "Sealsq to provide Quantum Shield QS7001 evaluation kits to partners",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/sealsq-to-provide-quantum-shield-qs7001-evaluation-kits-to-partners-thefly-news",
-      "spark": [
-        1.37,
-        1.74,
-        2.22,
-        3.01,
-        3.55
+        1.97,
+        1.91,
+        2.09
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Thu 11:17 AM ET",
+      "time": "Fri 5:12 PM ET",
       "source": "Seeking Alpha",
-      "title": "Science Applications International climbs 14% as Q3 results beat estimates and guidance rises",
-      "url": "https://seekingalpha.com/news/4679204-science-applications-international-climbs-14-percent-as-q3-results-beat-estimates-and?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Thu 11:17 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Tantech Holdings GAAP EPS of -$0.34, revenue of $13.25M",
-      "url": "https://seekingalpha.com/news/4679210-tantech-holdings-gaap-eps-of-0_34-revenue-of-13_25m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Thu 11:16 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Okta advances 11% alongside gains in cybersecurity peers",
-      "url": "https://seekingalpha.com/news/4679196-okta-advances-11-percent-alongside-gains-in-cybersecurity-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "SITE Centers declares $0.40 dividend",
+      "url": "https://seekingalpha.com/news/4679725-site-centers-declares-0_40-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 11:14 AM ET",
-      "source": "Benzinga",
-      "title": "Canadian Solar Stock Is Falling Thursday: What's Going On?",
-      "url": "https://www.benzinga.com/markets/earnings/26/12/63832867/canadian-solar-stock-is-falling-thursday-whats-going-on",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 11:13 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Lattice Semiconductor jumps 23%, extending four-day gains",
-      "url": "https://seekingalpha.com/news/4679195-lattice-semiconductor-jumps-23-extending-four-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "TECH"
-    },
-    {
-      "time": "Thu 11:13 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Newport Exploration reports  results",
-      "url": "https://seekingalpha.com/news/4679205-newport-exploration-reports-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 11:09 AM ET",
-      "source": "MarketWatch",
-      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
-      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 11:08 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Coinbase backs off 9% as bitcoin selloff deepens amid AI-driven encryption fears",
-      "url": "https://seekingalpha.com/news/4679185-coinbase-backs-off-9-as-bitcoin-selloff-deepens-amid-ai-driven-encryption-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "TECH"
-    },
-    {
-      "time": "Thu 11:07 AM ET",
-      "source": "Seeking Alpha",
-      "title": "J&J posts late-stage trial win for drug-releasing platform in bladder cancer",
-      "url": "https://seekingalpha.com/news/4679194-jj-bladder-cancer-treatment-succeeds-study?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 11:07 AM ET",
-      "source": "Google News",
-      "title": "When the Stock Market Loses $1 Trillion, Where Does the Money Go? An Accounting Professor Explains - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS2VSVXlGenp4bFFERW9FZjFjV3J2YTBiN3Bnc0RudFdLajdlYkQ5WDJkaWlLemphRF8tTnBRUk52RkducUFYTFVjRWE2OFVDcW55Z3FfMHB5OEVobnVhRjdnZmoxRXVSeVZyUTNUcjZ6TG12amJqYW5mUjdCVnAtQW84TGo0NUVRQV9ubV9wS1hPOWlLbTBVd0s1Q3JqVVBESGdIUXlyaVhpOEpod2RLUmtfUUZDR2JYQ2ZMUkJRSmpfTV9LbDMzb0VoY1VkcDhqUTh3bUVCekdXX2Z5VkxzSWFTR1F4OG94NmRWcVRLYw?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 11:05 AM ET",
-      "source": "MarketWatch",
-      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-      "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 11:02 AM ET",
-      "source": "Google News",
-      "title": "A Stock Market Crash: The Quickest Route to Affordability - Center for Economic and Policy Research",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVBVQlhYelpxM0dvNDlHVGVEZXRrLVdvQm9iZDZEdFN0Uk1VdkdBcVNSMXNudjV2ZElwc19JdWo0MkJXY2ZGMmpGNFNfWjRhRmI3SEFNTW85QURYblR0ZW45RVZVYTcwTEx1bFB4Wlc0NXluc1Q3ang4ZGlvSzVYM1QyOXpGRUZwYnZZY3RGa0M?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 11:01 AM ET",
-      "source": "Google News",
-      "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1o3S2FtTnAxblcxMXE5bFFmUHJrbVZuUHRBTFNHcXpCbUtuZ0JLeHlvc3l4di1GNnZhMUw0cE5NX0F2dXhFQ3lDeWhuRHRXd19TWWVTTEVoMlVYSTg0dUl5d01OdkJUZEMtdGlZZDV3U0pmLUlrZnk0WU94bmR6bXotNzRXQkZaZmExX2V5QjBJM25mb0tNdmNNcDlGMXpqRmFyS3hnaUN2N2F4cjUzRnZReWU?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 11:00 AM ET",
+      "time": "Fri 5:11 PM ET",
       "source": "CNBC",
-      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "tag": "FED"
+    },
+    {
+      "time": "Fri 5:10 PM ET",
+      "source": "Seeking Alpha",
+      "title": "U.S. drilling rig count stays flat in latest Baker Hughes survey",
+      "url": "https://seekingalpha.com/news/4679713-u-s-drilling-rig-count-stays-flat-in-latest-baker-hughes-survey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 10:59 AM ET",
-      "source": "Benzinga",
-      "title": "Jack Daniel's Maker Warns of Persistent Pressure on Consumer Spending",
-      "url": "https://www.benzinga.com/markets/earnings/26/12/63830887/jack-daniels-maker-warns-of-persistent-pressure-on-consumer-spending",
+      "time": "Fri 5:10 PM ET",
+      "source": "Seeking Alpha",
+      "title": "CHS Inc. CLASS B SER 4 reports FY results",
+      "url": "https://seekingalpha.com/news/4679724-chs-inc-class-b-ser-4-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 5:10 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Nasdaq ends -2.4%, Wall Street bleeds as AI trade tumbles",
+      "url": "https://seekingalpha.com/news/4679710-nasdaq-ends--24-wall-street-bleeds-as-ai-trade-tumbles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "TECH"
+    },
+    {
+      "time": "Fri 5:08 PM ET",
+      "source": "Seeking Alpha",
+      "title": "GeoVax priced $5.92M underwritten public offering of shares",
+      "url": "https://seekingalpha.com/news/4679716-geovax-priced-592m-underwritten-public-offering-of-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 5:08 PM ET",
+      "source": "CNBC",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 5:07 PM ET",
+      "source": "Seeking Alpha",
+      "title": "PlasCred Circular Innovations GAAP EPS of C$0.00",
+      "url": "https://seekingalpha.com/news/4679721-plascred-circular-innovations-gaap-eps-of-c000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "EARNINGS"
+    },
+    {
+      "time": "Fri 5:07 PM ET",
+      "source": "MarketWatch",
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "tag": "FED"
+    },
+    {
+      "time": "Fri 5:05 PM ET",
+      "source": "CNBC",
+      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 5:04 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Premium Global Income Split Fund PFD SHS declares CAD 0.0625 dividend",
+      "url": "https://seekingalpha.com/news/4679720-premium-global-income-split-fund-pfd-shs-declares-cad-0_0625-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 5:00 PM ET",
+      "source": "Google News",
+      "title": "The Stock Market Just Did This for Only the 13th Time in 56 Years. Here's What History Says Comes Next. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGFkaF8wWFhDM2NmaC1JbzRubF9mdm5SRUVBclZwSXAwYXVKclVUc2dNLVJqQ3dfT0Y0dkFsS1hNWVVlYllfbmFkRG96dThETVZkRFBpbGZnd2RjUmJMeWJ4NVFSdUN4NzNTSWRjQUZMMmp6VFdHNk9YTjJ0WlN4a01lSkF0VU5EWlphdU1DeHd1Vzk3WE9WODVhblkwcng4V3R1TzNfTm95c21mankxZkRB?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 4:57 PM ET",
+      "source": "Benzinga",
+      "title": "QUICK SPARK: Bitcoin Eyes Its Worst Week Since November 2022",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63896207/bitcoin-worst-week-since-november-2022-ftx",
+      "tag": "CRYPTO"
+    },
+    {
+      "time": "Fri 4:55 PM ET",
+      "source": "Google News",
+      "title": "1 Reason to Buy Spotify Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3YtcUdWa3lua243ZVo3VGNvcmppVEhuM0l3bndraUplQldXanJ4azVZek1GdzNhVkR5bEpiM3Q5RUYydjlNNTVMWWFadjlrT254YTUxbHBUcVVEX0FyaDlhaEZEbDlsX0VpQTFBQXNJQTh2N25VQTlXSHpJTHhjMFJMOEY1ZFpGUkNNaWFTc3ljOFBCQWc?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 4:52 PM ET",
+      "source": "CNBC",
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "tag": "CRYPTO"
     }
   ],
   "earnings": [
     {
-      "ticker": "RY",
-      "when": "BMO",
+      "ticker": "AREC",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "TD",
-      "when": "BMO",
+      "ticker": "SIDU",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "CM",
-      "when": "BMO",
+      "ticker": "TORO",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "VEEV",
-      "when": "AMC",
+      "ticker": "PVL",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "KR",
-      "when": "BMO",
+      "ticker": "TOUR",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "DG",
-      "when": "BMO",
+      "ticker": "AAME",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "ULTA",
-      "when": "AMC",
+      "ticker": "CELU",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "IOT",
-      "when": "AMC",
+      "ticker": "SCLX",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     }
   ],
   "watch": [
-    "Risk snapshot at sweep: VIX 19.70, 10Y 5.064%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: QXL +211.50% on 58,865,571 volume — check its news catalyst before touching it.",
-    "Reporting before the open: RY, TD, CM, KR, DG — expect gap moves and sympathy reads in their sectors."
+    "Risk snapshot at sweep: VIX 21.81, 10Y 5.016%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: EVRL +220.12% on 90,573,545 volume — check its news catalyst before touching it."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError"
 };
