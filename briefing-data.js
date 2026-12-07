@@ -1,352 +1,353 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 4, 2026 · 1:12 PM PT",
-  "tradingDate": "Fri Dec 4",
+  "generatedAtPT": "Dec 7, 2026 · 2:31 AM PT",
+  "tradingDate": "Mon Dec 7",
   "futures": [
     {
       "label": "VIX",
-      "value": "21.81",
-      "chg": "+18.15%"
+      "value": "22.04",
+      "chg": "+1.71%"
     },
     {
       "label": "US 10Y",
-      "value": "5.016%",
-      "chg": "-1.182%"
+      "value": "5.026%",
+      "chg": "+0.0796%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "83.22",
-      "chg": "-1.35%"
+      "value": "83.72",
+      "chg": "+0.69%"
     },
     {
       "label": "GOLD",
-      "value": "3,809.20",
-      "chg": "+1.02%"
+      "value": "3,807.50",
+      "chg": "+0.64%"
     },
     {
       "label": "DXY",
-      "value": "104.93",
-      "chg": "-0.10%"
+      "value": "104.701",
+      "chg": "-0.19%"
     },
     {
       "label": "BITCOIN",
-      "value": "48,385.50",
-      "chg": "-7.42%"
+      "value": "47,817.19",
+      "chg": "+2.38%"
     }
   ],
   "movers": [
     {
-      "ticker": "EVRL",
-      "price": "1.47",
-      "chg": "+220.12%",
-      "volume": "90,573,545",
-      "catalyst": "Everli, Visa enter exclusive partnership",
+      "ticker": "ZCMD",
+      "price": "0.28",
+      "chg": "+201.09%",
+      "volume": "77,383,561",
+      "catalyst": "Zhongchao prices 6M units at 50c in registered offering",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/everli-visa-enter-exclusive-partnership-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/zhongchao-prices-6m-units-at-50c-in-registered-offering-thefly-news",
       "spark": [
-        0.83,
-        0.7,
-        0.44,
-        0.46,
-        1.28
+        0.86,
+        0.94,
+        0.73,
+        0.52,
+        0.09
       ]
     },
     {
-      "ticker": "POLA",
-      "price": "0.39",
-      "chg": "+100.31%",
-      "volume": "156,715,408",
-      "catalyst": "Why Are Penny Stocks Polar Power (POLA) and T3 Defense Up Today?",
+      "ticker": "TWG",
+      "price": "3.06",
+      "chg": "+80.00%",
+      "volume": "4,002,830",
+      "catalyst": "Top Wealth Group regains Nasdaq minimum bid price compliance",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-are-penny-stocks-polar-power-pola-and-t3-defense-up-today",
+      "url": "https://www.tipranks.com/news/the-fly/top-wealth-group-regains-nasdaq-minimum-bid-price-compliance-thefly-news",
       "spark": [
-        0.21,
-        0.2,
-        0.2,
-        0.2,
-        0.32
+        1.25,
+        1.58,
+        3.9,
+        2.19,
+        1.7
       ]
     },
     {
-      "ticker": "EHGO",
-      "price": "3.62",
-      "chg": "+85.64%",
-      "volume": "21,844,663",
-      "catalyst": "Eshallgo Inc trading halted, news pending",
+      "ticker": "WFF",
+      "price": "1.25",
+      "chg": "+74.10%",
+      "volume": "7,536,328",
+      "catalyst": "WF Holding Ltd trading halted, news pending",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/eshallgo-inc-trading-halted-news-pending-thefly-news-2",
+      "url": "https://www.tipranks.com/news/the-fly/wf-holding-ltd-trading-halted-news-pending-thefly-news-2",
       "spark": [
-        1.46,
-        1.45,
-        1.6,
-        1.95,
-        3.03
-      ]
-    },
-    {
-      "ticker": "SXTC",
-      "price": "4.69",
-      "chg": "+51.29%",
-      "volume": "12,320,522",
-      "catalyst": "China SXT Pharmaceuticals Inc trading halted, news pending",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/china-sxt-pharmaceuticals-inc-trading-halted-news-pending-thefly-news-2",
-      "spark": [
-        3.19,
-        3.21,
-        3.14,
-        3.1,
-        3.59
-      ]
-    },
-    {
-      "ticker": "ELPW",
-      "price": "1.07",
-      "chg": "+37.71%",
-      "volume": "14,531,136",
-      "catalyst": "Why Is Penny Stock Elong Power (ELPW) Up 30% Today?",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-penny-stock-elong-power-elpw-up-30-today",
-      "spark": [
-        0.67,
+        1.12,
+        1.03,
         1.0,
-        0.77,
-        0.78,
-        1.07
+        1.05,
+        0.72
       ]
     },
     {
-      "ticker": "PLAG",
-      "price": "0.54",
-      "chg": "+34.46%",
-      "volume": "12,082,911",
-      "catalyst": "Planet Green Holdings unit obtains right to sell registered lactoferrin tablet",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/planet-green-holdings-unit-obtains-right-to-sell-registered-lactoferrin-tablet-thefly-news",
+      "ticker": "ZYN",
+      "price": "0.40",
+      "chg": "+62.34%",
+      "volume": "11,313,547",
+      "catalyst": "",
+      "source": "stockanalysis",
+      "url": "https://stockanalysis.com/stocks/zyn/",
       "spark": [
-        0.36,
+        0.5,
+        0.41,
         0.38,
-        0.4,
-        0.4,
+        0.35,
+        0.25
+      ]
+    },
+    {
+      "ticker": "MOD",
+      "price": "200.02",
+      "chg": "+40.28%",
+      "volume": "189,340",
+      "catalyst": "Samsung Weighs Buying AI Cooling Firm Modexus for $15 Billion, Report Says",
+      "source": "barrons.com",
+      "url": "https://www.barrons.com/articles/samsung-modexus-ai-cooling-5a50ca8c",
+      "spark": [
+        143.16,
+        145.34,
+        143.07,
+        148.01,
+        142.59
+      ]
+    },
+    {
+      "ticker": "AMOD",
+      "price": "0.09",
+      "chg": "+28.89%",
+      "volume": "109,131,666",
+      "catalyst": "Alpha Modus  price target lowered to split-adjusted $2 at Maxim",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/alpha-modus-price-target-lowered-to-split-adjusted-2-at-maxim-thefly-news",
+      "spark": [
+        0.54,
+        0.42,
+        0.11,
+        0.09,
+        0.07
+      ]
+    },
+    {
+      "ticker": "SNSC",
+      "price": "0.52",
+      "chg": "+28.02%",
+      "volume": "-",
+      "catalyst": "SunScout to acquire BestMow Technology for $160,000",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/sunscout-to-acquire-bestmow-technology-for-160000-thefly-news",
+      "spark": [
+        0.38,
+        0.44,
+        0.48,
+        0.45,
         0.41
       ]
     },
     {
-      "ticker": "MIRA",
-      "price": "0.20",
-      "chg": "+31.64%",
-      "volume": "136,906,576",
-      "catalyst": "Mira Pharmaceuticals reports results from laboratory studies evaluating MIRA-55",
+      "ticker": "DCOY",
+      "price": "0.70",
+      "chg": "+22.82%",
+      "volume": "620",
+      "catalyst": "Decoy Therapeutics files $50M mixed securities shelf",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/mira-pharmaceuticals-reports-results-from-laboratory-studies-evaluating-mira-55-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/decoy-therapeutics-files-50m-mixed-securities-shelf-thefly-news",
       "spark": [
-        0.22,
-        0.21,
-        0.18,
-        0.15,
-        0.16
+        0.83,
+        0.7,
+        0.66,
+        0.63,
+        0.57
       ]
     },
     {
-      "ticker": "CHPT",
-      "price": "10.85",
-      "chg": "+28.56%",
-      "volume": "428,303",
-      "catalyst": "ChargePoint reports Q3 EPS (89c), consensus (51c)",
+      "ticker": "SKYA",
+      "price": "3.44",
+      "chg": "+22.48%",
+      "volume": "1,467",
+      "catalyst": "SkyAI enters tender support, settlement agreement with Bastion Trading",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/chargepoint-reports-q3-eps-89c-consensus-51c-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/skyai-enters-tender-support-settlement-agreement-with-bastion-trading-thefly-news",
       "spark": [
-        9.0,
-        9.57,
-        8.86,
-        8.44,
-        9.47
+        2.11,
+        2.45,
+        2.99,
+        3.21,
+        2.81
       ]
     },
     {
-      "ticker": "ABTS",
-      "price": "0.11",
-      "chg": "+23.78%",
-      "volume": "121,232,946",
-      "catalyst": "Abits Group announces 1-for-22 share consolidation",
+      "ticker": "EPRX",
+      "price": "7.59",
+      "chg": "+21.05%",
+      "volume": "67,448",
+      "catalyst": "Eupraxia Pharmaceuticals price target raised to $16 from $11 at H.C. Wainwright",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/abits-group-announces-1-for-22-share-consolidation-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/eupraxia-pharmaceuticals-price-target-raised-to-16-from-11-at-h-c-wainwright-thefly-news",
       "spark": [
-        0.12,
-        0.12,
-        0.11,
-        0.09,
-        0.08
-      ]
-    },
-    {
-      "ticker": "OFAL",
-      "price": "2.35",
-      "chg": "+23.04%",
-      "volume": "9,418,317",
-      "catalyst": "OFA Group regains compliance with Nasdaq",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/ofa-group-regains-compliance-with-nasdaq-thefly-news",
-      "spark": [
-        1.78,
-        1.79,
-        1.97,
-        1.91,
-        2.09
+        6.74,
+        6.29,
+        6.49,
+        6.43,
+        6.27
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Fri 5:12 PM ET",
+      "time": "Mon 6:29 AM ET",
       "source": "Seeking Alpha",
-      "title": "SITE Centers declares $0.40 dividend",
-      "url": "https://seekingalpha.com/news/4679725-site-centers-declares-0_40-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 5:11 PM ET",
-      "source": "CNBC",
-      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-      "tag": "FED"
-    },
-    {
-      "time": "Fri 5:10 PM ET",
-      "source": "Seeking Alpha",
-      "title": "U.S. drilling rig count stays flat in latest Baker Hughes survey",
-      "url": "https://seekingalpha.com/news/4679713-u-s-drilling-rig-count-stays-flat-in-latest-baker-hughes-survey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 5:10 PM ET",
-      "source": "Seeking Alpha",
-      "title": "CHS Inc. CLASS B SER 4 reports FY results",
-      "url": "https://seekingalpha.com/news/4679724-chs-inc-class-b-ser-4-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 5:10 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Nasdaq ends -2.4%, Wall Street bleeds as AI trade tumbles",
-      "url": "https://seekingalpha.com/news/4679710-nasdaq-ends--24-wall-street-bleeds-as-ai-trade-tumbles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "IonQ, Rigetti jump on UK quantum deals, AI encryption push",
+      "url": "https://seekingalpha.com/news/4679816-ionq-rigetti-jump-on-uk-quantum-deals-ai-encryption-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "TECH"
     },
     {
-      "time": "Fri 5:08 PM ET",
-      "source": "Seeking Alpha",
-      "title": "GeoVax priced $5.92M underwritten public offering of shares",
-      "url": "https://seekingalpha.com/news/4679716-geovax-priced-592m-underwritten-public-offering-of-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 5:08 PM ET",
+      "time": "Mon 6:25 AM ET",
       "source": "CNBC",
-      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+      "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+      "tag": "CRYPTO"
+    },
+    {
+      "time": "Mon 6:25 AM ET",
+      "source": "Google News",
+      "title": "Stock Market Investors Get Bad News As President Trump's Economy Hits a $2 Trillion Milestone - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkdDZ21wb2VmOXNLcWpOdnNqN2JkVnFiemdNNDFlNmpLb0pRaEM0eHlHb1UyUTRJUHdGR0I1eHZWSHNRUkFwSmoxdUpaeVg0eFU0YjNQb3dZcFZrLVhPTGxTRFNYbnF6TGFwX240TV9NM0QzMktKTnZGNHJnTkxCb2MwYkl1MGkzbDRBVlpfdUJkQXhNbUhDMjVneGs1OXc?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 5:07 PM ET",
-      "source": "Seeking Alpha",
-      "title": "PlasCred Circular Innovations GAAP EPS of C$0.00",
-      "url": "https://seekingalpha.com/news/4679721-plascred-circular-innovations-gaap-eps-of-c000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
+      "time": "Mon 6:23 AM ET",
+      "source": "Benzinga",
+      "title": "Why Is Modexus Solutions Stock Skyrocketing Monday?",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63905122/why-is-modexus-solutions-stock-skyrocketing-monday",
+      "tag": "MARKETS"
     },
     {
-      "time": "Fri 5:07 PM ET",
+      "time": "Mon 6:15 AM ET",
+      "source": "Google News",
+      "title": "5 US stock exchanges launch 23-hour trading, 5 days a week - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXRfdGlLWWNxbU96VjJnTWM5SnlSd0xBejZBeW5BQUNZN0pLNzdnNlM3OWN5LV90OFIyU1lfV2RNX056Tm52cmhHNDdvcUE2MWdsckxjaGVFTzNMY1BqUmw0RFRDMTBRVU1UdzVkWWJlSmdfUkNqQ0lGYWdISldqSVVBeTV3VjQwV2s0LTd5SHJobnZIMXBJYkFB?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 6:15 AM ET",
       "source": "MarketWatch",
-      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
+      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 6:15 AM ET",
+      "source": "Google News",
+      "title": "The CIO at $1.6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027 - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaE41ZXh4Z0JodGZvZ3NoZTFNU2RFTHdsVDBvd3FEOE9QZnE0YnJrTmwydW9DUFNjR2VoSmV1RXR5TzNmVmlldngyalItUk9vdlc5TGJUY3JFTmU1Umx1R05HSTVSWmppbFN2cDJkMFNGNVAzUEM1Zy1jdjdCUUJaalZWN2J3am4xeFlhci10YmszYVg0dDgw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 6:11 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Cathie Wood's Ark Invest weekly recap: Coinbase and Circle bought; Illumina, BYD Co., and Kaspi.kz liquidated",
+      "url": "https://seekingalpha.com/news/4679827-cathie-woods-ark-invest-weekly-recap-coinbase-and-circle-bought-illumina-byd-co-and-kaspikz-liquidated?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 6:09 AM ET",
+      "source": "Benzinga",
+      "title": "Why Micron Stock Is Falling Monday",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63905020/why-micron-stock-is-falling-monday-2",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 6:06 AM ET",
+      "source": "Benzinga",
+      "title": "Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI, TOL in Focus",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63904945/stock-market-today-dow-sp-500-futures-mixed-after-trump-calls-for-a-giant-fed-rate-cut-mod-rgti-tol-in-focus",
       "tag": "FED"
     },
     {
-      "time": "Fri 5:05 PM ET",
-      "source": "CNBC",
-      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
-      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "time": "Mon 6:06 AM ET",
+      "source": "MarketWatch",
+      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "tag": "TECH"
+    },
+    {
+      "time": "Mon 6:04 AM ET",
+      "source": "Google News",
+      "title": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 5:04 PM ET",
+      "time": "Mon 6:02 AM ET",
       "source": "Seeking Alpha",
-      "title": "Premium Global Income Split Fund PFD SHS declares CAD 0.0625 dividend",
-      "url": "https://seekingalpha.com/news/4679720-premium-global-income-split-fund-pfd-shs-declares-cad-0_0625-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Euro Area GDP grows 1.3% year-on-year in Q3",
+      "url": "https://seekingalpha.com/news/4679877-eurozone-gdp-grows-04-in-third-quarter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "EARNINGS"
+    },
+    {
+      "time": "Mon 6:02 AM ET",
+      "source": "MarketWatch",
+      "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
+      "url": "https://www.marketwatch.com/story/halle-berry-sells-her-longtime-hollywood-hills-mansion-for-10-5-million-in-just-7-weeks-f96fae15?mod=mw_rss_topstories",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 5:00 PM ET",
-      "source": "Google News",
-      "title": "The Stock Market Just Did This for Only the 13th Time in 56 Years. Here's What History Says Comes Next. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGFkaF8wWFhDM2NmaC1JbzRubF9mdm5SRUVBclZwSXAwYXVKclVUc2dNLVJqQ3dfT0Y0dkFsS1hNWVVlYllfbmFkRG96dThETVZkRFBpbGZnd2RjUmJMeWJ4NVFSdUN4NzNTSWRjQUZMMmp6VFdHNk9YTjJ0WlN4a01lSkF0VU5EWlphdU1DeHd1Vzk3WE9WODVhblkwcng4V3R1TzNfTm95c21mankxZkRB?oc=5",
+      "time": "Mon 6:01 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Biggest stock movers Monday: RGTI, BHF, and more",
+      "url": "https://seekingalpha.com/news/4679874-biggest-stock-movers-monday-rgti-bhf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 4:57 PM ET",
-      "source": "Benzinga",
-      "title": "QUICK SPARK: Bitcoin Eyes Its Worst Week Since November 2022",
-      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63896207/bitcoin-worst-week-since-november-2022-ftx",
-      "tag": "CRYPTO"
-    },
-    {
-      "time": "Fri 4:55 PM ET",
-      "source": "Google News",
-      "title": "1 Reason to Buy Spotify Stock - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3YtcUdWa3lua243ZVo3VGNvcmppVEhuM0l3bndraUplQldXanJ4azVZek1GdzNhVkR5bEpiM3Q5RUYydjlNNTVMWWFadjlrT254YTUxbHBUcVVEX0FyaDlhaEZEbDlsX0VpQTFBQXNJQTh2N25VQTlXSHpJTHhjMFJMOEY1ZFpGUkNNaWFTc3ljOFBCQWc?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 4:52 PM ET",
-      "source": "CNBC",
-      "title": "Bitcoin faces a race against time to prepare for quantum threat",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-      "tag": "CRYPTO"
     }
   ],
   "earnings": [
     {
-      "ticker": "AREC",
+      "ticker": "TOL",
+      "when": "AMC",
+      "note": ""
+    },
+    {
+      "ticker": "ODC",
+      "when": "AMC",
+      "note": ""
+    },
+    {
+      "ticker": "MOMO",
+      "when": "BMO",
+      "note": ""
+    },
+    {
+      "ticker": "CURR",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "SIDU",
+      "ticker": "HTT",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "TORO",
+      "ticker": "AIV",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "PVL",
+      "ticker": "LOT",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "TOUR",
-      "when": "TIME-NOT-SUPPLIED",
-      "note": ""
-    },
-    {
-      "ticker": "AAME",
-      "when": "TIME-NOT-SUPPLIED",
-      "note": ""
-    },
-    {
-      "ticker": "CELU",
-      "when": "TIME-NOT-SUPPLIED",
-      "note": ""
-    },
-    {
-      "ticker": "SCLX",
+      "ticker": "GDEV",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     }
   ],
   "watch": [
-    "Risk snapshot at sweep: VIX 21.81, 10Y 5.016%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: EVRL +220.12% on 90,573,545 volume — check its news catalyst before touching it."
+    "Risk snapshot at sweep: VIX 22.04, 10Y 5.026%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: ZCMD +201.09% on 77,383,561 volume — check its news catalyst before touching it.",
+    "Reporting before the open: MOMO — expect gap moves and sympathy reads in their sectors."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError"
 };
