@@ -1,353 +1,354 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 8, 2026 · 3:47 PM PT",
-  "tradingDate": "Tue Dec 8",
+  "generatedAtPT": "Dec 9, 2026 · 7:41 PM PT",
+  "tradingDate": "Wed Dec 9",
   "futures": [
     {
       "label": "VIX",
-      "value": "21.83",
-      "chg": "-6.15%"
+      "value": "20.73",
+      "chg": "-5.04%"
     },
     {
       "label": "US 10Y",
-      "value": "5.012%",
-      "chg": "+0.1599%"
+      "value": "4.943%",
+      "chg": "+0.1215%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "82.16",
-      "chg": "-0.16%"
+      "value": "81.78",
+      "chg": "-0.28%"
     },
     {
       "label": "GOLD",
-      "value": "3,778.40",
-      "chg": "-0.49%"
+      "value": "3,806.30",
+      "chg": "+0.12%"
     },
     {
       "label": "DXY",
-      "value": "104.744",
-      "chg": "+UNCH%"
+      "value": "104.646",
+      "chg": "-0.01%"
     },
     {
       "label": "BITCOIN",
-      "value": "47,414.87",
-      "chg": "-0.39%"
+      "value": "49,020.06",
+      "chg": "+3.01%"
     }
   ],
   "movers": [
     {
-      "ticker": "NXTC",
-      "price": "8.10",
-      "chg": "+86.85%",
-      "volume": "2,238",
-      "catalyst": "Avere Therapeutics Announces $500 Million Private Placement to Support Development of Once-Weekly Oral IL-23 Therapy AVR-001",
-      "source": "prnewswire.com",
-      "url": "https://www.prnewswire.com/news-releases/avere-therapeutics-announces-500-million-private-placement-to-support-development-of-once-weekly-oral-il-23-therapy-avr-001-302846694.html",
+      "ticker": "CODX",
+      "price": "2.63",
+      "chg": "+128.70%",
+      "volume": "17,630,458",
+      "catalyst": "Co-Diagnostics joint venture CoSara clearance in India",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/co-diagnostics-joint-venture-cosara-clearance-in-india-thefly-news",
       "spark": [
-        7.19,
-        7.5,
-        8.24,
-        8.67,
-        6.45
+        1.63,
+        1.41,
+        1.18,
+        1.15,
+        1.36
+      ]
+    },
+    {
+      "ticker": "MOBX",
+      "price": "1.58",
+      "chg": "+68.91%",
+      "volume": "62,744,402",
+      "catalyst": "Why Is Penny Stock Mobix Labs (MOBX) Up 84% Today?",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/why-is-penny-stock-mobix-labs-mobx-up-84-today",
+      "spark": [
+        1.22,
+        1.14,
+        1.03,
+        0.94,
+        1.75
+      ]
+    },
+    {
+      "ticker": "HUBC",
+      "price": "0.85",
+      "chg": "+53.69%",
+      "volume": "10,585,067",
+      "catalyst": "HUB Cyber Security enters LOI for $350M Brazilian Transition Metals combination",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/hub-cyber-security-enters-loi-for-350m-brazilian-transition-metals-combination-thefly-news",
+      "spark": [
+        0.86,
+        0.71,
+        0.66,
+        0.55,
+        0.67
+      ]
+    },
+    {
+      "ticker": "GDHG",
+      "price": "3.79",
+      "chg": "+48.43%",
+      "volume": "10,809,781",
+      "catalyst": "Golden Heaven trading halted, news pending",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/golden-heaven-trading-halted-news-pending-thefly-news",
+      "spark": [
+        4.03,
+        3.56,
+        3.24,
+        2.55,
+        2.05
+      ]
+    },
+    {
+      "ticker": "NUS",
+      "price": "5.12",
+      "chg": "+41.83%",
+      "volume": "701,458",
+      "catalyst": "Nu Skin to be acquired by investment group for $5.30 per share in cash",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/nu-skin-to-be-acquired-by-investment-group-for-5-30-per-share-in-cash-thefly-news",
+      "spark": [
+        3.94,
+        3.83,
+        3.7,
+        3.61,
+        5.16
+      ]
+    },
+    {
+      "ticker": "MBX",
+      "price": "68.83",
+      "chg": "+40.50%",
+      "volume": "943,356",
+      "catalyst": "MBX Biosciences announces $400M common stock offering",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/mbx-biosciences-announces-400m-common-stock-offering-thefly-news",
+      "spark": [
+        60.71,
+        60.67,
+        58.07,
+        48.99,
+        80.38
       ]
     },
     {
       "ticker": "AUID",
-      "price": "0.41",
-      "chg": "+81.72%",
-      "volume": "181,357,510",
-      "catalyst": "Why Is Penny Stock authID (AUID) Up 74% Today?",
+      "price": "0.55",
+      "chg": "+38.22%",
+      "volume": "118,586,450",
+      "catalyst": "authID announces pricing of $1M registered direct offering",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-penny-stock-authid-auid-up-74-today",
+      "url": "https://www.tipranks.com/news/the-fly/authid-announces-pricing-of-1m-registered-direct-offering-thefly-news",
       "spark": [
-        0.16,
         0.42,
         0.39,
         0.23,
-        0.4
+        0.4,
+        0.44
       ]
     },
     {
-      "ticker": "CRE",
-      "price": "3.65",
-      "chg": "+54.00%",
-      "volume": "20,274,431",
-      "catalyst": "Cre8 Enterprise Ltd trading resumes",
+      "ticker": "TOPP",
+      "price": "0.40",
+      "chg": "+32.69%",
+      "volume": "22,754,296",
+      "catalyst": "Toppoint announces 1-for-5 reverse stock split",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/cre8-enterprise-ltd-trading-resumes-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/toppoint-announces-1-for-5-reverse-stock-split-thefly-news",
       "spark": [
-        2.44,
-        2.42,
-        2.4,
-        2.37,
-        3.32
-      ]
-    },
-    {
-      "ticker": "STAK",
-      "price": "2.77",
-      "chg": "+36.45%",
-      "volume": "19,543,317",
-      "catalyst": "Which 3 Penny Stocks Are on Investorsâ Radar Today, November 10?",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/article/which-3-penny-stocks-are-on-investors-radar-today-november-10",
-      "spark": [
-        2.51,
-        2.55,
-        2.64,
-        2.03,
-        1.43
-      ]
-    },
-    {
-      "ticker": "MBIO",
-      "price": "0.33",
-      "chg": "+32.16%",
-      "volume": "42,484,728",
-      "catalyst": "Mustang Bio granted orphan drug designation by FDA for MB-101",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/mustang-bio-granted-orphan-drug-designation-by-fda-for-mb-101-thefly",
-      "spark": [
-        0.29,
-        0.27,
-        0.27,
-        0.25,
-        0.23
-      ]
-    },
-    {
-      "ticker": "LGHL",
-      "price": "0.91",
-      "chg": "+26.75%",
-      "volume": "10,162,739",
-      "catalyst": "Lion Group announces reallocation of part of its digital-asset treasury",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/lion-group-announces-reallocation-of-part-of-its-digital-asset-treasury-thefly-news",
-      "spark": [
-        0.9,
-        0.93,
-        0.84,
-        0.71,
-        0.78
-      ]
-    },
-    {
-      "ticker": "IMCC",
-      "price": "0.39",
-      "chg": "+26.70%",
-      "volume": "52,054,380",
-      "catalyst": "IM Cannabis announces that SDI advances supplier designation process in Europe",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/im-cannabis-announces-that-sdi-advances-supplier-designation-process-in-europe-thefly-news",
-      "spark": [
-        0.57,
-        0.46,
-        0.37,
+        0.36,
+        0.33,
+        0.36,
         0.31,
         0.43
       ]
     },
     {
-      "ticker": "TWG",
-      "price": "2.81",
-      "chg": "+26.01%",
-      "volume": "4,972,911",
-      "catalyst": "Top Wealth Group regains Nasdaq minimum bid price compliance",
+      "ticker": "JTAI",
+      "price": "0.65",
+      "chg": "+32.14%",
+      "volume": "28,168,441",
+      "catalyst": "Jet.AI takes 26% stake in Alberta gas-powered data center developer StratGrid",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/top-wealth-group-regains-nasdaq-minimum-bid-price-compliance-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/jet-ai-takes-26-stake-in-alberta-gas-powered-data-center-developer-stratgrid-thefly-news",
       "spark": [
-        3.9,
-        2.19,
-        1.7,
-        2.23,
-        2.87
+        0.63,
+        0.57,
+        0.51,
+        0.49,
+        0.5
       ]
     },
     {
-      "ticker": "USNA",
-      "price": "18.98",
-      "chg": "+25.28%",
-      "volume": "164,494",
-      "catalyst": "Usana to receive $180M in pre-tax proceeds in connection with Built Brands sale",
+      "ticker": "XHG",
+      "price": "4.03",
+      "chg": "+25.55%",
+      "volume": "5,465,621",
+      "catalyst": "XChange TEC.INC trading resumes",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/usana-to-receive-180m-in-pre-tax-proceeds-in-connection-with-built-brands-sale-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/xchange-tec-inc-trading-resumes-thefly-news",
       "spark": [
-        12.17,
-        12.89,
-        13.7,
-        15.15,
-        17.23
-      ]
-    },
-    {
-      "ticker": "EPSM",
-      "price": "0.84",
-      "chg": "+21.88%",
-      "volume": "442",
-      "catalyst": "Epsium Enterprise appoints Wong Ching Wan as CFO",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/epsium-enterprise-appoints-wong-ching-wan-as-cfo-thefly-news",
-      "spark": [
-        0.81,
-        0.72,
-        0.72,
-        0.69,
-        0.81
+        3.4,
+        3.33,
+        3.21,
+        3.21,
+        7.92
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Tue 7:30 PM ET",
+      "time": "Wed 11:34 PM ET",
       "source": "Seeking Alpha",
-      "title": "U.S. crude stockpiles rose 2.2M barrels last week, API says",
-      "url": "https://seekingalpha.com/news/4680578-u-s-crude-stockpiles-rose-2_2m-barrels-last-week-api-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "ENERGY"
+      "title": "Bristol Myers Squibb reportedly close to $2B acquisition of blood cancer biotech",
+      "url": "https://seekingalpha.com/news/4681036-bristol-myers-squibb-reportedly-close-to-2b-acquisition-of-blood-cancer-biotech?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "DEALS"
     },
     {
-      "time": "Tue 7:26 PM ET",
-      "source": "CNBC",
-      "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-      "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Tue 7:25 PM ET",
+      "time": "Wed 11:29 PM ET",
       "source": "Google News",
-      "title": "Why SailPoint Stock Trounced the Market on Tuesday - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUluUmFUaUxEclg5YjdHVWRNeXE3akhxMnEwVEVFSEUxN2JnVFRJVW9wdndDXzlxWVhfeXF4SXhfQjZtdWZ3ZjdUMVE0VmZ6cVMzRTVHZ3VHdGEwX09RcjlBLWFFZ015VnpkM1J0bGJSS0pyTktJRnJyVWlZdVV1ZXJLYTdiTHQ4RUFYU1gwOFV5c1ItWFRyZV9scnl2ZDlkQVE?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Tue 7:24 PM ET",
-      "source": "CNBC",
-      "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
-      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-      "tag": "TECH"
-    },
-    {
-      "time": "Tue 7:19 PM ET",
-      "source": "CNBC",
-      "title": "Lululemon says it will exit footwear category, reports declining sales",
-      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Tue 7:17 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Elanco upgraded, Zoetis downgraded at Morgan Stanley",
-      "url": "https://seekingalpha.com/news/4680569-elanco-upgraded-zoetis-downgraded-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Tue 7:16 PM ET",
-      "source": "CNBC",
-      "title": "Congress scrambles to avoid government shutdown looming days away",
-      "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Tue 7:15 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Kinder Morgan sees 2027 capex up, adjusted EPS down, dividend rising by a penny",
-      "url": "https://seekingalpha.com/news/4680576-kinder-morgan-sees-2027-capex-up-adjusted-eps-down-dividend-rising-by-a-penny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Tue 7:15 PM ET",
-      "source": "MarketWatch",
-      "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-      "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-      "tag": "TECH"
-    },
-    {
-      "time": "Tue 7:10 PM ET",
-      "source": "Google News",
-      "title": "Stock Market Halts Losing Streak Ahead Of Fed Decision; Software Leads As Anthropic Retests Entry - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2VlRlltRG1PcWRxYlc1X3k3QXN6WEk1cmVZdm1FYjhWZ0I2dnBRNC10MVRabmhRQXpNa0FYeXViUjVBVlJlWVIxejUyVnU0RzFHS3hVMk4yMGNYc2FMdlhJSndmeGcxRTgyalVPcXJ0bXdKQmlkLXl2VXBtcHNnRU5CUnRHZl9qRzdKMG85ZHB1aU5uTS05UXZjZUVzM1NyQk41X3NDN01pVVF0ajEzNFVn?oc=5",
+      "title": "Futures Fall As Nvidia Files 10-Q; CPI Inflation Due - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
       "tag": "FED"
     },
     {
-      "time": "Tue 7:05 PM ET",
-      "source": "Google News",
-      "title": "Why SailPoint Stock Trounced the Market on Tuesday - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGdmUEFhZ2JvMERBdnVlV2FoVEZicTQ2aVM4TnpwNGk3cUFFdV85TXQwOEJJTThabzF5bWpiQUlFSDQ2NjRPOXFzby15ZWxRRW1tbmhNX2Z2dzltRVp5SlZCMDE5WnVHTm5Ob1dSV2VJWUlMMlg3SEZHd3J5TU05WjdXV1k4eDA2bllNRHNiZ1ZXMlhhYVhDVg?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Tue 7:00 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Samsung to acquire Modexus Solutions for $14.5B in all-cash deal",
-      "url": "https://seekingalpha.com/news/4680577-samsung-to-acquire-modexus-solutions-for-14_5b-in-all-cash-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "DEALS"
-    },
-    {
-      "time": "Tue 7:00 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Here are the major earnings before the open Wednesday",
-      "url": "https://seekingalpha.com/news/4680370-here-are-the-major-earnings-before-the-open-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Tue 6:56 PM ET",
+      "time": "Wed 11:25 PM ET",
       "source": "CNBC",
-      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+      "tag": "GEOPOLITICS"
+    },
+    {
+      "time": "Wed 11:13 PM ET",
+      "source": "CNBC",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
       "tag": "TECH"
     },
     {
-      "time": "Tue 6:56 PM ET",
+      "time": "Wed 11:01 PM ET",
       "source": "Seeking Alpha",
-      "title": "Academy Sports raises FY2026 outlook to $6.33B-$6.39B in net sales and authorizes new $1B buyback",
-      "url": "https://seekingalpha.com/news/4680575-academy-sports-raises-fy2026-outlook-to-6_33b-6_39b-in-net-sales-and-authorizes-new-1b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Pinnacle West Capital declares $0.925 dividend",
+      "url": "https://seekingalpha.com/news/4681033-pinnacle-west-capital-declares-0_925-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 11:01 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Marriott Vacations raises dividend by 4% to $0.83",
+      "url": "https://seekingalpha.com/news/4681034-marriott-vacations-raises-dividend-by-4-to-083?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 10:53 PM ET",
+      "source": "Google News",
+      "title": "Why Navan Stock Surged Today - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRm85cTVINU91czdsSWV1Y3VHSTFVNUpWVFBibDgybzR5el9VcDFQSHZlLVFaeDE5U3F6SFpHNExUMnN2YUhuY2VZM1Y5RUR5aEMxZ291T2NMWk9zbWo4MTdfMEROVTVxTUpYakxlM3VTaElpNGRnQ25yYklEc2Jva3RqempJelpvRlRWcWNyazV2Zk55SVpuZA?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 10:46 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Daktronics outlines $18M annualized savings plan while expecting margin pressure to continue in fiscal '27",
+      "url": "https://seekingalpha.com/news/4681032-daktronics-outlines-18m-annualized-savings-plan-while-expecting-margin-pressure-to-continue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 10:36 PM ET",
+      "source": "Google News",
+      "title": "Asian Stock Markets Rise Post-Fed as AI Gains - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTRmOTVuWHR3VUZ5ZFBhU1F5MWFZb1VtVmNmM3NZT0VMWkZTbGk5SVlKMUc5NlpOMFlid2syRHhteHRPTVVOYzg4c2JyVUlBODltVXFpalcxbm9JTU1pQ1EyVjl4MXlLVTR2NDMyRlZJYk1sZTBFR2Z2cmNFRUFKbE90QUJaSXhNcDIteUJXcmU2S1U?oc=5",
+      "tag": "FED"
+    },
+    {
+      "time": "Wed 10:28 PM ET",
+      "source": "FT",
+      "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
+      "url": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Wed 10:23 PM ET",
+      "source": "Google News",
+      "title": "Indian shares may open marginally lower after Fed rate hike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
+      "tag": "FED"
+    },
+    {
+      "time": "Wed 10:20 PM ET",
+      "source": "Google News",
+      "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
+      "tag": "FED"
+    },
+    {
+      "time": "Wed 10:14 PM ET",
+      "source": "FT",
+      "title": "US stocks set to fall as forecasts show more rate rises to come",
+      "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "tag": "FED"
+    },
+    {
+      "time": "Wed 10:13 PM ET",
+      "source": "Google News",
+      "title": "Ensign Group (ENSG) Stock Could Be 20% Overvalued After $1.06B Texas Deal - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX0t6cmxkc3VTb3pNM3A0bDFVWmJiVERYd1lTX25Oc1lxeU1fR09FOGFRWUlNVUVpMnh1SExIcGtRNS14MUFNc0QzcWpMeEtvZ0NhYjBNZzYxM2w4WVg0LUF3cFY2aHFDZzctVzdTYmtObl91dzN6U0ozLWZQbXhBQzJmOWhvdnlRaHNZUmhMMHJ6SU9TYXB4RDVR?oc=5",
       "tag": "DEALS"
+    },
+    {
+      "time": "Wed 10:12 PM ET",
+      "source": "Google News",
+      "title": "Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYU9aYXVNODRMN2tDQ3BzNDdoMVU0QURVbjl3TW9NRTU4RUlmOGRRN0pwM0dxeEhYUW11ck85dGViZzE4UGtQemRKSkJ1S0ZwWGdGaFltc3ByUnN5T3RCUHZOVnotaFVTU2xpZ2MyTGhwME84U1dWOUg1MTZ2QWVHeEF5aTNuTVY3bllodmswbzVVblUxM3Qwc3RLSVlkQQ?oc=5",
+      "tag": "MARKETS"
     }
   ],
   "earnings": [
     {
-      "ticker": "BHP",
+      "ticker": "AVGO",
+      "when": "AMC",
+      "note": ""
+    },
+    {
+      "ticker": "ADBE",
+      "when": "AMC",
+      "note": ""
+    },
+    {
+      "ticker": "CHWY",
+      "when": "BMO",
+      "note": ""
+    },
+    {
+      "ticker": "CPB",
+      "when": "BMO",
+      "note": ""
+    },
+    {
+      "ticker": "MTN",
+      "when": "AMC",
+      "note": ""
+    },
+    {
+      "ticker": "KEN",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "SNPS",
-      "when": "AMC",
-      "note": ""
-    },
-    {
-      "ticker": "AZO",
+      "ticker": "PLAB",
       "when": "BMO",
       "note": ""
     },
     {
-      "ticker": "CASY",
-      "when": "AMC",
-      "note": ""
-    },
-    {
-      "ticker": "SAIL",
-      "when": "BMO",
-      "note": ""
-    },
-    {
-      "ticker": "GME",
-      "when": "BMO",
-      "note": ""
-    },
-    {
-      "ticker": "LULU",
-      "when": "AMC",
-      "note": ""
-    },
-    {
-      "ticker": "NAVN",
-      "when": "AMC",
+      "ticker": "VRSA",
+      "when": "TIME-NOT-SUPPLIED",
       "note": ""
     }
   ],
   "watch": [
-    "Risk snapshot at sweep: VIX 21.83, 10Y 5.012%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: NXTC +86.85% on 2,238 volume — check its news catalyst before touching it.",
-    "Reporting before the open: AZO, SAIL, GME — expect gap moves and sympathy reads in their sectors."
+    "Risk snapshot at sweep: VIX 20.73, 10Y 4.943%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: CODX +128.70% on 17,630,458 volume — check its news catalyst before touching it.",
+    "Reporting before the open: CHWY, CPB, PLAB — expect gap moves and sympathy reads in their sectors.",
+    "Overnight risk headline: U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says"
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError"
 };
