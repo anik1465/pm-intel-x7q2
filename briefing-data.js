@@ -1,353 +1,352 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 11, 2026 · 10:10 PM PT",
-  "tradingDate": "Fri Dec 11",
+  "generatedAtPT": "Dec 14, 2026 · 8:22 AM PT",
+  "tradingDate": "Mon Dec 14",
   "futures": [
     {
       "label": "VIX",
-      "value": "23.25",
-      "chg": "-11.36%"
+      "value": "22.03",
+      "chg": "-5.25%"
     },
     {
       "label": "US 10Y",
-      "value": "4.895%",
-      "chg": "-0.6898%"
+      "value": "4.877%",
+      "chg": "-0.1229%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "76.95",
-      "chg": "-6.06%"
+      "value": "77.86",
+      "chg": "+0.85%"
     },
     {
       "label": "GOLD",
-      "value": "3,753.40",
-      "chg": "+0.20%"
+      "value": "3,696.90",
+      "chg": "-1.25%"
     },
     {
       "label": "DXY",
-      "value": "105.493",
-      "chg": "-0.17%"
+      "value": "105.883",
+      "chg": "+0.36%"
     },
     {
       "label": "BITCOIN",
-      "value": "47,474.32",
-      "chg": "+2.05%"
+      "value": "47,121.77",
+      "chg": "-1.72%"
     }
   ],
   "movers": [
     {
       "ticker": "GNLN",
-      "price": "1.36",
-      "chg": "+180.41%",
-      "volume": "38,864,683",
+      "price": "1.94",
+      "chg": "+68.70%",
+      "volume": "37,009,492",
       "catalyst": "Why Is Penny Stock Greenlane (GNLN) Up 149% Today?",
       "source": "tipranks.com",
       "url": "https://www.tipranks.com/news/why-is-penny-stock-greenlane-gnln-up-149-today",
       "spark": [
         0.5,
         0.5,
-        0.5,
         0.49,
-        1.15
-      ]
-    },
-    {
-      "ticker": "SLNH",
-      "price": "0.50",
-      "chg": "+58.89%",
-      "volume": "69,331,770",
-      "catalyst": "Soluna Holdings, Applied Digital close Dorothy 3 joint venture",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/soluna-holdings-applied-digital-close-dorothy-3-joint-venture-thefly-news",
-      "spark": [
-        0.33,
-        0.3,
-        0.34,
-        0.32,
-        0.29
-      ]
-    },
-    {
-      "ticker": "YSXT",
-      "price": "4.40",
-      "chg": "+31.74%",
-      "volume": "20,550,354",
-      "catalyst": "YSX Tech trading halted, volatility trading pause",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/ysx-tech-trading-halted-volatility-trading-pause-thefly-news",
-      "spark": [
-        1.28,
-        0.83,
-        0.53,
-        3.34,
-        2.96
-      ]
-    },
-    {
-      "ticker": "XTLB",
-      "price": "1.57",
-      "chg": "+28.69%",
-      "volume": "24,204,390",
-      "catalyst": "XTL Biopharmaceuticals Ltd. to Hold Extraordinary General Meeting to Approve Name Change to Psyga Ltd., CEO Appointment, and US$1,000,000 Pr",
-      "source": "nasdaq.com",
-      "url": "https://www.nasdaq.com/articles/xtl-biopharmaceuticals-ltd-hold-extraordinary-general-meeting-approve-name-change-psyga",
-      "spark": [
-        1.22,
-        1.31,
-        1.25,
-        1.22,
+        1.15,
         1.89
       ]
     },
     {
-      "ticker": "XHG",
-      "price": "3.71",
-      "chg": "+27.93%",
-      "volume": "4,722,267",
-      "catalyst": "XChange TEC.INC trading resumes",
+      "ticker": "MSAI",
+      "price": "3.80",
+      "chg": "+67.40%",
+      "volume": "24,961,948",
+      "catalyst": "Multisensor AI Holdings Inc trading halted, volatility trading pause",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/xchange-tec-inc-trading-resumes-thefly-news-2",
+      "url": "https://www.tipranks.com/news/the-fly/multisensor-ai-holdings-inc-trading-halted-volatility-trading-pause-thefly-news",
       "spark": [
-        3.21,
-        3.21,
-        7.92,
-        2.9,
-        2.56
-      ]
-    },
-    {
-      "ticker": "BRNX",
-      "price": "0.71",
-      "chg": "+27.72%",
-      "volume": "27,839,286",
-      "catalyst": "Brenx registers to sell 4.89M ordinary shares for holders",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/brenx-registers-to-sell-4-89m-ordinary-shares-for-holders-thefly-news",
-      "spark": [
-        0.82,
-        0.7,
-        0.5,
-        0.56,
-        0.72
-      ]
-    },
-    {
-      "ticker": "EDTK",
-      "price": "1.17",
-      "chg": "+25.66%",
-      "volume": "272",
-      "catalyst": "Skillful Craftsman Education Technology appoints Xinyue Zhang as CFO",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/skillful-craftsman-education-technology-appoints-xinyue-zhang-as-cfo-thefly-news",
-      "spark": [
-        1.0,
-        0.99,
-        1.01,
-        0.94,
-        0.9
-      ]
-    },
-    {
-      "ticker": "NTRB",
-      "price": "7.19",
-      "chg": "+23.07%",
-      "volume": "333",
-      "catalyst": "Nutriband announces progress on manufacturing process for Aversa technology",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/nutriband-announces-progress-on-manufacturing-process-for-aversa-technology-thefly-news",
-      "spark": [
-        6.27,
-        6.86,
-        6.48,
-        5.84,
-        5.89
-      ]
-    },
-    {
-      "ticker": "SFIX",
-      "price": "2.67",
-      "chg": "+20.27%",
-      "volume": "535,482",
-      "catalyst": "Stitch Fix Woos Holiday Shoppers With Shoppable Gift Guides",
-      "source": "pymnts.com",
-      "url": "https://www.pymnts.com/earnings/2026/stitch-fix-woos-holiday-shoppers-with-shoppable-gift-guides/",
-      "spark": [
-        2.22,
-        2.28,
         2.34,
-        2.22,
-        3.45
+        2.28,
+        2.07,
+        2.27,
+        3.65
       ]
     },
     {
-      "ticker": "BXBL",
-      "price": "0.83",
-      "chg": "+20.16%",
-      "volume": "41,658",
-      "catalyst": "Boxabl appoints Timothy Goldsmith to board of directors",
+      "ticker": "ICU",
+      "price": "0.92",
+      "chg": "+45.61%",
+      "volume": "45,120,057",
+      "catalyst": "Why Is Penny Stock SeaStar Medical (ICU) Up Today?",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/boxabl-appoints-timothy-goldsmith-to-board-of-directors-thefly-news",
+      "url": "https://www.tipranks.com/news/why-is-penny-stock-seastar-medical-icu-up-today",
+      "spark": [
+        0.58,
+        0.58,
+        0.61,
+        0.63,
+        0.8
+      ]
+    },
+    {
+      "ticker": "FFAI",
+      "price": "0.12",
+      "chg": "+32.17%",
+      "volume": "150,066,259",
+      "catalyst": "Why Is Penny Stock Faraday Future Intelligent Electric (FFAI) Up 77% Today?",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/why-is-penny-stock-faraday-future-intelligent-electric-ffai-up-77-today",
+      "spark": [
+        0.09,
+        0.15,
+        0.1,
+        0.09,
+        0.12
+      ]
+    },
+    {
+      "ticker": "YMAT",
+      "price": "2.73",
+      "chg": "+28.77%",
+      "volume": "4,152,866",
+      "catalyst": "J-Star to file Nasdaq compliance plan as public float tops 500,000",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/j-star-to-file-nasdaq-compliance-plan-as-public-float-tops-500000-thefly-news",
+      "spark": [
+        4.16,
+        3.36,
+        2.89,
+        2.12,
+        2.49
+      ]
+    },
+    {
+      "ticker": "TWG",
+      "price": "1.71",
+      "chg": "+27.61%",
+      "volume": "466,942",
+      "catalyst": "Top Wealth Group regains Nasdaq minimum bid price compliance",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/top-wealth-group-regains-nasdaq-minimum-bid-price-compliance-thefly-news",
+      "spark": [
+        2.87,
+        2.08,
+        1.7,
+        1.34,
+        1.55
+      ]
+    },
+    {
+      "ticker": "YSXT",
+      "price": "3.66",
+      "chg": "+23.65%",
+      "volume": "6,691,977",
+      "catalyst": "YSX Tech trading halted, volatility trading pause",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/ysx-tech-trading-halted-volatility-trading-pause-thefly-news",
       "spark": [
         0.83,
-        0.79,
-        0.78,
-        0.69,
-        0.71
+        0.53,
+        3.34,
+        2.96,
+        1.81
+      ]
+    },
+    {
+      "ticker": "AKAN",
+      "price": "1.79",
+      "chg": "+23.10%",
+      "volume": "3,085,851",
+      "catalyst": "Which 3 Penny Stocks Are on Investorsâ Radar Today?",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/article/which-3-penny-stocks-are-on-investors-radar-today",
+      "spark": [
+        2.05,
+        1.78,
+        1.6,
+        1.45,
+        1.71
+      ]
+    },
+    {
+      "ticker": "XLAB",
+      "price": "2.53",
+      "chg": "+21.64%",
+      "volume": "1,915,531",
+      "catalyst": "Exascale enters non-binding letter of intent with Compal Electronics",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/exascale-enters-non-binding-letter-of-intent-with-compal-electronics-thefly-news",
+      "spark": [
+        1.79,
+        1.92,
+        1.83,
+        2.08,
+        2.83
+      ]
+    },
+    {
+      "ticker": "XPON",
+      "price": "2.89",
+      "chg": "+20.17%",
+      "volume": "30,234,715",
+      "catalyst": "Solidion to acquire Expion Energyâs lithium iron phosphate battery business",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/solidion-to-acquire-expion-energys-lithium-iron-phosphate-battery-business-thefly-news",
+      "spark": [
+        2.2,
+        2.28,
+        2.27,
+        2.41,
+        2.18
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Sat 1:20 AM ET",
-      "source": "Google News",
-      "title": "Damai Entertainment Holdings (SEHK:1060) Stock Could Be 30% Undervalued On Cash Flow - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWFVTOTJSSWhUMVlrVXdhYlU5d3kwWEVJVUFBSmlTNUI5c2NDSzNQUHN6UmhITXJUY21jWThhU2Z1ekRqeUJTQXJ6c2R4LTRYbGRhUmQtU09fdExmcHZ3dXZaaDNGMzN5ck44ZFp2VkVNM1R2TEtEeG1uck15TDBydGJ3REpqWTdmSWVyMmtMN3NVbmN0blNpNU1yWkJLdlEyOXZreDR3?oc=5",
+      "time": "Mon 12:20 PM ET",
+      "source": "Benzinga",
+      "title": "Sandisk Stock Is Soaring Monday: What's Going On?",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64125146/sandisk-stock-is-soaring-monday-whats-going-on",
       "tag": "MARKETS"
     },
     {
-      "time": "Sat 1:20 AM ET",
-      "source": "Google News",
-      "title": "Inditex (BME:ITX) Stock May Trade At A Premium As Profit Growth Continues - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaUNQV2RSNjdnbFN0aDJ5V3hVWlhRRVVwVUF2TEZFc3dWU05lVWE5WGh5OVVSMTZJOTBfb2JjUjhUTzVrZFZVLWxCZmZITFlIbk5sU0cyaTdVUTNETWg3TkFieHZORkVBdDBHaHd4cXZCaXFYcTZTdmVDOTF1X0FTRExpLWxBeURfbWdaSUJXTnhtX2Jv?oc=5",
+      "time": "Mon 12:20 PM ET",
+      "source": "Seeking Alpha",
+      "title": "National Capital Bancorp drops 12% to a new 52-week low",
+      "url": "https://seekingalpha.com/news/4682188-national-capital-bancorp-drops-12-percent-to-a-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 12:20 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment",
+      "url": "https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "EARNINGS"
     },
     {
-      "time": "Sat 1:19 AM ET",
-      "source": "Google News",
-      "title": "DMG MORI (XTRA:GIL) Stock Could Be 47% Undervalued On Cash Flow - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1l3TldqT2dTX3YwazZ2XzlxTWRoSTNJZm9Qb1owclN1MWFSM29kZHRYSG1TWUJlWURoREFRVWgtdjVVVFkxbjFJbVplRjhkWnB5NVlXa2dCMVYwYkphUXVGazRVa3kxalR5VUk5dFBpbWo3VllJRGRUb2hZa0dEaWpCcGx1NmdTQ2hNMHJMUGJ2dw?oc=5",
+      "time": "Mon 12:20 PM ET",
+      "source": "Seeking Alpha",
+      "title": "IRulya Therapeutics gains over 17% as shares rebound from a four-day slide",
+      "url": "https://seekingalpha.com/news/4682179-irulya-therapeutics-gains-over-17-as-shares-rebound-from-a-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Sat 1:18 AM ET",
-      "source": "Google News",
-      "title": "Orkla (OB:ORK) Stock Looks Below Fair Value Following Its 73% Run - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOakFfQnFlWmpzMDJ4Z2F2WUxmTGs0ajZLTFcyTW80Uy03cnRBX3EwaDMwRFNxTmFTNjJxRkRhQ0RHazZTZmpRNERuYlQ0UnJmVEZta1RxLWR5VldiTUdTeVpGUjlSc044QTBKRkw4SkkyVGhrN3N3ZGdsVEpKYjJZSEFDSnk0djJWTmJtQy1XVlJXWk0?oc=5",
+      "time": "Mon 12:19 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Rio Tinto to sell 60% stake in Borates at $1.7B valuation, sees $12B of capital release initiatives",
+      "url": "https://seekingalpha.com/news/4682215-rio-tinto-to-sell-60-stake-in-borates-at-17b-valuation-sees-12b-of-capital-release-initiatives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Sat 1:15 AM ET",
-      "source": "Google News",
-      "title": "LuxExperience B.V (NYSE:LUXE) Stock Looks Undervalued Even As Sales Stay In Focus - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFV2a2Nva25aRzVrQ24wbWU3VU1Jbmh4SWN5dVlOaEVPMTA5cF9kTXhFdThzcldVMTY0dVRvTWprTXI2U2VhQXJzb19ONnJjM215VXYzM0Q2aS1wM25hRGlPLVMtT3RHMEM0SUdna0tNXzRwemtRcWN3ZlhtVXdSNnBNeFd3MmE3TEdWTTFhR3hMdTZKQlRj?oc=5",
+      "time": "Mon 12:19 PM ET",
+      "source": "Seeking Alpha",
+      "title": "SELLAS Life Sciences drops 10% as preliminary Phase 2 data show 89% response rate",
+      "url": "https://seekingalpha.com/news/4682207-sellas-life-sciences-drops-10-percent-as-preliminary-phase-2-data-show-89-percent-response?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "FED"
+    },
+    {
+      "time": "Mon 12:18 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Quantum eMotion advances 16%, extending its one-month gain",
+      "url": "https://seekingalpha.com/news/4682190-quantum-emotion-advances-16-extending-its-one-month-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Sat 1:00 AM ET",
-      "source": "FT",
-      "title": "How to tell whether AI is safe",
-      "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+      "time": "Mon 12:18 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Damora Therapeutics advances 17% after two back-to-back lower sessions",
+      "url": "https://seekingalpha.com/news/4682185-damora-therapeutics-advances-17-after-two-back-to-back-lower-sessions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 12:15 PM ET",
+      "source": "Google News",
+      "title": "Is a Stock Market Crash Coming in 2027? Here's What History Says. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzVWX25POUtaZlVzUWZaeTE3U3p6emg3SHlaTlpaV2VVTnJZcjFSaWFENHRUX1BXaWlraWxlVHkyVnNTLWxLalRQNDhab2pmcndweGgxaEdDa2pEdS01YURNM21COEtTMW5BOGt5OFZ6WnZNZjhPQWlyZTR2ZlN2MnVoY2xqandkX2toR3M5MmVGOHNwa0taQmxRbkJocm0waFdaa0w2SUc?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 12:11 PM ET",
+      "source": "MarketWatch",
+      "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
+      "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
       "tag": "TECH"
     },
     {
-      "time": "Sat 1:00 AM ET",
-      "source": "FT",
-      "title": "Britain’s fatal laughter",
-      "url": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
+      "time": "Mon 12:09 PM ET",
+      "source": "CNBC",
+      "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+      "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
       "tag": "MARKETS"
     },
     {
-      "time": "Sat 1:00 AM ET",
-      "source": "FT",
-      "title": "The booming business of being alone",
-      "url": "https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Sat 12:21 AM ET",
+      "time": "Mon 12:00 PM ET",
       "source": "Google News",
-      "title": "Wienerberger (WBAG:WIE) Stock Could Look Pricey Given Its Current Earnings Profile - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmNGeUlScXBCaXZxMURGblJhbTduRERnVHQ0RGRNOE10SmZzeFJvY013Z095N3pxUENZTUtjY080REpFeFJCT3pubWwzZnd1MzlKOV90cTRzMjg5bFByUWlUSDBYa0Rmel9RY0lCZjhJMFpVTTRubFJEOUtQMjQyVkV1ZEoxaXVDMmxqc1Rsb0VEVWhMQ2xXVEl2eE9VYjg?oc=5",
+      "title": "E-mini S&P 500 - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16Z2RneEtJS3hnU3VuZDZvUU5DRDlDajhNTFVQckxCeXFBYjBkazFSajFwenZnb1dOam9STnFmd0JQY29iQ1JIMmhKQWVuRzNkZGhmZkNXSXdjS2FvWUE2WFVickRvTkQzd3d2RUloeG1jRTJoNlZjSA?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 11:41 PM ET",
+      "time": "Mon 11:54 AM ET",
       "source": "Google News",
-      "title": "Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+      "title": "GE Vernova Rises 4% on Citi Upgrade as Analyst Says Stock Is “Discounting Materially Slower Growth” - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnE3Yko1NXRpeW9XdlBPTy1UZTZBVXJ4RXYzVVF4N05VMnpOV1MzVkJEYUJ5bXR2cFdWZHdBS3NkdlNaVmdmRlg3S3pCOXJRMjdyTElWckVnckQxQkc4dVFZaFp2bVlNOHlRa2NaaF9sNkhHaHRJTElvU3dtNWhqa1l0eFhoWm1weHNobnI1ZXBGQQ?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 10:48 PM ET",
-      "source": "Google News",
-      "title": "Vivid Seats Inc. Receives Nasdaq Non-Compliance Notice Over $15.0 Million Market Value Requirement - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTnQwbk5HeHJHN1NuUXE4Z09rWFRKQ29YMm1TVWNxdjJlbFVkWVRUZTRXNlBUU2lGV2hSd2ZaXzYwdS1FZkw0UzN6U0JiMS1sOUlxUFYzVU45aDlsOUtjMUtMNl9qYkV2cjNBZXNsUmZMTWhLRGZkY3EtenB2NE5yU1I0WE9ibTRtTzloWFBIMGRpZEZQY2dVZzNwQnhJQUpOVjZndzRYUHB2ejF6Q0hkbUQwVlBvQQ?oc=5",
+      "time": "Mon 11:54 AM ET",
+      "source": "CNBC",
+      "title": "Surging demand for office space gives new life to the Chrysler Building",
+      "url": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 10:39 PM ET",
-      "source": "Google News",
-      "title": "Li Auto (LI) is Suddenly on Investors’ Radar. Here’s What You Should Know - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0RjQWNKbzkxZGRGY0tPOWYwYzhrYzJDSXpQLWNvUnk2QjQ3M2hLbW1nN20wLWR2ZkUyZTJBXzYwMzQ3LW1xODhiZ1hyX0ZzYjlJOWJ5TlBSaS1MN2xFRXF3ejBMTGRELWtqTUNPdlJuVHBCU2dwcXlmRDFaRkdKcTVKdnlWWVhEaWo4ZkNDSHI5VXRCLWlLZVFB?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 10:37 PM ET",
-      "source": "Google News",
-      "title": "U.S. Stock Market Overnight Trading Hits 53 Trillion Won in First Week - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGVkaS1tODk2Vmk3WTBONkhSLW05STZmQjM4VVdGWER6SlU3eWpLcWUyeVBCNElBdGN3cjBsUi1zdm1DUTZJTTB0S3o1UENHeDNBbUZxb1Uwb1dXdUVPaWl3OXZyX0t0M3lVZ1RiR2VNdUNRTlRMdUVXTERnakRDeFRQZUgxMk5UcTVxTWF3?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 10:30 PM ET",
-      "source": "MarketWatch",
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 10:28 PM ET",
-      "source": "Google News",
-      "title": "Fulcrum Therapeutics Announces Updated Timing for 1-for-30 Reverse Stock Split - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXo5X0JSdXdXWTdGTmtfMG1mNnJWSTF4T3ZTUGRDSXgxbDBpVjlCUDZOV2kxcUx2RUR4bmtQWU1QTXBETUNqcnc5S0FjcDlpVlBDWHJwVEtZZkdtYm5Td3phVUxwWWxjLXZ1UGxBWWt4S1k3cU5wNDhwNmpBRkZZZWhFTEI3THBvQnpJcUREMVJsSm9xcFdnckl2VnFQWXBGMGxVSA?oc=5",
+      "time": "Mon 11:54 AM ET",
+      "source": "Benzinga",
+      "title": "Why Is Anthropic Stock Gaining Monday?",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64123139/why-is-anthropic-stock-gaining-monday",
       "tag": "MARKETS"
     }
   ],
   "earnings": [
     {
-      "ticker": "JOUT",
-      "when": "BMO",
+      "ticker": "ORCL",
+      "when": "AMC",
       "note": ""
     },
     {
-      "ticker": "MSB",
+      "ticker": "ABVX",
+      "when": "AMC",
+      "note": ""
+    },
+    {
+      "ticker": "KMTS",
+      "when": "AMC",
+      "note": ""
+    },
+    {
+      "ticker": "HTT",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "AREC",
+      "ticker": "PLAY",
+      "when": "AMC",
+      "note": ""
+    },
+    {
+      "ticker": "AIV",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     },
     {
-      "ticker": "AXR",
-      "when": "TIME-NOT-SUPPLIED",
+      "ticker": "ELVA",
+      "when": "AMC",
       "note": ""
     },
     {
-      "ticker": "SIDU",
-      "when": "TIME-NOT-SUPPLIED",
-      "note": ""
-    },
-    {
-      "ticker": "PFX",
-      "when": "TIME-NOT-SUPPLIED",
-      "note": ""
-    },
-    {
-      "ticker": "PVL",
-      "when": "TIME-NOT-SUPPLIED",
-      "note": ""
-    },
-    {
-      "ticker": "TOUR",
+      "ticker": "GDEV",
       "when": "TIME-NOT-SUPPLIED",
       "note": ""
     }
   ],
   "watch": [
-    "Risk snapshot at sweep: VIX 23.25, 10Y 4.895%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: GNLN +180.41% on 38,864,683 volume — check its news catalyst before touching it.",
-    "Reporting before the open: JOUT — expect gap moves and sympathy reads in their sectors."
+    "Risk snapshot at sweep: VIX 22.03, 10Y 4.877%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: GNLN +68.70% on 37,009,492 volume — check its news catalyst before touching it."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError"
 };
