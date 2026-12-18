@@ -1,311 +1,311 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 17, 2026 · 10:04 AM PT",
-  "tradingDate": "Thu Dec 17",
+  "generatedAtPT": "Dec 18, 2026 · 9:53 AM PT",
+  "tradingDate": "Fri Dec 18",
   "futures": [
     {
       "label": "VIX",
-      "value": "20.58",
-      "chg": "-13.42%"
+      "value": "18.28",
+      "chg": "-10.30%"
     },
     {
       "label": "US 10Y",
       "value": "4.979%",
-      "chg": "+1.716%"
+      "chg": "+0.1609%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "81.25",
-      "chg": "+3.71%"
+      "value": "81.76",
+      "chg": "+0.31%"
     },
     {
       "label": "GOLD",
-      "value": "3,729.40",
-      "chg": "+2.49%"
+      "value": "3,672.30",
+      "chg": "-1.67%"
     },
     {
       "label": "DXY",
-      "value": "106.177",
-      "chg": "-0.41%"
+      "value": "106.295",
+      "chg": "+0.24%"
     },
     {
       "label": "BITCOIN",
-      "value": "46,237.73",
-      "chg": "+5.65%"
+      "value": "45,722.39",
+      "chg": "-0.71%"
     }
   ],
   "movers": [
     {
-      "ticker": "WIMI",
-      "price": "1.48",
-      "chg": "+269.67%",
-      "volume": "133,757,768",
-      "catalyst": "Why Is Penny Stock WiMi Hologram Cloud (WIMI) Up 226% Today?",
+      "ticker": "JUNS",
+      "price": "3.19",
+      "chg": "+218.68%",
+      "volume": "22,327,453",
+      "catalyst": "Why Is Penny Stock Jupiter Neurosciences (JUNS) Up 298% Today?",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-penny-stock-wimi-hologram-cloud-wimi-up-226-today",
+      "url": "https://www.tipranks.com/news/why-is-penny-stock-jupiter-neurosciences-juns-up-298-today",
       "spark": [
-        0.44,
-        0.46,
-        0.44,
-        0.4,
-        1.4
-      ]
-    },
-    {
-      "ticker": "LVWR",
-      "price": "0.27",
-      "chg": "+84.96%",
-      "volume": "112,100,122",
-      "catalyst": "LiveWire commences voluntary Chapter 11 cases for sale process",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/livewire-commences-voluntary-chapter-11-cases-for-sale-process-thefly-news",
-      "spark": [
-        0.5,
-        0.33,
-        0.19,
-        0.15,
-        0.25
-      ]
-    },
-    {
-      "ticker": "IMCC",
-      "price": "0.61",
-      "chg": "+66.93%",
-      "volume": "83,950,121",
-      "catalyst": "IM Cannabis enters licensing agreement with StickIt Technologies",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/im-cannabis-enters-licensing-agreement-with-stickit-technologies-thefly-news",
-      "spark": [
-        0.4,
-        0.38,
-        0.36,
-        0.37,
-        0.57
-      ]
-    },
-    {
-      "ticker": "OCC",
-      "price": "11.21",
-      "chg": "+39.26%",
-      "volume": "1,749,764",
-      "catalyst": "OCC Welcomes IEX to its Growing Roster of Participant Exchanges",
-      "source": "businesswire.com",
-      "url": "https://www.businesswire.com/news/home/20261005977115/en/OCC-Welcomes-IEX-to-its-Growing-Roster-of-Participant-Exchanges/",
-      "spark": [
-        7.72,
-        7.48,
-        7.2,
-        8.05,
-        13.06
-      ]
-    },
-    {
-      "ticker": "WOLF",
-      "price": "28.42",
-      "chg": "+31.33%",
-      "volume": "2,092,603",
-      "catalyst": "Why Wolfspeed Stock Is Getting a Big Boost from Micron",
-      "source": "barrons.com",
-      "url": "https://www.barrons.com/articles/wolfspeed-stock-price-micron-technology-chips-c3df44dc",
-      "spark": [
-        17.83,
-        18.04,
-        20.4,
-        21.64,
-        29.26
-      ]
-    },
-    {
-      "ticker": "PPCB",
-      "price": "4.75",
-      "chg": "+30.85%",
-      "volume": "3,044,184",
-      "catalyst": "Propanc Biopharma reports preclinical PRP data",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/propanc-biopharma-reports-preclinical-prp-data-thefly-news",
-      "spark": [
-        1.94,
-        1.87,
-        3.66,
-        3.63,
-        4.4
-      ]
-    },
-    {
-      "ticker": "XPON",
-      "price": "1.29",
-      "chg": "+29.00%",
-      "volume": "6,400,093",
-      "catalyst": "Solidion to acquire Expion Energyâs lithium iron phosphate battery business",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/solidion-to-acquire-expion-energys-lithium-iron-phosphate-battery-business-thefly-news",
-      "spark": [
-        2.41,
-        2.46,
-        1.46,
+        0.8,
+        0.72,
+        0.86,
         1.0,
-        1.39
+        3.68
       ]
     },
     {
-      "ticker": "MEI",
-      "price": "6.89",
-      "chg": "+21.52%",
-      "volume": "106,045",
-      "catalyst": "Methode Electronics selling Hetronic business to Allgon for $100M",
+      "ticker": "OMSW",
+      "price": "1.03",
+      "chg": "+96.79%",
+      "volume": "141,927,485",
+      "catalyst": "Ohmyhome Ltd to Present at the LD Micro Main Event XVI",
+      "source": "newsfilecorp.com",
+      "url": "https://www.newsfilecorp.com/release/182259/Ohmyhome-Ltd-to-Present-at-the-LD-Micro-Main-Event-XVI",
+      "spark": [
+        1.54,
+        1.04,
+        0.6,
+        0.52,
+        0.92
+      ]
+    },
+    {
+      "ticker": "TKLF",
+      "price": "2.44",
+      "chg": "+68.28%",
+      "volume": "40,294,857",
+      "catalyst": "Why Is Penny Stock Tokyo Lifestyle (TKLF) Up 69% Today?",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/methode-electronics-selling-hetronic-business-to-allgon-for-100m-thefly-news",
+      "url": "https://www.tipranks.com/news/why-is-penny-stock-tokyo-lifestyle-tklf-up-69-today",
       "spark": [
-        5.46,
-        5.56,
-        5.68,
-        5.67,
-        8.1
+        1.21,
+        1.31,
+        1.3,
+        1.45,
+        1.99
       ]
     },
     {
-      "ticker": "MRNA",
-      "price": "265.30",
-      "chg": "+20.14%",
-      "volume": "6,196,858",
-      "catalyst": "Merck stock vs Moderna: which is better after cancer vaccine breakthrough?",
-      "source": "invezz.com",
-      "url": "https://invezz.com/news/2026/12/17/merck-stock-vs-moderna-which-is-better-after-cancer-vaccine-breakthrough/",
-      "spark": [
-        235.11,
-        227.18,
-        218.63,
-        220.83,
-        268.72
-      ]
-    },
-    {
-      "ticker": "TRUG",
-      "price": "0.91",
-      "chg": "+20.05%",
-      "volume": "901,395",
-      "catalyst": "TruGolf adds U.K. and New Zealand to exclusive distributor network",
+      "ticker": "BDRX",
+      "price": "1.65",
+      "chg": "+68.08%",
+      "volume": "8,371,757",
+      "catalyst": "Biodexa Pharmaceuticals implements ADR ratio change",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/trugolf-adds-u-k-and-new-zealand-to-exclusive-distributor-network-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/biodexa-pharmaceuticals-implements-adr-ratio-change-thefly-news",
       "spark": [
-        0.62,
-        0.54,
-        0.88,
-        0.76,
-        0.82
+        3.16,
+        1.87,
+        1.31,
+        0.98,
+        2.78
+      ]
+    },
+    {
+      "ticker": "CNEY",
+      "price": "3.99",
+      "chg": "+43.53%",
+      "volume": "2,826,620",
+      "catalyst": "CN Energy announces subsidiary signing of carbon supply contract",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/cn-energy-announces-subsidiary-signing-of-carbon-supply-contract-thefly-news",
+      "spark": [
+        2.73,
+        2.73,
+        2.8,
+        2.78,
+        3.99
+      ]
+    },
+    {
+      "ticker": "WFF",
+      "price": "0.73",
+      "chg": "+40.73%",
+      "volume": "23,562,998",
+      "catalyst": "WF Holding announces share consolidation",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/wf-holding-announces-share-consolidation-thefly-news",
+      "spark": [
+        0.63,
+        0.53,
+        0.52,
+        0.52,
+        0.83
+      ]
+    },
+    {
+      "ticker": "CGTL",
+      "price": "1.90",
+      "chg": "+30.14%",
+      "volume": "7,256,221",
+      "catalyst": "Creative Global Technology Holdings Ltd trading halted, news pending",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/creative-global-technology-holdings-ltd-trading-halted-news-pending-thefly-news",
+      "spark": [
+        2.13,
+        1.97,
+        1.76,
+        1.46,
+        2.13
+      ]
+    },
+    {
+      "ticker": "SER",
+      "price": "1.91",
+      "chg": "+21.66%",
+      "volume": "4,172,836",
+      "catalyst": "Serina Therapeuticsâ SER-252 shows efficacy in Parkinsonâs Disease study",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/serina-therapeutics-ser-252-shows-efficacy-in-parkinsons-disease-study-thefly-news",
+      "spark": [
+        1.46,
+        1.39,
+        1.48,
+        1.57,
+        1.95
+      ]
+    },
+    {
+      "ticker": "RDHL",
+      "price": "0.46",
+      "chg": "+21.39%",
+      "volume": "47,279,730",
+      "catalyst": "RedHill Biopharmaâs opaganib shows efficacy against Nipah virus",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/redhill-biopharmas-opaganib-shows-efficacy-against-nipah-virus-thefly-news",
+      "spark": [
+        0.41,
+        0.4,
+        0.37,
+        0.38,
+        0.4
+      ]
+    },
+    {
+      "ticker": "MOBX",
+      "price": "1.31",
+      "chg": "+21.30%",
+      "volume": "5,945,514",
+      "catalyst": "3 Penny Stocks to Watch Today, December 10",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/article/3-penny-stocks-to-watch-today-december-10",
+      "spark": [
+        1.27,
+        1.3,
+        1.16,
+        1.08,
+        1.5
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Thu 2:03 PM ET",
-      "source": "CNBC",
-      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:01 PM ET",
-      "source": "CNBC",
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:01 PM ET",
+      "time": "Fri 1:51 PM ET",
       "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+      "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 2:01 PM ET",
+      "time": "Fri 1:50 PM ET",
+      "source": "CNBC",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 1:48 PM ET",
+      "source": "Seeking Alpha",
+      "title": "ICZOOM Group GAAP EPS of -$4.91, revenue of $501.7M",
+      "url": "https://seekingalpha.com/news/4684614-iczoom-group-gaap-eps-of-4_91-revenue-of-501_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "EARNINGS"
+    },
+    {
+      "time": "Fri 1:46 PM ET",
+      "source": "Seeking Alpha",
+      "title": "NewHold Investment Corp III Wts 21/09/31 (to Sub For Ord) GAAP EPS of -€0.43, revenue of €9.95M",
+      "url": "https://seekingalpha.com/news/4684612-newhold-investment-corp-iii-wts-210931-to-sub-for-ord-gaap-eps-of--043-revenue-of-995m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "EARNINGS"
+    },
+    {
+      "time": "Fri 1:44 PM ET",
       "source": "MarketWatch",
-      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "title": "Here’s the setup for tech stocks to rally through the end of the year",
+      "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 2:00 PM ET",
+      "time": "Fri 1:42 PM ET",
       "source": "Seeking Alpha",
-      "title": "State Department takes some systems offline after potential security incident: report",
-      "url": "https://seekingalpha.com/news/4684010-state-department-takes-some-systems-offline-after-potential-security-incident-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Praxis back in red as FDA posts drug rejection letter",
+      "url": "https://seekingalpha.com/news/4684608-praxis-falls-fda-posts-drug-rejection-letter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 1:56 PM ET",
+      "time": "Fri 1:42 PM ET",
       "source": "Seeking Alpha",
-      "title": "Corning climbs 6% amid broad market rally",
-      "url": "https://seekingalpha.com/news/4684006-corning-climbs-6-percent-amid-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 1:54 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Microsoft Copilot growth slowed sharply in September quarter: report",
-      "url": "https://seekingalpha.com/news/4684007-microsoft-copilot-growth-slowed-sharply-in-september-quarter-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Goodvision AI Holding Limited reports FY results",
+      "url": "https://seekingalpha.com/news/4684609-goodvision-ai-holding-limited-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "TECH"
     },
     {
-      "time": "Thu 1:53 PM ET",
+      "time": "Fri 1:41 PM ET",
       "source": "Seeking Alpha",
-      "title": "NXP Semiconductors climbs 6%; Roth Capital Partners started coverage with Buy",
-      "url": "https://seekingalpha.com/news/4684005-nxp-semiconductors-climbs-6-roth-capital-partners-started-coverage-with-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne",
+      "url": "https://seekingalpha.com/news/4684605-the-fed-is-fighting-a-boom-it-mistakes-for-inflation-says-wellington-altus-s-james-e-thorne?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "FED"
+    },
+    {
+      "time": "Fri 1:41 PM ET",
+      "source": "Seeking Alpha",
+      "title": "United Energy Corp. reports Q3 preliminary  results",
+      "url": "https://seekingalpha.com/news/4684607-united-energy-corp-reports-q3-preliminary-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "EARNINGS"
+    },
+    {
+      "time": "Fri 1:40 PM ET",
+      "source": "Benzinga",
+      "title": "Micron Slides 8%, Cyber Stocks Soar as S&P 500 Extends Rebound: Stock Market Today",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 1:53 PM ET",
+      "time": "Fri 1:39 PM ET",
       "source": "Seeking Alpha",
-      "title": "Akamai downgraded to Sector Weight over uncertainty in cloud infrastructure business: KeyBanc",
-      "url": "https://seekingalpha.com/news/4684002-akamai-downgraded-to-sector-weight-over-uncertainty-in-cloud-infrastructure-business-keybanc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Midday Need to Know: U.S. consumer sentiment improves, memory stocks retreat & more",
+      "url": "https://seekingalpha.com/news/4684549-midday-need-to-know-us-consumer-sentiment-improves-memory-stocks-retreat-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 1:52 PM ET",
-      "source": "Seeking Alpha",
-      "title": "NANO Nuclear reports $563M cash position, eyes 2027 NRC construction approval",
-      "url": "https://seekingalpha.com/news/4684001-nano-nuclear-reports-563m-cash-position-eyes-2027-nrc-construction-approval?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "Fri 1:37 PM ET",
+      "source": "CNBC",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 1:51 PM ET",
-      "source": "Seeking Alpha",
-      "title": "General Mills outlines $3b cost-savings plan through fiscal '30 as McNabb targets a return to profitable growth",
-      "url": "https://seekingalpha.com/news/4684009-general-mills-outlines-3b-cost-savings-plan-through-fiscal-30-as-mcnabb-targets-a-return-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 1:48 PM ET",
+      "time": "Fri 1:35 PM ET",
       "source": "Google News",
-      "title": "Trinity Biotech plc Announces Transfer to OTC Market - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNm90bnA5RTJCNFV5LWpkdDVvZGxPSy1PZklaWU01aVF2Zi1QY0YzX05fWHFlWDZ1RHlpc1djcVJSTFBjZ2VkejNlVlpkTmNLS0FZOWNnYmJDYVZqMFhpOTgzb1dyMHMyRHR3b0poSzlCUlh4SXJla0Y0TWVtNjhuVmI4bHRVTU10?oc=5",
+      "title": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHo1bEFHLWpTNkg1WnVxR053bk1McDgySzhlTjRYZ1ByVmptVVAxSDZmam1KQ290WERveGRTcjRQM2pBNlZmcVQtTFJUNWF0TVRQZ0hLNzlGSzRnaGt2aXBLTjQ4azQ5SktKN0VTRlZvZDlUcFFwUDVyRWQ4U0wtcTlSUHFFSjZuZVdxU2dhdlB3TDFGVlpJMmZyMTVBODZNWmxJWUpwTDZGS0t2T0tVQnlzWWgwVE95SDJsTFI4YUVsX0NzdXo4Smk4bWtERjNxUWYycS1pbHh6dGE0SmhBanBrNTlNUQ?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 1:47 PM ET",
-      "source": "MarketWatch",
-      "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-      "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+      "time": "Fri 1:32 PM ET",
+      "source": "Google News",
+      "title": "Mortgage Rates Back Near 7.375% and a Stock Market Rally with Legs Could Make It Worse - The Truth About Mortgage",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamNxeEpoc09aMjJ0TDd2T1kxamZEYldpNUhJU3VBM1NkU1pXSWNXSWliYzNaX1o1WFEtY2lpMUFiQndJUHg2NElDVmxwYy1YdGk5Ym8zUmY4dXdVSDgzNWFDa2M4dUtjSlFENWhYTUR6UnhLZ3A3aElBMnRndEhFdWd6Qk5fM3N1VlJTQjJnNkd1MGx2TzJqMG1WZXpnaVFxNUdmNEhsS2VKYzZQcERkR1NZM3FQVlFJSHN0RUFEVmpfdw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 1:19 PM ET",
+      "source": "Google News",
+      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
       "tag": "TECH"
-    },
-    {
-      "time": "Thu 1:46 PM ET",
-      "source": "Google News",
-      "title": "Mortgage Rates Derailed by Monster Stock Market Rally - The Truth About Mortgage",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC1VNHBfRHhYNk5zQ2FtbWpCN1NXa3JBckxrM1FFanIxZk8tRGJfWGZWeElSOC1jOFZ2M3NGMWpSUzdSYkJ4cVNNS2FtY0ZQcHBzejVoYVBVSUpLMkp5NnNpbDJrd2hUb014VkxZVEw2T3RJb2sxdEtQYUl5TFd5TWNJTDV1UGpTZFl2U3E3MlMxUzF5dUhz?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 1:45 PM ET",
-      "source": "MarketWatch",
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "tag": "MARKETS"
     }
   ],
   "earnings": [],
   "watch": [
-    "Risk snapshot at sweep: VIX 20.58, 10Y 4.979%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: WIMI +269.67% on 133,757,768 volume — check its news catalyst before touching it."
+    "Risk snapshot at sweep: VIX 18.28, 10Y 4.979%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: JUNS +218.68% on 22,327,453 volume — check its news catalyst before touching it."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError earnings calendar unavailable: ReadTimeout"
 };
