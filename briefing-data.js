@@ -1,36 +1,36 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 18, 2026 · 9:53 AM PT",
-  "tradingDate": "Fri Dec 18",
+  "generatedAtPT": "Dec 20, 2026 · 11:54 PM PT",
+  "tradingDate": "Sun Dec 20",
   "futures": [
     {
       "label": "VIX",
-      "value": "18.28",
-      "chg": "-10.30%"
+      "value": "17.39",
+      "chg": "+UNCH%"
     },
     {
       "label": "US 10Y",
       "value": "4.979%",
-      "chg": "+0.1609%"
+      "chg": "+UNCH%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "81.76",
-      "chg": "+0.31%"
+      "value": "81.27",
+      "chg": "+0.02%"
     },
     {
       "label": "GOLD",
-      "value": "3,672.30",
-      "chg": "-1.67%"
+      "value": "3,669.60",
+      "chg": "-0.23%"
     },
     {
       "label": "DXY",
-      "value": "106.295",
-      "chg": "+0.24%"
+      "value": "106.342",
+      "chg": "+0.05%"
     },
     {
       "label": "BITCOIN",
-      "value": "45,722.39",
-      "chg": "-0.71%"
+      "value": "45,925.46",
+      "chg": "-1.69%"
     }
   ],
   "movers": [
@@ -39,15 +39,15 @@ window.BRIEFING = {
       "price": "3.19",
       "chg": "+218.68%",
       "volume": "22,327,453",
-      "catalyst": "Why Is Penny Stock Jupiter Neurosciences (JUNS) Up 298% Today?",
+      "catalyst": "Jupiter Neurosciences announces acquisition of Vibes Therapeutics",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-penny-stock-jupiter-neurosciences-juns-up-298-today",
+      "url": "https://www.tipranks.com/news/the-fly/jupiter-neurosciences-announces-acquisition-of-vibes-therapeutics-thefly-news",
       "spark": [
         0.8,
         0.72,
         0.86,
         1.0,
-        3.68
+        3.2
       ]
     },
     {
@@ -63,7 +63,7 @@ window.BRIEFING = {
         1.04,
         0.6,
         0.52,
-        0.92
+        0.58
       ]
     },
     {
@@ -79,7 +79,7 @@ window.BRIEFING = {
         1.31,
         1.3,
         1.45,
-        1.99
+        2.2
       ]
     },
     {
@@ -95,7 +95,7 @@ window.BRIEFING = {
         1.87,
         1.31,
         0.98,
-        2.78
+        2.27
       ]
     },
     {
@@ -107,11 +107,11 @@ window.BRIEFING = {
       "source": "tipranks.com",
       "url": "https://www.tipranks.com/news/the-fly/cn-energy-announces-subsidiary-signing-of-carbon-supply-contract-thefly-news",
       "spark": [
+        2.23,
         2.73,
         2.73,
         2.8,
-        2.78,
-        3.99
+        4.02
       ]
     },
     {
@@ -127,7 +127,7 @@ window.BRIEFING = {
         0.53,
         0.52,
         0.52,
-        0.83
+        0.7
       ]
     },
     {
@@ -143,7 +143,7 @@ window.BRIEFING = {
         1.97,
         1.76,
         1.46,
-        2.13
+        2.08
       ]
     },
     {
@@ -159,7 +159,7 @@ window.BRIEFING = {
         1.39,
         1.48,
         1.57,
-        1.95
+        1.96
       ]
     },
     {
@@ -175,7 +175,7 @@ window.BRIEFING = {
         0.4,
         0.37,
         0.38,
-        0.4
+        0.34
       ]
     },
     {
@@ -191,121 +191,122 @@ window.BRIEFING = {
         1.3,
         1.16,
         1.08,
-        1.5
+        1.55
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Fri 1:51 PM ET",
-      "source": "MarketWatch",
-      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-      "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+      "time": "Mon 3:41 AM ET",
+      "source": "Google News",
+      "title": "The Stock Market’s Holiday Rally May Already Be Over - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWJZclNpSExYN1hVRGlxb1hlSXJXVkxrMFdFU1RuZEVxcVRYMzBfcXE3ZTRtUFc0OWgyRGtzNWpSbkVWM1VPWDFFWFg0bTctTlNSNDZfZkloeWRjNlBVeS0yUHBrYXM1djdNaF9yWFo1a1g1SE5VQ2FHZG53T1BjNVJjdElpbHFZRl9pYXBJUTRwT3hLTVRfNjc4dmE?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 1:50 PM ET",
+      "time": "Mon 3:40 AM ET",
       "source": "CNBC",
-      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 1:48 PM ET",
-      "source": "Seeking Alpha",
-      "title": "ICZOOM Group GAAP EPS of -$4.91, revenue of $501.7M",
-      "url": "https://seekingalpha.com/news/4684614-iczoom-group-gaap-eps-of-4_91-revenue-of-501_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Fri 1:46 PM ET",
-      "source": "Seeking Alpha",
-      "title": "NewHold Investment Corp III Wts 21/09/31 (to Sub For Ord) GAAP EPS of -€0.43, revenue of €9.95M",
-      "url": "https://seekingalpha.com/news/4684612-newhold-investment-corp-iii-wts-210931-to-sub-for-ord-gaap-eps-of--043-revenue-of-995m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Fri 1:44 PM ET",
-      "source": "MarketWatch",
-      "title": "Here’s the setup for tech stocks to rally through the end of the year",
-      "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 1:42 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Praxis back in red as FDA posts drug rejection letter",
-      "url": "https://seekingalpha.com/news/4684608-praxis-falls-fda-posts-drug-rejection-letter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 1:42 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Goodvision AI Holding Limited reports FY results",
-      "url": "https://seekingalpha.com/news/4684609-goodvision-ai-holding-limited-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "TECH"
-    },
-    {
-      "time": "Fri 1:41 PM ET",
-      "source": "Seeking Alpha",
-      "title": "‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne",
-      "url": "https://seekingalpha.com/news/4684605-the-fed-is-fighting-a-boom-it-mistakes-for-inflation-says-wellington-altus-s-james-e-thorne?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Treasury yields hold steady as holiday-shortened week begins",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
       "tag": "FED"
     },
     {
-      "time": "Fri 1:41 PM ET",
-      "source": "Seeking Alpha",
-      "title": "United Energy Corp. reports Q3 preliminary  results",
-      "url": "https://seekingalpha.com/news/4684607-united-energy-corp-reports-q3-preliminary-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Fri 1:40 PM ET",
-      "source": "Benzinga",
-      "title": "Micron Slides 8%, Cyber Stocks Soar as S&P 500 Extends Rebound: Stock Market Today",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+      "time": "Mon 3:34 AM ET",
+      "source": "Google News",
+      "title": "Kazakhstan Stock Exchange : As of December 21, KASE excluded KZX000001870 (JETGe1) bonds of JET Group Ltd. from the representative list of KASE ESGB* series indicators due to maturity - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOa3lhdS12TjkzOGk1Z2tMQVZFMThsdFQ1R01oLVQ0RUlJMERxY2pJYWw4WGk3MFRLbnZWb1BOVkxySW1hdjVlYWM0WExzN0hiU2czREdfYjZRcWl1Tzk1bDE2NEtQTmVDNkctVFlwMHY2S1FIUzNRbmpyaHZWQnFncGxNNC1XVlAyUFhIeUI3U3kweHJOWmZZbjRfdi02Z1JNUWJXQ20yc3FVNFllWUxHTHg0Sllnc3h6X3FBSVVSakpvTS1YRnVQb0RPMXdfSXd2bDR4bFlFNGYtcWU0dzhzX3BpRXpudnhJZW92bFk5UGozR1JsNXlSSVFCcklDRGVXb2tYVzdVNGdTWHFMWGY5SkNfbjFibnJ0d1MwRmlLRUpiQ1VjTWJZWjQ0V0ZvY1loc0V3V2NLa2JWTDc0UzhyUlc1eThSOHctSzhmYldNd1U4Znl6ZEJZR1EyejlIUzg5VlVDZw?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 1:39 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Midday Need to Know: U.S. consumer sentiment improves, memory stocks retreat & more",
-      "url": "https://seekingalpha.com/news/4684549-midday-need-to-know-us-consumer-sentiment-improves-memory-stocks-retreat-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "time": "Mon 3:31 AM ET",
+      "source": "Google News",
+      "title": "3 stock market predictions for 2027 - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnE3VVRSTVJWaXZoaWZPNkFyOXV2bjJuSkNfYVVLdDA1LVVtanZGN1NVRTdtc25LX2xtSjRzN0h3SzZtb2xhTDRvS3pFWl96QmNkcm9KYU9Wd3RlY2Jxckc1Wml1YmY5bjlHMXV1MzNYTW9sT2IyNm50TDdFS0ZtSnFtNFUwY3c?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 1:37 PM ET",
+      "time": "Mon 3:30 AM ET",
+      "source": "Google News",
+      "title": "Iraq sets IQD 15 million cash deposit limit for foreign stock market investors - IraqiNews",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT1l2VnVCbnhVNTdGdHFLREp1VW9xVWcwMFM1dW1TVm10YVcwem1HODRPc3diNDhoQkNfYjJqU2hhbWhXY3lvcEJvajhrMHBfQUlrMlYyODV4cmxvZU5UNGxUNElfeEZmLUgydzQtRGljMzF0amVpMUNPUXBwMUc0c21mY01SMG1TUlloNXVzSmMtZHh6REp0b2I0QTV4YzE4ZS1MWGhOT3lia3h3WUpHcVBWWGw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 3:22 AM ET",
       "source": "CNBC",
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+      "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+      "tag": "GEOPOLITICS"
+    },
+    {
+      "time": "Mon 3:21 AM ET",
+      "source": "FT",
+      "title": "Imperial Brands receives fourth takeover offer",
+      "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 1:35 PM ET",
+      "time": "Mon 3:20 AM ET",
       "source": "Google News",
-      "title": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHo1bEFHLWpTNkg1WnVxR053bk1McDgySzhlTjRYZ1ByVmptVVAxSDZmam1KQ290WERveGRTcjRQM2pBNlZmcVQtTFJUNWF0TVRQZ0hLNzlGSzRnaGt2aXBLTjQ4azQ5SktKN0VTRlZvZDlUcFFwUDVyRWQ4U0wtcTlSUHFFSjZuZVdxU2dhdlB3TDFGVlpJMmZyMTVBODZNWmxJWUpwTDZGS0t2T0tVQnlzWWgwVE95SDJsTFI4YUVsX0NzdXo4Smk4bWtERjNxUWYycS1pbHh6dGE0SmhBanBrNTlNUQ?oc=5",
+      "title": "Vikings Week 15 Stock Market Report - Daily Norseman",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGpwc2g1Y0JYQTY4N2JZV3BOWTY2cmRLMG0yYkpxVlVWQXR1RDcwdmpTaXBHaWV2TTZfZmxfVWVmaUFKX1hqTl9UNlIyRkpvcVAyUHVyVHgxSHRvMFRsSWpNeUpDNGYtUDVsY0tRMkE1SFg5SFBvUWRlb1lBamRGM0FHUWtUVXlrUFV1UmZkSV9kRDBIemlHMHFpcTMzWGV1?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 1:32 PM ET",
-      "source": "Google News",
-      "title": "Mortgage Rates Back Near 7.375% and a Stock Market Rally with Legs Could Make It Worse - The Truth About Mortgage",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamNxeEpoc09aMjJ0TDd2T1kxamZEYldpNUhJU3VBM1NkU1pXSWNXSWliYzNaX1o1WFEtY2lpMUFiQndJUHg2NElDVmxwYy1YdGk5Ym8zUmY4dXdVSDgzNWFDa2M4dUtjSlFENWhYTUR6UnhLZ3A3aElBMnRndEhFdWd6Qk5fM3N1VlJTQjJnNkd1MGx2TzJqMG1WZXpnaVFxNUdmNEhsS2VKYzZQcERkR1NZM3FQVlFJSHN0RUFEVmpfdw?oc=5",
+      "time": "Mon 3:17 AM ET",
+      "source": "Seeking Alpha",
+      "title": "FullBeauty senior lenders commit to $20M cash tender offer for Destination XL at $0.85/share",
+      "url": "https://seekingalpha.com/news/4684884-fullbeauty-senior-lenders-commit-to-20m-cash-tender-offer-for-destination-xl-at-085share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 1:19 PM ET",
+      "time": "Mon 3:15 AM ET",
       "source": "Google News",
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
-      "tag": "TECH"
+      "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 3:08 AM ET",
+      "source": "Google News",
+      "title": "UK Stock Market Today: FTSE 100 Futures Climb On Renewed US Rate Hike Bets - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDZIQUFBaFlpZW5wbFlVaGh4cW1vSU00U20wal9QZjVtSEhzYV82cG0wS0pHVHZlWGROODB4bVExNnVlSnFMOXZnN1hpdFdFaHk0MUhCUTdmeUY4aXdKTElmTElyN2p6WkxiRGVzVU1MZ080SnlUM3h6d0dqRmVSRzhsZ2p4ZEI3RDZwQjk1NE1PdGNFeFE?oc=5",
+      "tag": "FED"
+    },
+    {
+      "time": "Mon 3:08 AM ET",
+      "source": "Google News",
+      "title": "Is SK Hynix (KOSE:A000660) Cheap Enough To Justify Its Earnings? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0Q0d2U2OFFIU0hZSnhRTHFkd0dwX1hHSG1ITThDY0gtemJFak9lVUZ5UDlyUm1yQmtOZ3BaX1lXazNIc3Z5Q2JpLWlQTXE0SkdMOFAxMnhTeGtrTTloSXF6YjBudjJoRUVqUy1nX2FkNERMdElBM0tHTzdXU0I2RWV3SVdPckxlS1dPUExzelVRR2dvWFdj?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 3:07 AM ET",
+      "source": "Google News",
+      "title": "Stock market volatility could see this cheap dividend stock soar in 2027 - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY2xsUWctTFVZblRLWnBiQ3oxVzRfVHVWWFdnT0RnVDVkTk1NVFNvcUFqZmN5TF9MRGd3SW1yejRYZWU5OGt0cm51SUxqV0JKejZmRXFSeDNmRVo0ZXVBRDQxWk04R2VNTTZfclAtUFBDQnEyX0wxNWtTcS1HOEUxaENSRkVNWEZfVFE?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 3:07 AM ET",
+      "source": "Google News",
+      "title": "Can CleanSpark (CLSK) Trade At A Premium On Sales Alone? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSnNjSXVhTlNGajlkNW1wZ00xTmJlUlJkLTRZaHlRQ1V1N01wTFVVZFFEZzA1WGpOTUd0cHpfQk9ZWi01Y0NzdWFIRGdUWWFxelJNajhPWXhrdFgxWWVkY25Ma2xlRVNZY3czRHMxc1lacUdNSVlFYjI5cU1zdDVvUURBNWJ3OXNTQkZCOFdfLXJzTlV6akN5YnljbVRHNFhKU3c?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 3:06 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Novartis trial for autoimmune blood disorder treatment fails to meet primary goal",
+      "url": "https://seekingalpha.com/news/4684897-novartis-trial-for-autoimmune-blood-disorder-treatment-fails-to-meet-primary-goal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
     }
   ],
   "earnings": [],
   "watch": [
-    "Risk snapshot at sweep: VIX 18.28, 10Y 4.979%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: JUNS +218.68% on 22,327,453 volume — check its news catalyst before touching it."
+    "Risk snapshot at sweep: VIX 17.39, 10Y 4.979%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: JUNS +218.68% on 22,327,453 volume — check its news catalyst before touching it.",
+    "Overnight risk headline: War, upsets and upheaval: Defining geopolitical moments of 2026"
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError earnings calendar unavailable: ReadTimeout"
 };
