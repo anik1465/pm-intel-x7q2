@@ -1,311 +1,311 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 21, 2026 · 1:03 AM PT",
-  "tradingDate": "Mon Dec 21",
+  "generatedAtPT": "Dec 22, 2026 · 11:38 AM PT",
+  "tradingDate": "Tue Dec 22",
   "futures": [
     {
       "label": "VIX",
-      "value": "17.68",
-      "chg": "+1.67%"
+      "value": "17.42",
+      "chg": "+2.47%"
     },
     {
       "label": "US 10Y",
-      "value": "4.983%",
-      "chg": "+0.0803%"
+      "value": "5.016%",
+      "chg": "+0.1397%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "81.05",
-      "chg": "-0.25%"
+      "value": "84.32",
+      "chg": "+3.24%"
     },
     {
       "label": "GOLD",
-      "value": "3,662.70",
-      "chg": "-0.41%"
+      "value": "3,611.50",
+      "chg": "-0.67%"
     },
     {
       "label": "DXY",
-      "value": "106.293",
-      "chg": "+UNCH%"
+      "value": "106.122",
+      "chg": "-0.03%"
     },
     {
       "label": "BITCOIN",
-      "value": "45,360.79",
-      "chg": "-2.90%"
+      "value": "45,266.90",
+      "chg": "+1.43%"
     }
   ],
   "movers": [
     {
-      "ticker": "DOGZ",
-      "price": "1.04",
-      "chg": "+128.48%",
-      "volume": "-",
-      "catalyst": "Dogness receives non-compliance letter from Nasdaq",
+      "ticker": "PMAX",
+      "price": "2.04",
+      "chg": "+85.46%",
+      "volume": "27,116,413",
+      "catalyst": "Powell Max announces 1-for-4 share consolidation",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/dogness-receives-non-compliance-letter-from-nasdaq-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/powell-max-announces-1-for-4-share-consolidation-thefly-news",
       "spark": [
-        0.57,
-        0.57,
-        0.53,
-        0.46,
-        0.45
+        1.4,
+        1.49,
+        1.23,
+        1.1,
+        1.09
       ]
     },
     {
-      "ticker": "TROO",
-      "price": "0.98",
-      "chg": "+68.97%",
-      "volume": "-",
-      "catalyst": "TROOPS, Inc. signs $1B environmental agreement with Switzerland-based group",
+      "ticker": "VBIO",
+      "price": "2.28",
+      "chg": "+57.24%",
+      "volume": "28,887,299",
+      "catalyst": "Valion Bio schedules Velocity Bioworks on-site facility evaluation",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/troops-inc-signs-1b-environmental-agreement-with-switzerland-based-group-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/valion-bio-schedules-velocity-bioworks-on-site-facility-evaluation-thefly-news",
       "spark": [
-        2.54,
-        2.71,
-        2.93,
-        3.5,
-        0.58
+        1.0,
+        1.8,
+        1.68,
+        1.45,
+        2.18
       ]
     },
     {
-      "ticker": "CSBR",
-      "price": "10.83",
-      "chg": "+60.44%",
-      "volume": "-",
-      "catalyst": "Champions Oncology trading resumes",
+      "ticker": "SIF",
+      "price": "31.84",
+      "chg": "+46.93%",
+      "volume": "350,016",
+      "catalyst": "SIFCO Industries to be acquired by Arcline for $32.34 per share in cash",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/champions-oncology-trading-resumes-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/sifco-industries-to-be-acquired-by-arcline-for-32-34-per-share-in-cash-thefly-news",
       "spark": [
-        5.65,
-        6.06,
-        6.35,
-        6.49,
-        6.75
+        18.13,
+        22.19,
+        21.67,
+        21.67,
+        31.8
       ]
     },
     {
-      "ticker": "DXLG",
-      "price": "0.56",
-      "chg": "+39.35%",
-      "volume": "-",
-      "catalyst": "FullBeauty urges Destination XL shareholders to vote for share issuance proposal",
+      "ticker": "WYY",
+      "price": "12.13",
+      "chg": "+38.63%",
+      "volume": "3,902,298",
+      "catalyst": "WidePoint selected for award of $3.1B DHS CWMS 3.0 contract",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/fullbeauty-urges-destination-xl-shareholders-to-vote-for-share-issuance-proposal-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/widepoint-selected-for-award-of-3-1b-dhs-cwms-3-0-contract-thefly-news",
       "spark": [
-        0.39,
+        8.16,
+        8.43,
+        8.76,
+        8.75,
+        10.89
+      ]
+    },
+    {
+      "ticker": "SRFM",
+      "price": "0.58",
+      "chg": "+31.62%",
+      "volume": "54,115,535",
+      "catalyst": "Surf Air Mobility announces SurfOS Enterprise Agreement with Flexjet",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/surf-air-mobility-announces-surfos-enterprise-agreement-with-flexjet-thefly-news",
+      "spark": [
+        0.38,
         0.41,
-        0.42,
-        0.4,
-        0.4
+        0.46,
+        0.44,
+        0.56
       ]
     },
     {
-      "ticker": "OMSW",
-      "price": "0.77",
-      "chg": "+33.63%",
-      "volume": "-",
-      "catalyst": "Ohmyhome Ltd to Present at the LD Micro Main Event XVI",
-      "source": "newsfilecorp.com",
-      "url": "https://www.newsfilecorp.com/release/182259/Ohmyhome-Ltd-to-Present-at-the-LD-Micro-Main-Event-XVI",
-      "spark": [
-        1.54,
-        1.04,
-        0.6,
-        0.52,
-        0.58
-      ]
-    },
-    {
-      "ticker": "AMOD",
-      "price": "0.07",
-      "chg": "+27.56%",
-      "volume": "-",
-      "catalyst": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "source": "marketwatch.com",
-      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07",
-      "spark": [
-        0.05,
-        0.05,
-        0.11,
-        0.05,
-        0.06
-      ]
-    },
-    {
-      "ticker": "ATPC",
-      "price": "1.53",
-      "chg": "+26.45%",
-      "volume": "-",
-      "catalyst": "Why Is Penny Stock Agape ATP (ATPC) Up Today?",
+      "ticker": "JDZG",
+      "price": "1.27",
+      "chg": "+27.00%",
+      "volume": "9,930,077",
+      "catalyst": "Jiade announces 1-for-20 share consolidation",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-penny-stock-agape-atp-atpc-up-today",
+      "url": "https://www.tipranks.com/news/the-fly/jiade-announces-1-for-20-share-consolidation-thefly-news",
       "spark": [
-        1.16,
-        1.55,
-        1.67,
-        1.28,
-        1.21
-      ]
-    },
-    {
-      "ticker": "RZAI",
-      "price": "0.62",
-      "chg": "+20.26%",
-      "volume": "-",
-      "catalyst": "Roze AI signs non-binding memo on BAUM Architects shares, terms not disclosed",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/roze-ai-signs-non-binding-memo-on-baum-architects-shares-terms-not-disclosed-thefly-news",
-      "spark": [
-        0.84,
-        0.86,
-        1.14,
-        0.76,
-        0.52
-      ]
-    },
-    {
-      "ticker": "BTQ",
-      "price": "1.60",
-      "chg": "+14.29%",
-      "volume": "-",
-      "catalyst": "Quantum Leap: Quantinuum invests in advanced photonics technologies maker",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/quantum-leap-quantinuum-invests-in-advanced-photonics-technologies-maker-thefly-news",
-      "spark": [
-        1.36,
-        1.38,
         1.3,
-        1.38,
-        1.4
+        1.22,
+        1.08,
+        1.0,
+        1.33
       ]
     },
     {
-      "ticker": "MLYS",
-      "price": "14.27",
-      "chg": "+12.90%",
-      "volume": "-",
-      "catalyst": "Mineralys Therapeutics announces long-term results from Transform-HTN trial",
+      "ticker": "ILAG",
+      "price": "1.90",
+      "chg": "+25.00%",
+      "volume": "815",
+      "catalyst": "Intelligent Living Application Group regains Nasdaq compliance",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/mineralys-therapeutics-announces-long-term-results-from-transform-htn-trial-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/intelligent-living-application-group-regains-nasdaq-compliance-thefly",
       "spark": [
-        13.11,
-        13.24,
-        12.9,
-        13.43,
-        12.64
+        1.65,
+        1.61,
+        1.59,
+        1.52,
+        1.54
+      ]
+    },
+    {
+      "ticker": "FLD",
+      "price": "0.21",
+      "chg": "+23.02%",
+      "volume": "12,410,953",
+      "catalyst": "Fold Holdings announces 1-for-25 reverse stock split",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/fold-holdings-announces-1-for-25-reverse-stock-split-thefly-news",
+      "spark": [
+        0.2,
+        0.2,
+        0.15,
+        0.17,
+        0.24
+      ]
+    },
+    {
+      "ticker": "NAMI",
+      "price": "0.92",
+      "chg": "+22.40%",
+      "volume": "34,867,698",
+      "catalyst": "Jinxin Technology enters economic interest transfer agreement with HK Education",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/jinxin-technology-enters-economic-interest-transfer-agreement-with-hk-education-thefly-news",
+      "spark": [
+        0.86,
+        0.81,
+        0.76,
+        0.75,
+        1.0
+      ]
+    },
+    {
+      "ticker": "OPTT",
+      "price": "0.27",
+      "chg": "+20.62%",
+      "volume": "4,647,946",
+      "catalyst": "Ocean Power continues to explore strategic alternatives",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/ocean-power-continues-to-explore-strategic-alternatives-thefly-news",
+      "spark": [
+        0.22,
+        0.26,
+        0.2,
+        0.23,
+        0.26
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Mon 5:00 AM ET",
-      "source": "Google News",
-      "title": "Stock Market News for Dec 21, 2026 - Zacks Investment Research",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTGNaSFloUmZoRjFTa2RHZzgzV05PUFJnRnJTTUQ0OUV1U2tSQzRpelU4SVZYYnFSTjBoMkR1LVRTTU9WZEg0ci1JSUVOLUJQeWMxTWhYWWozRWptZmFvX0ZWNVhjd29sZUxjY2pYYmlEaG1KUTBWM0I5WnlpYUE?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:57 AM ET",
+      "time": "Tue 3:34 PM ET",
       "source": "Seeking Alpha",
-      "title": "Stock futures inch higher as holiday-shortened week begins",
-      "url": "https://seekingalpha.com/news/4684927-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Expro cut to Sell equivalent at Barclays as addition of Baker Hughes subsea raises questions",
+      "url": "https://seekingalpha.com/news/4685917-expro-cut-to-sell-equivalent-at-barclays-addition-of-baker-hughes-subsea-raises-questions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Mon 4:57 AM ET",
-      "source": "Google News",
-      "title": "Stock futures inch higher as holiday-shortened week begins (SPX) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQTRFWVdVdkxRWlloWUlzclVtaU5IU1VQT2ZzTmFKRGhpb25CNmVXakdvSGJHT3Q4bzhyc0RYc1E0NXJoQTNGYkRNN0RxVmh6MVJtUVJZNnNCeDk1dzczektQVGQybTRnWG1VdVJvV05oNXoybmpRNGEtNEpzZ0p1WmxRZGdlVnhv?oc=5",
+      "time": "Tue 3:32 PM ET",
+      "source": "Benzinga",
+      "title": "Dogecoin Crosses 421M Transactions but Network Activity Down 54%",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64388967/dogecoin-crosses-421m-transactions-but-network-activity-down-54",
       "tag": "MARKETS"
     },
     {
-      "time": "Mon 4:56 AM ET",
-      "source": "Google News",
-      "title": "Procter & Gamble Stock Is Headed for Its Best Year Since 2019. History Says What the Next Year Usually Brings. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYVhxZTZ1M2QzRE5HSm9KWkRSSVJ5TVNxc1JxblRiR0FGTUZtbGRhZzc3SnpQRGxabWFRcW5na0FVdi1wUnViT2pEQzMyWXRWalIxbkY0NWdsaTN5d1F2WTFrTFJkUi12dFhDSFRzdEdhdFN0LWs0QXJJUXRWTTR5eFc2eTVaTklMSWxvVEZkM1FlckJyNXFLbkhlNVFpM296S3ZHajlBRTdWRzVoallnVXAtSlcwbW9QeU1yU2k5VXAzMVQ4U0ZfbnNkNkdxNzVzXzRmSXlrVGtWWVJMZThTOHU3QWRQNklJ?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:48 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Sibanye-Stillwater to sell two gold assets to DRDGOLD for $46M",
-      "url": "https://seekingalpha.com/news/4684895-sibanye-stillwater-to-sell-two-gold-assets-to-drdgold-for-46m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "ENERGY"
-    },
-    {
-      "time": "Mon 4:48 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Nanobiotix triggers $21M second tranche under HealthCare Royalty agreement; extends runway into 2029",
-      "url": "https://seekingalpha.com/news/4684925-nanobiotix-triggers-21m-second-tranche-under-healthcare-royalty-agreement-extends-runway-into?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:41 AM ET",
-      "source": "CNBC",
-      "title": "Treasury yields hold steady as holiday-shortened week begins",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "tag": "FED"
-    },
-    {
-      "time": "Mon 4:41 AM ET",
-      "source": "Google News",
-      "title": "Apple Stock in 10 Years: Here's the Price I Think It Reaches - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd0J1V0NRTzRpUjhSY0wxZ3phekQtSU1nQXZqaW44TUttOWI1RlBlSEVsbXd6WlBRNTBLVG9sWi1sZm1Ua3VNem5ObG9wY3JWRnBWZTY1dlA2MFdZNHB0eWhzbGJwUldPdy1SS1c5NDF2cmFtdnlCcHo2bHpleVpVOEUxUFhTYzdmMkZhT0liMkNlcEE5OWNlYUkzczB1QnI0a2QzVw?oc=5",
-      "tag": "TECH"
-    },
-    {
-      "time": "Mon 4:37 AM ET",
-      "source": "Google News",
-      "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:36 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Berkshire boosts stake in Delta Air Lines to 10.6%",
-      "url": "https://seekingalpha.com/news/4684900-berkshire-boosts-stake-in-delta-air-lines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:30 AM ET",
-      "source": "Google News",
-      "title": "Own An S&P 500 Fund? You Own Nvidia’s Fall - Trefis",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMTViYzhMTkU4XzhoQ2R0cEhReFVEVlcwWFBNVDZ0T2lZMW9fUWRtQ19YS2NacFpyYVhIbTVDSERvQVJSLVhhYWhGSEJyQVhwOWlhUG13bktTcE1TMGRRN0xyQUhwVnlkcDc4N25hR1d1ZDRWT19MVHVnbmVVek90ejBnQnUtUHB4WGFDSzNhN0Q3czk5cEVYT0JTTXJlVTltMFVZ?oc=5",
-      "tag": "TECH"
-    },
-    {
-      "time": "Mon 4:28 AM ET",
-      "source": "FT",
-      "title": "Imperial Brands receives new £29bn takeover offer",
-      "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:28 AM ET",
-      "source": "CNBC",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "tag": "TECH"
-    },
-    {
-      "time": "Mon 4:26 AM ET",
+      "time": "Tue 3:32 PM ET",
       "source": "MarketWatch",
-      "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-      "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
       "tag": "MARKETS"
     },
     {
-      "time": "Mon 4:23 AM ET",
-      "source": "Google News",
-      "title": "Asian stocks start week on front foot to extend rebound - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWg4emdHeWQ0cjZXVk5oQlFkMEw3ZFhrWHpCUUhVZnU2RmxNcUlwd0FnaWZ1YWxpZC14MjVoY1F5SU90X09XMDZfbUlUNlVfNW9EdzN3NUY5MEQwaXhYSkVtYWdhSUxtQ0lNckItSzRISUVrUndBSVFYTEVpTTVmak9zVThlcDBBVk03MFBqR0VFMHRQcV93cjNrRVA2RmkxY0tF?oc=5",
+      "time": "Tue 3:31 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Broadcom, AT&T face UVA lawsuit over semiconductor patents",
+      "url": "https://seekingalpha.com/news/4685920-broadcom-att-face-uva-lawsuit-over-semiconductor-patents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "TECH"
+    },
+    {
+      "time": "Tue 3:25 PM ET",
+      "source": "Benzinga",
+      "title": "Goldman, JPMorgan Bet on Solar Comeback. TAN ETF Has $201M in Their Top Picks",
+      "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64388735/goldman-jpmorgan-bet-on-solar-comeback-tan-etf-has-201m-in-their-top-picks",
       "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:22 PM ET",
+      "source": "Google News",
+      "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOblZpaURtTEd0empUVXBacXkxbGZyNEp2M3pPZjV5cExPVDQ1LWN3bWZTTERiV1RKVG0xVGkyWDJFVzhDeWNCQUU0WkdCeTNwSnlyN2FVUlBOMmk1QVlNTG51T0RKUmdKNUtaUHZMVTZ1T0pSNmR1R3l3SVU5dzJQaEpiYTdtSlZoaVZfNFpjY0tFcmZfWDZGNWREWGd3UUh4Z3ZSRy1iLWNXZW1lMktOV2pyWVd2allHS2lSOTVoelhJYXlUU0N4M1BqMk5BWFFGZnpn?oc=5",
+      "tag": "TECH"
+    },
+    {
+      "time": "Tue 3:17 PM ET",
+      "source": "Benzinga",
+      "title": "Would You Give Anthropic’s Claude Duet Your Credit Card To Do Your Christmas Shopping? Wall Street Is Betting On It",
+      "url": "https://www.benzinga.com/opinion/26/12/64388417/would-you-give-anthropic-claude-duet-your-credit-card-to-do-your-christmas-shopping-wall-street-is-betting-on-it",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:15 PM ET",
+      "source": "Google News",
+      "title": "Why ASML Holding Stock Slumped Today - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHRkQXRMTk53UHM0QmZSMzZ0bzBhaE5TejBLWF9yUWFtSzRUTkdpemZuRFg2cHFhaGh0UDhWRHdDLThoUFp6ZnB6czZvUGhwS1ROUVlVUHZieG1YVlJUUlV6TEtSZnVNQ0dOWUNscnFfYzlvOGZUbnVDVjZNRGZBcGtjSHZaQQ?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:14 PM ET",
+      "source": "CNBC",
+      "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+      "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "tag": "TECH"
+    },
+    {
+      "time": "Tue 3:13 PM ET",
+      "source": "MarketWatch",
+      "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
+      "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:12 PM ET",
+      "source": "Seeking Alpha",
+      "title": "BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold",
+      "url": "https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:04 PM ET",
+      "source": "Google News",
+      "title": "Why Anthropic Stock Just Dropped Again - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGFjb2tCWDVFcTJJNndkTDVPaWo5blAyV3ktVVVIdmRoQkZKdlBYbmsycG04N3pFdm1Ka3djUHZPcjJScjdlaXF1RHp5UFhZWW5iZnlLZjBfbGxRZEdiZ0E4X2wyRFRkNHFTekZjMy0zMXp6RzdPZjhlRDNWZm1sUk5YRGdQYmttWVNOaTFoV3Zmbkp6MHA0Z181WS1mQQ?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:01 PM ET",
+      "source": "Seeking Alpha",
+      "title": "GM's valuation may get a boost as its defense business grows",
+      "url": "https://seekingalpha.com/news/4685899-gms-valuation-may-get-a-boost-as-its-defense-business-grows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:00 PM ET",
+      "source": "FT",
+      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+      "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+      "tag": "TECH"
+    },
+    {
+      "time": "Tue 3:00 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
+      "url": "https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "FED"
     }
   ],
   "earnings": [],
   "watch": [
-    "Risk snapshot at sweep: VIX 17.68, 10Y 4.983%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: DOGZ +128.48% on - volume — check its news catalyst before touching it."
+    "Risk snapshot at sweep: VIX 17.42, 10Y 5.016%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: PMAX +85.46% on 27,116,413 volume — check its news catalyst before touching it."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError earnings calendar unavailable: ReadTimeout"
 };
