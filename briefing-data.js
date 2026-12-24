@@ -1,312 +1,312 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 23, 2026 · 11:19 AM PT",
-  "tradingDate": "Wed Dec 23",
+  "generatedAtPT": "Dec 24, 2026 · 11:15 AM PT",
+  "tradingDate": "Thu Dec 24",
   "futures": [
     {
       "label": "VIX",
-      "value": "15.88",
-      "chg": "-8.47%"
+      "value": "14.82",
+      "chg": "-5.48%"
     },
     {
       "label": "US 10Y",
-      "value": "5.028%",
-      "chg": "+0.3393%"
+      "value": "5.03%",
+      "chg": "+0.0398%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "80.85",
-      "chg": "-4.14%"
+      "value": "80.63",
+      "chg": "-0.81%"
     },
     {
       "label": "GOLD",
-      "value": "3,621.90",
-      "chg": "+0.40%"
+      "value": "3,651.50",
+      "chg": "+0.91%"
     },
     {
       "label": "DXY",
-      "value": "106.35",
-      "chg": "+0.23%"
+      "value": "106.074",
+      "chg": "-0.27%"
     },
     {
       "label": "BITCOIN",
-      "value": "46,968.80",
-      "chg": "+1.09%"
+      "value": "48,394.70",
+      "chg": "+2.67%"
     }
   ],
   "movers": [
     {
-      "ticker": "HTCR",
-      "price": "2.46",
-      "chg": "+123.27%",
-      "volume": "29,904,038",
-      "catalyst": "Why Is Penny Stock HeartCore (HTCR) Up 127% Today?",
+      "ticker": "FBLG",
+      "price": "0.04",
+      "chg": "+105.50%",
+      "volume": "554,885,514",
+      "catalyst": "FibroBiologics announces changes to Board of Directors, CFO",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-penny-stock-heartcore-htcr-up-127-today",
+      "url": "https://www.tipranks.com/news/the-fly/fibrobiologics-announces-changes-to-board-of-directors-cfo-thefly-news",
       "spark": [
-        1.06,
-        1.11,
-        1.17,
-        1.1,
-        2.34
+        0.04,
+        0.04,
+        0.03,
+        0.02,
+        0.03
       ]
     },
     {
-      "ticker": "HIHO",
-      "price": "1.12",
-      "chg": "+79.69%",
-      "volume": "83,935,371",
-      "catalyst": "Why Is Penny Stock Highway Holdings (HIHO) Up 53% Today?",
+      "ticker": "XIFR",
+      "price": "10.85",
+      "chg": "+96.92%",
+      "volume": "9,338,561",
+      "catalyst": "XPLR Infrastructure up 93% to $10.63 after Ares Management buyout offer",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-is-penny-stock-highway-holdings-hiho-up-53-today",
+      "url": "https://www.tipranks.com/news/the-fly/xplr-infrastructure-up-93-to-10-63-after-ares-management-buyout-offer-thefly-news",
       "spark": [
-        0.59,
-        0.6,
-        0.61,
-        0.62,
-        1.0
+        5.36,
+        5.5,
+        5.5,
+        5.51,
+        10.78
       ]
     },
     {
-      "ticker": "DDC",
-      "price": "1.05",
-      "chg": "+60.06%",
-      "volume": "21,840,088",
-      "catalyst": "DDC Enterprise enters agreement to retire senior secured convertible note",
+      "ticker": "CLRB",
+      "price": "1.04",
+      "chg": "+78.24%",
+      "volume": "60,186,723",
+      "catalyst": "Cellectar reports complete response in central nervous system lymphoma patient",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/ddc-enterprise-enters-agreement-to-retire-senior-secured-convertible-note-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/cellectar-reports-complete-response-in-central-nervous-system-lymphoma-patient-thefly-news",
       "spark": [
-        1.02,
-        1.07,
-        0.96,
-        0.65,
-        0.85
+        0.5,
+        0.47,
+        0.45,
+        0.58,
+        1.2
       ]
     },
     {
-      "ticker": "JDZG",
-      "price": "1.41",
-      "chg": "+31.78%",
-      "volume": "8,732,746",
-      "catalyst": "Jiade announces 1-for-20 share consolidation",
+      "ticker": "FOFO",
+      "price": "0.27",
+      "chg": "+76.03%",
+      "volume": "15,822,435",
+      "catalyst": "Hang Fengâs physical AI business delivers first robot training data to customers",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/jiade-announces-1-for-20-share-consolidation-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/hang-fengs-physical-ai-business-delivers-first-robot-training-data-to-customers-thefly-news",
       "spark": [
-        1.22,
-        1.08,
-        1.0,
-        1.07,
-        1.52
-      ]
-    },
-    {
-      "ticker": "RETO",
-      "price": "6.20",
-      "chg": "+30.80%",
-      "volume": "2,780,743",
-      "catalyst": "ReTo Eco-Solutions trading resumes",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/reto-eco-solutions-trading-resumes-thefly-news-5",
-      "spark": [
-        7.07,
-        6.38,
-        6.66,
-        4.74,
-        6.12
-      ]
-    },
-    {
-      "ticker": "DXST",
-      "price": "0.70",
-      "chg": "+26.56%",
-      "volume": "1,149,158",
-      "catalyst": "Decent Holding plans to launch senior healthcare packages",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/decent-holding-plans-to-launch-senior-healthcare-packages-thefly-news",
-      "spark": [
-        0.84,
-        1.01,
-        0.65,
-        0.55,
-        0.47
-      ]
-    },
-    {
-      "ticker": "CJMB",
-      "price": "0.29",
-      "chg": "+24.90%",
-      "volume": "56,991,609",
-      "catalyst": "Callan JMB transitions to a 24/7 operational readiness posture",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/callan-jmb-transitions-to-a-24-7-operational-readiness-posture-thefly-news",
-      "spark": [
-        0.26,
-        0.27,
-        0.24,
         0.23,
-        0.28
+        0.21,
+        0.18,
+        0.15,
+        0.11
       ]
     },
     {
-      "ticker": "VRAX",
-      "price": "0.44",
-      "chg": "+19.72%",
-      "volume": "12,499,761",
-      "catalyst": "Virax Biolabs expands Fosun Diagnostics supply agreement to India",
+      "ticker": "TAOP",
+      "price": "0.30",
+      "chg": "+66.11%",
+      "volume": "46,264,494",
+      "catalyst": "Taoping receives minimum bid price deficiency notification from Nasdaq",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/virax-biolabs-expands-fosun-diagnostics-supply-agreement-to-india-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/taoping-receives-minimum-bid-price-deficiency-notification-from-nasdaq-thefly-news",
       "spark": [
-        0.33,
-        0.34,
-        0.55,
-        0.37,
-        0.58
+        0.2,
+        0.19,
+        0.18,
+        0.18,
+        0.29
+      ]
+    },
+    {
+      "ticker": "PMA",
+      "price": "1.73",
+      "chg": "+38.25%",
+      "volume": "-",
+      "catalyst": "",
+      "source": "stockanalysis",
+      "url": "https://stockanalysis.com/stocks/pma/",
+      "spark": [
+        1.33,
+        1.33,
+        1.32,
+        1.25,
+        1.37
       ]
     },
     {
       "ticker": "JUNS",
-      "price": "3.40",
-      "chg": "+19.72%",
-      "volume": "3,407,552",
+      "price": "3.98",
+      "chg": "+35.37%",
+      "volume": "14,965,346",
       "catalyst": "3 Penny Stocks to Watch Today, December 23",
       "source": "tipranks.com",
       "url": "https://www.tipranks.com/news/3-penny-stocks-to-watch-today-december-23",
       "spark": [
-        1.0,
         3.2,
         2.15,
         2.84,
-        2.97
+        2.94,
+        3.91
       ]
     },
     {
-      "ticker": "LGHL",
-      "price": "0.74",
-      "chg": "+19.55%",
-      "volume": "4,623,477",
-      "catalyst": "Lion Group announces reallocation of part of its digital-asset treasury",
+      "ticker": "EHGO",
+      "price": "3.80",
+      "chg": "+35.05%",
+      "volume": "13,607,908",
+      "catalyst": "Eshallgo Inc trading halted, news pending",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/lion-group-announces-reallocation-of-part-of-its-digital-asset-treasury-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/eshallgo-inc-trading-halted-news-pending-thefly-news-2",
       "spark": [
-        0.65,
+        1.5,
+        1.38,
+        1.44,
+        2.81,
+        3.44
+      ]
+    },
+    {
+      "ticker": "RGP",
+      "price": "2.70",
+      "chg": "+33.66%",
+      "volume": "1,889,713",
+      "catalyst": "Noble says unit sale highlights Resources Connection as âundervaluedâ",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/noble-says-unit-sale-highlights-resources-connection-as-undervalued-thefly-news",
+      "spark": [
+        2.09,
+        2.14,
+        2.06,
+        2.02,
+        2.87
+      ]
+    },
+    {
+      "ticker": "AURE",
+      "price": "0.86",
+      "chg": "+28.77%",
+      "volume": "7,216",
+      "catalyst": "Aurelion  announces $4M share repurchase program",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/aurelion-announces-4m-share-repurchase-program-thefly-news",
+      "spark": [
+        0.9,
+        0.89,
+        0.79,
         0.67,
-        0.66,
-        0.62,
-        0.7
+        0.74
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Wed 3:17 PM ET",
-      "source": "Benzinga",
-      "title": "Goldman Sachs Makes 3rd ETF Acquisition: $4.4B China ETF Is the Latest Prize",
-      "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64417257/goldman-sachs-makes-3rd-etf-acquisition-4-4b-china-etf-is-the-latest-prize",
+      "time": "Thu 3:08 PM ET",
+      "source": "MarketWatch",
+      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+      "tag": "TECH"
+    },
+    {
+      "time": "Thu 3:08 PM ET",
+      "source": "Google News",
+      "title": "Stocks Supported by US-China Trade Truce Extension - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUtBY213TEZJTlF2d0xlazV1Z2l1VkNOM2s0b05LRmQ3TUJfcGdaM3E1R3JwWkR0Z1BERFBpMVBRNzN2c290YjR4eS1YeF9FTkYxNkQ0RnpLanZpTGlhTkM1QWo0aDFWaF9wS3RKSnh5Sk1feXl4bHQyRjZRb0lBUnJoVzc2Zw?oc=5",
       "tag": "GEOPOLITICS"
     },
     {
-      "time": "Wed 3:17 PM ET",
+      "time": "Thu 3:01 PM ET",
       "source": "Seeking Alpha",
-      "title": "Porter & Company Property & Casualty Index ETF declares $0.1685 dividend",
-      "url": "https://seekingalpha.com/news/4686464-porter-and-company-property-and-casualty-index-etf-declares-0_1685-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Xanadu Quantum Technologies advances 13%, bouncing back from recent slide",
+      "url": "https://seekingalpha.com/news/4686682-xanadu-quantum-technologies-advances-13-bouncing-back-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     },
     {
-      "time": "Wed 3:16 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Tuttle Capital Hvy Assts LO ETF declares $0.1381 dividend",
-      "url": "https://seekingalpha.com/news/4686463-tuttle-capital-hvy-assts-lo-etf-declares-0_1381-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 3:16 PM ET",
-      "source": "Seeking Alpha",
-      "title": "T-Strive Digital Credit Preferred Income ETF declares $0.0479 dividend",
-      "url": "https://seekingalpha.com/news/4686462-t-strive-digital-credit-preferred-income-etf-declares-0_0479-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 3:16 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Brendan Wood TopGun ETF declares $0.7391 dividend",
-      "url": "https://seekingalpha.com/news/4686461-brendan-wood-topgun-etf-declares-0_7391-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 3:16 PM ET",
-      "source": "MarketWatch",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 3:10 PM ET",
-      "source": "Seeking Alpha",
-      "title": "ProShares Ultra Nasdaq Cloud Computing declares quarterly distribution of $0.0219",
-      "url": "https://seekingalpha.com/news/4686460-proshares-ultra-nasdaq-cloud-computing-declares-quarterly-distribution-of-00219?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 3:10 PM ET",
-      "source": "Seeking Alpha",
-      "title": "ProShares Ultra Nasdaq Biotechnology declares quarterly distribution of $0.4231",
-      "url": "https://seekingalpha.com/news/4686459-proshares-ultra-nasdaq-biotechnology-declares-quarterly-distribution-of-04231?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 3:09 PM ET",
-      "source": "Seeking Alpha",
-      "title": "ProShares Ultra MSCI Japan declares quarterly distribution of $0.4710",
-      "url": "https://seekingalpha.com/news/4686458-proshares-ultra-msci-japan-declares-quarterly-distribution-of-04710?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 3:00 PM ET",
-      "source": "Benzinga",
-      "title": "Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027",
-      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64416464/ethereum-rallies-10-in-a-week-as-3-major-catalysts-align-for-2027",
-      "tag": "CRYPTO"
-    },
-    {
-      "time": "Wed 3:00 PM ET",
+      "time": "Thu 3:00 PM ET",
       "source": "Google News",
-      "title": "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMW9JOVBRcG1XUDJ5S1RYQ3VjZzlUakVNQmYtMlJZc0tyYzlJYWlNb2dPS0dPNDV6dmh4bnlIOFFSLS1vLXhCRUpWWV9oNDBtYWVWTGgtWmtRMDBpdHNBMzZ1WkRrRm1xRTR5bG8zREE3N1hlU0VrM1otNlY2WkE5THJyZGdHYnJ4V3hPT3R2M2FYR1hLSzQ2WjlYMF8xUFV4QnlRNXZMaFlaQV9vUzlJ?oc=5",
-      "tag": "MARKETS"
+      "title": "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN0ZibjBfc25tSm45TkVxbXVLbUd5Y0RSTlZhbi1kaW8zamIwQnVZM1VEVjFXTTF0LVo5cDJMZktjcXYyTHpfdDhEcmpIWmNFN253eTlTWjlGUkdKSlRta3h5eTRFTFZOX0RIZU9TYUxScW5QaWFHaDRTRWtoR1FjUTV5NTRjRjBfMnVwRjJYdGRoanhFRkJaVl9KVmQ1R2lhN2ZMTTdqeHAyU3BYZGJucS1EQm1qWENhYkpsZFhpLU1vcWtjQWR4TVJaUktCWmRCc1FIaE5CR00yQUlfcFRCUE1BUTVzOHpONEdhMzBzc0M4RTdjWHMybjZR?oc=5",
+      "tag": "TECH"
     },
     {
-      "time": "Wed 3:00 PM ET",
+      "time": "Thu 3:00 PM ET",
       "source": "MarketWatch",
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
       "tag": "MARKETS"
     },
     {
-      "time": "Wed 3:00 PM ET",
-      "source": "MarketWatch",
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 2:56 PM ET",
-      "source": "Benzinga",
-      "title": "Why Is Casey's General Stores Stock Gaining Wednesday?",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64416271/why-is-caseys-general-stores-stock-gaining-wednesday",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Wed 2:54 PM ET",
+      "time": "Thu 2:50 PM ET",
       "source": "Google News",
-      "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2NsYVdnRTJkOUlzQk1aaGc4NGE5RGVQTWJBQlFyM3pqTWdhdngtbHJJS1ctU0V1OXYxLVNGS2VpajRqY1VHVkotNFZ5MDJ6NzMyTkVJbGRuWENGenhjRjU5MV9pUjcwMTE2b18zQjNUbUl5SGxHeXFMei1ELWRvbGs3dDliWEc0cGt4a1FDVmhZQkY4cVlQLVJqZXhBSThx?oc=5",
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTVqZjJKck44Vkg2bjRyN3Qwdl8wMGJDRTJhTXM1d1RMMnRUdVltXy1VemxwUWxQalEyVndaWjh2V05xTDc0YzRsRmVFQmd1ajRMQ0QzV192RVZBYlM5Wno2a3dlUHA0UFJRNWxkZVFPMGRiRE5YakY2SDVSUEJxOUNQcVdDQVZpVnM0MUprLWFlNFNCdmV6Sk1FWG0wQQ?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Thu 2:41 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Bitdeer Technologies Group climbs 11% as volatile trading continues",
+      "url": "https://seekingalpha.com/news/4686679-bitdeer-technologies-group-climbs-11-as-volatile-trading-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Thu 2:40 PM ET",
+      "source": "Google News",
+      "title": "Is Western Digital Stock Really Expensive? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdzVRR3VpMEZmZnh3dW9fLUtyOGRTNmlFMlpKLUpucndRTERzN1VqMDkta3BPaTl0VDBjZHliMUZLdTJtUWNia2JUWGVDTzk4VEhkVllybllsSDVFN0VXWVpQdjc3WkM4a3dRTUpBRnJKV2tZREdsc20ycFRldzJkQWxpUjQ1VFNpd1JGRjhSRUQxU3R4M2ItdWdLdUpiY1pqbGZfT3BR?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Thu 2:39 PM ET",
+      "source": "Google News",
+      "title": "U.S. stocks rise to the finish of a second straight winning week - Toledo Blade",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNVZRVWxaWk5RaTJMT3M1ckxJNURNc3l1MzNRV0QyVloyNnRIV0hZek5uRW4yVGFHRXlhZmRaOEhYMDhKazEydEhDckx2VU5mbEN6eG5NdGd0ZkFQbUtXaDVQVi1DSExCZ0tMNE4yMTU3bTUwcFdydmNPNjFCb3A3aGJkU1Y1VVpPOGFXR3psZTdueG9Zd3NObjVxQVowMzFEd280aTR0RkIyNEkxSTMxbzFrWWNwekVJUU9CVU5fUXJ6R3VFdGd5cmFzZ0lneExzVS1MOUpDcV9UaGl5?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Thu 2:33 PM ET",
+      "source": "MarketWatch",
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+      "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Thu 2:27 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Surf Air Mobility shares dive on 1-for-6 reverse stock split",
+      "url": "https://seekingalpha.com/news/4686684-surf-air-mobility-stock-dives-on-1-for-6-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Thu 2:26 PM ET",
+      "source": "Google News",
+      "title": "S&P 500 Year-End Rally: Why ‘Normal’ Is Good News for Stocks - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRktMWFlWOGNUMTd3RndFZkVPVmpBeGhtUHFHUlA4ZEV4YUxzd3hNUmo5UHhOcHRjLWtoSHRfQXJSektNaHhCeEx3aDAwYmFiYkE4SWZrY0JLRDFyM2VaNmpwZTVIM1lfVVExZTRuejYwVkt6U3RCangydTBqRXpveXlDdEJfNWFPOTU2eWJ4WktodUVfVWNSdg?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Thu 2:24 PM ET",
+      "source": "MarketWatch",
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "tag": "TECH"
+    },
+    {
+      "time": "Thu 2:21 PM ET",
+      "source": "Google News",
+      "title": "Trade Truce Helps Extend Stock Rally - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd04yUjctV2RHcTJwOXdtdXFKd25UQTJ4dDVKaVE2RHBuT3RIZjUtOHQ0cm5rZVgwQTI2dzl5Q0pBdThfS1BONDIwTTczX0QwOHFuS010VkRUMG1na3dfYkwwSjJzOS11bWV3M0kxTmhqZV9SeTRMYmFicFplSFBXazRKU3g0TW8?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Thu 2:19 PM ET",
+      "source": "Google News",
+      "title": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQjRwakFhTXdkR19YRExYRmp5THU4c0pNTUpwQjl3Z3gxd1Q4ZFVhZXNFclA4dEJsSkFCaUhSdGlkMnFjNEphYm1aMmRoMEhLcWt2bG5UWTZVa19GRHRsX1kxNzNRcDBqNW1OUEJiTTJlb0NQc2liVGhpQ1JGcmVwV1RLcHN0ZDNlUlR2d3Z6cmRpRmpfN25XTU5IVkdGRjFoa2V2RmpNTkNfaVd0eTAwdDh6YU5tY1B4V3UwaDJyQWV0b2drN1lTMWdR?oc=5",
       "tag": "MARKETS"
     }
   ],
   "earnings": [],
   "watch": [
-    "Risk snapshot at sweep: VIX 15.88, 10Y 5.028%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: HTCR +123.27% on 29,904,038 volume — check its news catalyst before touching it.",
-    "Overnight risk headline: Goldman Sachs Makes 3rd ETF Acquisition: $4.4B China ETF Is the Latest Prize"
+    "Risk snapshot at sweep: VIX 14.82, 10Y 5.03%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: FBLG +105.50% on 554,885,514 volume — check its news catalyst before touching it.",
+    "Overnight risk headline: Stocks Supported by US-China Trade Truce Extension - Nasdaq"
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError earnings calendar unavailable: ReadTimeout"
 };
