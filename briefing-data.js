@@ -1,16 +1,16 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 24, 2026 · 11:15 AM PT",
-  "tradingDate": "Thu Dec 24",
+  "generatedAtPT": "Dec 25, 2026 · 11:01 AM PT",
+  "tradingDate": "Fri Dec 25",
   "futures": [
     {
       "label": "VIX",
       "value": "14.82",
-      "chg": "-5.48%"
+      "chg": "+UNCH%"
     },
     {
       "label": "US 10Y",
-      "value": "5.03%",
-      "chg": "+0.0398%"
+      "value": "5.028%",
+      "chg": "+UNCH%"
     },
     {
       "label": "WTI CRUDE",
@@ -24,13 +24,13 @@ window.BRIEFING = {
     },
     {
       "label": "DXY",
-      "value": "106.074",
-      "chg": "-0.27%"
+      "value": "106.064",
+      "chg": "+UNCH%"
     },
     {
       "label": "BITCOIN",
-      "value": "48,394.70",
-      "chg": "+2.67%"
+      "value": "49,451.13",
+      "chg": "+2.18%"
     }
   ],
   "movers": [
@@ -55,9 +55,9 @@ window.BRIEFING = {
       "price": "10.85",
       "chg": "+96.92%",
       "volume": "9,338,561",
-      "catalyst": "XPLR Infrastructure up 93% to $10.63 after Ares Management buyout offer",
+      "catalyst": "Why Did XPLR Infrastructure Stock Surge 95.6% on Thursday?",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/xplr-infrastructure-up-93-to-10-63-after-ares-management-buyout-offer-thefly-news",
+      "url": "https://www.tipranks.com/news/why-did-xplr-infrastructure-stock-surge-95-6-on-thursday",
       "spark": [
         5.36,
         5.5,
@@ -197,116 +197,115 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "time": "Thu 3:08 PM ET",
+      "time": "Fri 2:54 PM ET",
+      "source": "FT",
+      "title": "Finland says downed object was probably a Russian cruise missile",
+      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 2:33 PM ET",
       "source": "MarketWatch",
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 2:30 PM ET",
+      "source": "Google News",
+      "title": "Stock Market Insights: Innovation or risk? What OpenAI’s rogue experiment means for investors - TelegraphHerald.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3FILUwwVDZyZmtLckZ3Q0FyWjRRUmFfNGFoVFZTSHBFZnJnQzdtTWNmS3hvWUdPTTF5aGFtSWI1Unlpa0huMklsZk1XVlZpZjZBOW5qMllIWnhrSDdUbk9iYTFvelpGS2Rwb0Mycm1TUnBjdEZBNjMtTDFWTFlpUFBRRFMyMGxfWnlicDFyTzhfN1FMQ21KbWJNWm9BX24tMHlYbElWZklpWTdUY0RncXBNYzhWTnM?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 2:29 PM ET",
+      "source": "Google News",
+      "title": "The 3 Best Stocks to Buy Before the New Year - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSjlmSEUtbFlobEJzYUcwQzM4OEx4eV9WcmhGU25ZTDM2aXp2cllrYkZsTXV1NS16V0pZVDlTLVZ3SEZTalJMbVlqTmNJZkhqSU9UeG9GVFNtUlA3VEtaRDN4LW9ITnpxQVd1UG13SjVLeVRNSUdjQlAxUVJDeFZKN0o5TmtUZjVPbkhLTFBSc2Y?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 2:20 PM ET",
+      "source": "Google News",
+      "title": "Why Cleveland-Cliffs Stock Surged This Week - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjl3YUFhdVlEWkstbEl1R1hleUlWZnFoTWFOTFdRMUxBT1pHUGZWM05uY0RYYnVNejFPRUhlUnJzdTFzZGttbGsxMnAySGVpTFNWTVFxdmlpMEJSMjBtZDVfeUVFOWhLZWhWc0ZqY2c3dnVtV3I5OEI4dnBuMElGdU9wYmdzb2JzX1p0Vm5DRmxIbUNybmMxUWNsV05aZW10?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 2:18 PM ET",
+      "source": "FT",
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
       "tag": "TECH"
     },
     {
-      "time": "Thu 3:08 PM ET",
+      "time": "Fri 2:09 PM ET",
       "source": "Google News",
-      "title": "Stocks Supported by US-China Trade Truce Extension - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUtBY213TEZJTlF2d0xlazV1Z2l1VkNOM2s0b05LRmQ3TUJfcGdaM3E1R3JwWkR0Z1BERFBpMVBRNzN2c290YjR4eS1YeF9FTkYxNkQ0RnpLanZpTGlhTkM1QWo0aDFWaF9wS3RKSnh5Sk1feXl4bHQyRjZRb0lBUnJoVzc2Zw?oc=5",
-      "tag": "GEOPOLITICS"
-    },
-    {
-      "time": "Thu 3:01 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Xanadu Quantum Technologies advances 13%, bouncing back from recent slide",
-      "url": "https://seekingalpha.com/news/4686682-xanadu-quantum-technologies-advances-13-bouncing-back-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Stock Market Today: Russell 2000 Outperforms the S&P 500 and Nasdaq in 2026 - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3pMSENPczNRcVp4V1lkeTVFcWU4Tko4bGZnTkpEbmhRZkZHWXBzUUNzcU53REpMVlZFdTlQMVI5UzJ4UTBUSVRBVGFJbkl0UDZ4bGtaemowaVMyWWY3TkxDYlZsbTlLb2xhY0tBWnpDU1NjQVljYjdnX1hWdzFfVGRjQXZxUEMyUVBWN3hPNHNIdzhHX2NsX2gyVmktVi1abjI0bzY4bGJ5TGtEcFllUXZkZEp0SXc?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 3:00 PM ET",
+      "time": "Fri 2:07 PM ET",
       "source": "Google News",
-      "title": "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN0ZibjBfc25tSm45TkVxbXVLbUd5Y0RSTlZhbi1kaW8zamIwQnVZM1VEVjFXTTF0LVo5cDJMZktjcXYyTHpfdDhEcmpIWmNFN253eTlTWjlGUkdKSlRta3h5eTRFTFZOX0RIZU9TYUxScW5QaWFHaDRTRWtoR1FjUTV5NTRjRjBfMnVwRjJYdGRoanhFRkJaVl9KVmQ1R2lhN2ZMTTdqeHAyU3BYZGJucS1EQm1qWENhYkpsZFhpLU1vcWtjQWR4TVJaUktCWmRCc1FIaE5CR00yQUlfcFRCUE1BUTVzOHpONEdhMzBzc0M4RTdjWHMybjZR?oc=5",
+      "title": "Why Saab Stock And European Defence Shares Are Back In Focus - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTg0WWlMQ21VLUlKLUhyMWNlaDdnMVVQejAtQUlUYnU5dGpqM1BwYWNiTnp3WURCU2RybHFDQldmQjhLVTZaRVVKWlJJY29oaVhFZTNEM1U2em9pTXU5eVlnbjFZT280M2FHWWZJOWoxRlJucVNYTzdvUFIxUC1TOU1Od1Vzd1QtZjBiSkRSOEY1S21TVzhUQWZwa3g?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 2:06 PM ET",
+      "source": "Google News",
+      "title": "AGNC Investment (AGNC) Stock Still Looks Undervalued Following Its 25% 3 Year Gain - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRks2VWpjQllTNnN3eHpKR3BNY2l6RXdUY0RnOGQ3aEdyczV3NkUtU1paRUdRelNxazZITVVCRjFxMEFEUjVwbTVxUkVlcUZXaDRWb2RKUDZVQ0ZfN1ljbVA5dFdXUk1QV01aUGpZeTVFTnc0c1I1SXVVLXNMS1RPTGliYlV6SGRSbDRQZzJVR3ZuRHJTZWx2SmhwWE9Ldw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 2:06 PM ET",
+      "source": "Google News",
+      "title": "G Mining Ventures (TSX:GMIN) Stock Looks Around Fair Value On Cash Flow - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObDd4RHpkX0ZoMmFGaktaZnRjRFY3X004VkVjeFdJSXRsY0F1cTRuQmdLTkVCUW0wQ2phajhIaW51NXUxaGh6R3pMbTNtM3lvZGZ6QTB2ZklCejNNTEdnQzZpcG8xSXoyd3RTMlVITzc0aE04b2hiejgwTnVia3QwUTExTEtnWUdYc3NDWFV2ZlRESlA1NEE?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 2:03 PM ET",
+      "source": "Google News",
+      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmRBckpTRUwzQmt5SEQ1NmM0ZjIxTVFSRWdhaTgzM08yWkR3TXlrLUxtQ1kzSnYydGxPeXBlQnktUm5HT1d5RUQ5clVoUG1YRm8wQWs1OTNtMFZvdGhBTEhtdzA5Q2E1Tm8xNm5CSHFJaWZpVVZEYUFmU3M1ZDVZeXQ2VHN1VWpjSDN1N2lfUS0?oc=5",
       "tag": "TECH"
     },
     {
-      "time": "Thu 3:00 PM ET",
-      "source": "MarketWatch",
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:50 PM ET",
+      "time": "Fri 2:02 PM ET",
       "source": "Google News",
-      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTVqZjJKck44Vkg2bjRyN3Qwdl8wMGJDRTJhTXM1d1RMMnRUdVltXy1VemxwUWxQalEyVndaWjh2V05xTDc0YzRsRmVFQmd1ajRMQ0QzV192RVZBYlM5Wno2a3dlUHA0UFJRNWxkZVFPMGRiRE5YakY2SDVSUEJxOUNQcVdDQVZpVnM0MUprLWFlNFNCdmV6Sk1FWG0wQQ?oc=5",
+      "title": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1RnVkNpNkVaQ0ZicFY1NnpNV1VJUzhhbG00VlF4Z1VvWnJ1NFVVc280bU9XTUdQaEtPZ3BlZzcyWjhhSG5IUHc0ZW94R2o3eDlQWjRnNUdyVjgxTERGeXFTbEZ0dVJxTWhQWDFTRGVkSHhsNDhGWWJKRUtzNS1kcHFuNlRPNHZmMlVwLW1mUlpOaFJsTWdLRw?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 2:41 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Bitdeer Technologies Group climbs 11% as volatile trading continues",
-      "url": "https://seekingalpha.com/news/4686679-bitdeer-technologies-group-climbs-11-as-volatile-trading-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:40 PM ET",
+      "time": "Fri 2:01 PM ET",
       "source": "Google News",
-      "title": "Is Western Digital Stock Really Expensive? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdzVRR3VpMEZmZnh3dW9fLUtyOGRTNmlFMlpKLUpucndRTERzN1VqMDkta3BPaTl0VDBjZHliMUZLdTJtUWNia2JUWGVDTzk4VEhkVllybllsSDVFN0VXWVpQdjc3WkM4a3dRTUpBRnJKV2tZREdsc20ycFRldzJkQWxpUjQ1VFNpd1JGRjhSRUQxU3R4M2ItdWdLdUpiY1pqbGZfT3BR?oc=5",
+      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 2:39 PM ET",
+      "time": "Fri 1:50 PM ET",
       "source": "Google News",
-      "title": "U.S. stocks rise to the finish of a second straight winning week - Toledo Blade",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNVZRVWxaWk5RaTJMT3M1ckxJNURNc3l1MzNRV0QyVloyNnRIV0hZek5uRW4yVGFHRXlhZmRaOEhYMDhKazEydEhDckx2VU5mbEN6eG5NdGd0ZkFQbUtXaDVQVi1DSExCZ0tMNE4yMTU3bTUwcFdydmNPNjFCb3A3aGJkU1Y1VVpPOGFXR3psZTdueG9Zd3NObjVxQVowMzFEd280aTR0RkIyNEkxSTMxbzFrWWNwekVJUU9CVU5fUXJ6R3VFdGd5cmFzZ0lneExzVS1MOUpDcV9UaGl5?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:33 PM ET",
-      "source": "MarketWatch",
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-      "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:27 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Surf Air Mobility shares dive on 1-for-6 reverse stock split",
-      "url": "https://seekingalpha.com/news/4686684-surf-air-mobility-stock-dives-on-1-for-6-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:26 PM ET",
-      "source": "Google News",
-      "title": "S&P 500 Year-End Rally: Why ‘Normal’ Is Good News for Stocks - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRktMWFlWOGNUMTd3RndFZkVPVmpBeGhtUHFHUlA4ZEV4YUxzd3hNUmo5UHhOcHRjLWtoSHRfQXJSektNaHhCeEx3aDAwYmFiYkE4SWZrY0JLRDFyM2VaNmpwZTVIM1lfVVExZTRuejYwVkt6U3RCangydTBqRXpveXlDdEJfNWFPOTU2eWJ4WktodUVfVWNSdg?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:24 PM ET",
-      "source": "MarketWatch",
-      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "title": "1 No-Brainer AI Memory Stock to Buy Hand Over Fist This Month - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVVnV0FtcnRpMFBrQ3c4YnRyUDJwZTJib3lCRjQtaDBPcWlDNlBFVEJIZFFkaGdqS19RZ3BmbmRMdE5ZdWtTTXN0ZjJUeEJYUllCTzM1Y0VlSlUwRWYwSnI5ZGVRVEdIcl95ZnJodDlHRXRVbW9EWk1IRmd4OFQ2Z1BJeGU1ZElUYW5yaTdrVQ?oc=5",
       "tag": "TECH"
     },
     {
-      "time": "Thu 2:21 PM ET",
-      "source": "Google News",
-      "title": "Trade Truce Helps Extend Stock Rally - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd04yUjctV2RHcTJwOXdtdXFKd25UQTJ4dDVKaVE2RHBuT3RIZjUtOHQ0cm5rZVgwQTI2dzl5Q0pBdThfS1BONDIwTTczX0QwOHFuS010VkRUMG1na3dfYkwwSjJzOS11bWV3M0kxTmhqZV9SeTRMYmFicFplSFBXazRKU3g0TW8?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 2:19 PM ET",
-      "source": "Google News",
-      "title": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQjRwakFhTXdkR19YRExYRmp5THU4c0pNTUpwQjl3Z3gxd1Q4ZFVhZXNFclA4dEJsSkFCaUhSdGlkMnFjNEphYm1aMmRoMEhLcWt2bG5UWTZVa19GRHRsX1kxNzNRcDBqNW1OUEJiTTJlb0NQc2liVGhpQ1JGcmVwV1RLcHN0ZDNlUlR2d3Z6cmRpRmpfN25XTU5IVkdGRjFoa2V2RmpNTkNfaVd0eTAwdDh6YU5tY1B4V3UwaDJyQWV0b2drN1lTMWdR?oc=5",
+      "time": "Fri 1:46 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
+      "url": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "tag": "MARKETS"
     }
   ],
   "earnings": [],
   "watch": [
-    "Risk snapshot at sweep: VIX 14.82, 10Y 5.03%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: FBLG +105.50% on 554,885,514 volume — check its news catalyst before touching it.",
-    "Overnight risk headline: Stocks Supported by US-China Trade Truce Extension - Nasdaq"
+    "Risk snapshot at sweep: VIX 14.82, 10Y 5.028%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: FBLG +105.50% on 554,885,514 volume — check its news catalyst before touching it."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError earnings calendar unavailable: ReadTimeout"
 };
