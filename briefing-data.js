@@ -1,36 +1,36 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 25, 2026 · 11:01 AM PT",
-  "tradingDate": "Fri Dec 25",
+  "generatedAtPT": "Dec 28, 2026 · 12:51 AM PT",
+  "tradingDate": "Mon Dec 28",
   "futures": [
     {
       "label": "VIX",
-      "value": "14.82",
-      "chg": "+UNCH%"
+      "value": "17.04",
+      "chg": "+14.98%"
     },
     {
       "label": "US 10Y",
-      "value": "5.028%",
-      "chg": "+UNCH%"
+      "value": "5.017%",
+      "chg": "-0.2981%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "80.63",
-      "chg": "-0.81%"
+      "value": "81.03",
+      "chg": "+0.12%"
     },
     {
       "label": "GOLD",
-      "value": "3,651.50",
-      "chg": "+0.91%"
+      "value": "3,614.10",
+      "chg": "-0.89%"
     },
     {
       "label": "DXY",
-      "value": "106.064",
-      "chg": "+UNCH%"
+      "value": "106.449",
+      "chg": "+0.36%"
     },
     {
       "label": "BITCOIN",
-      "value": "49,451.13",
-      "chg": "+2.18%"
+      "value": "48,225.63",
+      "chg": "-3.50%"
     }
   ],
   "movers": [
@@ -197,114 +197,114 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "time": "Fri 2:54 PM ET",
+      "time": "Mon 4:43 AM ET",
+      "source": "Google News",
+      "title": "Why CVS Health Stock Costs Less Than Slower-Growing Peers - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnpGWkVjM0xGNXpTRUJMT1puNzUzNnBnN1d1NnVLdGNoOGc4SWlpeW9tLWlpQmctNU40ajFicVlQOEZTajZHdEtBTFhlSXhpMEtDRDM1LTN2ZUwwTU1CMkFkNTNIdlU5ZUdMRThQZTRlVFpFY0dPcVhzZkJaMzBOOXJHbVVrLWdReUhDLTRLazA3YW1uSUdsMDlobHpqWlo2NDRHQmFPbERxckJBeDE2OFpMcllTNVZw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:43 AM ET",
+      "source": "Google News",
+      "title": "7 Charts on Another Wild Year for the Markets - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktKVktmeDFjNTIyYWcxSDVGQmw3OTJUbmxhcHRNM2VCdUFDM1pwclNiQkpGaUFRd0tqdUlWWC1nUU9jdUt3Z01JcWVuOTZvbTFISVJXWjNuTFBpMVREMGtERHNidDhKQ00wR1VHa3hpdVYxd3kxVkZ5blJzSTNCa3NTX3lCZw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:41 AM ET",
+      "source": "Google News",
+      "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVzhuLXh3TmRYa29NYVNnOGtkOXM0WFhEZ1duX1dPVnZPcU91ekg4SHZSRTlGTDF0YWtVekgxcHNLVGwxbW1URXVIWXgxRGZLZkJZV3I5cEg5MFlaU0lWZTdDb1NPLVgzWUlpbm92M0dXaHdQQ1p1VnZTb2tzTU81OUtlT1hZWkF5WVlrRVhVSk9rZ0VOX2RDaktuS0ZyUDBmSlU5R1Q2VFY1TWZPNDY5aVZ5YU45MmxwNTlKd0h1Nk5SWk1JbXlxNEZMSzJhU2ZBWnVwakU2bkxqZElDYXZ2dWYzQ2hPTzZy?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:39 AM ET",
       "source": "FT",
-      "title": "Finland says downed object was probably a Russian cruise missile",
-      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+      "title": "Trump says US has launched ‘precision strike’ on Cuba",
+      "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
       "tag": "MARKETS"
     },
     {
-      "time": "Fri 2:33 PM ET",
-      "source": "MarketWatch",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:30 PM ET",
-      "source": "Google News",
-      "title": "Stock Market Insights: Innovation or risk? What OpenAI’s rogue experiment means for investors - TelegraphHerald.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3FILUwwVDZyZmtLckZ3Q0FyWjRRUmFfNGFoVFZTSHBFZnJnQzdtTWNmS3hvWUdPTTF5aGFtSWI1Unlpa0huMklsZk1XVlZpZjZBOW5qMllIWnhrSDdUbk9iYTFvelpGS2Rwb0Mycm1TUnBjdEZBNjMtTDFWTFlpUFBRRFMyMGxfWnlicDFyTzhfN1FMQ21KbWJNWm9BX24tMHlYbElWZklpWTdUY0RncXBNYzhWTnM?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:29 PM ET",
-      "source": "Google News",
-      "title": "The 3 Best Stocks to Buy Before the New Year - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSjlmSEUtbFlobEJzYUcwQzM4OEx4eV9WcmhGU25ZTDM2aXp2cllrYkZsTXV1NS16V0pZVDlTLVZ3SEZTalJMbVlqTmNJZkhqSU9UeG9GVFNtUlA3VEtaRDN4LW9ITnpxQVd1UG13SjVLeVRNSUdjQlAxUVJDeFZKN0o5TmtUZjVPbkhLTFBSc2Y?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:20 PM ET",
-      "source": "Google News",
-      "title": "Why Cleveland-Cliffs Stock Surged This Week - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjl3YUFhdVlEWkstbEl1R1hleUlWZnFoTWFOTFdRMUxBT1pHUGZWM05uY0RYYnVNejFPRUhlUnJzdTFzZGttbGsxMnAySGVpTFNWTVFxdmlpMEJSMjBtZDVfeUVFOWhLZWhWc0ZqY2c3dnVtV3I5OEI4dnBuMElGdU9wYmdzb2JzX1p0Vm5DRmxIbUNybmMxUWNsV05aZW10?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:18 PM ET",
-      "source": "FT",
-      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
-      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-      "tag": "TECH"
-    },
-    {
-      "time": "Fri 2:09 PM ET",
-      "source": "Google News",
-      "title": "Stock Market Today: Russell 2000 Outperforms the S&P 500 and Nasdaq in 2026 - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3pMSENPczNRcVp4V1lkeTVFcWU4Tko4bGZnTkpEbmhRZkZHWXBzUUNzcU53REpMVlZFdTlQMVI5UzJ4UTBUSVRBVGFJbkl0UDZ4bGtaemowaVMyWWY3TkxDYlZsbTlLb2xhY0tBWnpDU1NjQVljYjdnX1hWdzFfVGRjQXZxUEMyUVBWN3hPNHNIdzhHX2NsX2gyVmktVi1abjI0bzY4bGJ5TGtEcFllUXZkZEp0SXc?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:07 PM ET",
-      "source": "Google News",
-      "title": "Why Saab Stock And European Defence Shares Are Back In Focus - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTg0WWlMQ21VLUlKLUhyMWNlaDdnMVVQejAtQUlUYnU5dGpqM1BwYWNiTnp3WURCU2RybHFDQldmQjhLVTZaRVVKWlJJY29oaVhFZTNEM1U2em9pTXU5eVlnbjFZT280M2FHWWZJOWoxRlJucVNYTzdvUFIxUC1TOU1Od1Vzd1QtZjBiSkRSOEY1S21TVzhUQWZwa3g?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:06 PM ET",
-      "source": "Google News",
-      "title": "AGNC Investment (AGNC) Stock Still Looks Undervalued Following Its 25% 3 Year Gain - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRks2VWpjQllTNnN3eHpKR3BNY2l6RXdUY0RnOGQ3aEdyczV3NkUtU1paRUdRelNxazZITVVCRjFxMEFEUjVwbTVxUkVlcUZXaDRWb2RKUDZVQ0ZfN1ljbVA5dFdXUk1QV01aUGpZeTVFTnc0c1I1SXVVLXNMS1RPTGliYlV6SGRSbDRQZzJVR3ZuRHJTZWx2SmhwWE9Ldw?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:06 PM ET",
-      "source": "Google News",
-      "title": "G Mining Ventures (TSX:GMIN) Stock Looks Around Fair Value On Cash Flow - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObDd4RHpkX0ZoMmFGaktaZnRjRFY3X004VkVjeFdJSXRsY0F1cTRuQmdLTkVCUW0wQ2phajhIaW51NXUxaGh6R3pMbTNtM3lvZGZ6QTB2ZklCejNNTEdnQzZpcG8xSXoyd3RTMlVITzc0aE04b2hiejgwTnVia3QwUTExTEtnWUdYc3NDWFV2ZlRESlA1NEE?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:03 PM ET",
-      "source": "Google News",
-      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmRBckpTRUwzQmt5SEQ1NmM0ZjIxTVFSRWdhaTgzM08yWkR3TXlrLUxtQ1kzSnYydGxPeXBlQnktUm5HT1d5RUQ5clVoUG1YRm8wQWs1OTNtMFZvdGhBTEhtdzA5Q2E1Tm8xNm5CSHFJaWZpVVZEYUFmU3M1ZDVZeXQ2VHN1VWpjSDN1N2lfUS0?oc=5",
-      "tag": "TECH"
-    },
-    {
-      "time": "Fri 2:02 PM ET",
-      "source": "Google News",
-      "title": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1RnVkNpNkVaQ0ZicFY1NnpNV1VJUzhhbG00VlF4Z1VvWnJ1NFVVc280bU9XTUdQaEtPZ3BlZzcyWjhhSG5IUHc0ZW94R2o3eDlQWjRnNUdyVjgxTERGeXFTbEZ0dVJxTWhQWDFTRGVkSHhsNDhGWWJKRUtzNS1kcHFuNlRPNHZmMlVwLW1mUlpOaFJsTWdLRw?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 2:01 PM ET",
-      "source": "Google News",
-      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Fri 1:50 PM ET",
-      "source": "Google News",
-      "title": "1 No-Brainer AI Memory Stock to Buy Hand Over Fist This Month - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVVnV0FtcnRpMFBrQ3c4YnRyUDJwZTJib3lCRjQtaDBPcWlDNlBFVEJIZFFkaGdqS19RZ3BmbmRMdE5ZdWtTTXN0ZjJUeEJYUllCTzM1Y0VlSlUwRWYwSnI5ZGVRVEdIcl95ZnJodDlHRXRVbW9EWk1IRmd4OFQ2Z1BJeGU1ZElUYW5yaTdrVQ?oc=5",
-      "tag": "TECH"
-    },
-    {
-      "time": "Fri 1:46 PM ET",
+      "time": "Mon 4:34 AM ET",
       "source": "Seeking Alpha",
-      "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
-      "url": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "Nomura agrees to sell crypto arm Laser Digital to Marex Group",
+      "url": "https://seekingalpha.com/news/4686776-nomura-agrees-to-sell-crypto-arm-laser-digital-to-marex-group?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "CRYPTO"
+    },
+    {
+      "time": "Mon 4:27 AM ET",
+      "source": "FT",
+      "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+      "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:27 AM ET",
+      "source": "Google News",
+      "title": "European stock market open: A cautious start to the final trading week of the year - investingLive",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTTJodnZaWUtGTVpmRHhHLXhhM1RNaU4tbWlzaDBwVTZFcGZVd3BCaHZtV3RHUmVrZ1lhMElkaWNEUkFHaXpNdEQ4RVhWQ2tVYXlxUGFJM1VSVF9qckdRWVc3V21JNGVDX1JmQ3Blc3lqWEhTUTA4dFhzWkxLTVBoTmUtSFkyZW1EQUpvX3l5bzQ5QnRUd2ZyTlJHYVJZOGFBcTFiYVZGOHJ5bjB6Q2ZOaUV6RHMxdw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:22 AM ET",
+      "source": "FT",
+      "title": "US attack targets Cuba’s drone and missile programme, Trump says",
+      "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:20 AM ET",
+      "source": "Google News",
+      "title": "Why Pfizer Stock Looks Like A Business On Sale - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2JXN1FuenQwUGlXdUdBYTR3SGlNR0tCSUlMVnhnbzZXZmlDMy1JYnNHZnpzUG91d0xOQWtHdTRFU3lOLVZLelBhMVlfeG9HMklXOENDZ01jMG5HQ3BfUmpyN1EtajZrYkxZN2QyQ2tjRDhsb3IzYk5YaTBIMjRIMzg3VkxKWkJXd1hlSkl1Qm1fYUdteWstTkxjQkw3Q3pvT0RBdXM1S0c1dw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:19 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Rocket Lab wraps record-breaking 2026, eyes Neutron debut in 2027",
+      "url": "https://seekingalpha.com/news/4686778-rocket-lab-wraps-record-breaking-2026-eyes-neutron-debut-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:18 AM ET",
+      "source": "Google News",
+      "title": "Why Is SMCI Down 7% Overnight? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2VGQURQMVZDc3ZJS08zcWRGZU91NFpwOGpRSTFEbDJPLVQ2d0h6bUt0eGVrZnE0VUlrOEU3Ujktd083amE3dFZHcEVVR2R1aURrbUs2UXZNR3A5bWlHSjlNdGxkd1ZRbVp0cFdRMlVXMjhyMGVzMVFkbnBRazRTZG9NRHFzMjc4YU1yOGpudmtQdWZE?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:11 AM ET",
+      "source": "Google News",
+      "title": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM21hT193QllDR0ltUUQ3THFsN2RGZllyZ2R5UGUydi1wR04wSW1mZUpfS3VYYmhGMjhMX2NtbnRMb2JaUzctQS00Z3VjZ1NpWHFnNUhkemVLaVlwcFF2RUR2RGhrNzBwUkYyRkhzM3NiUnQyVnpTMUM1YVVMLWpJRXd1cmU3eU9vTFJxMVRFUmJ3ajJtX3lST0Fn?oc=5",
+      "tag": "EARNINGS"
+    },
+    {
+      "time": "Mon 4:08 AM ET",
+      "source": "Seeking Alpha",
+      "title": "Singapore charges Megaspeed in Nvidia chip smuggling probe",
+      "url": "https://seekingalpha.com/news/4686775-singapore-charges-megaspeed-in-nvidia-chip-smuggling-probe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "TECH"
+    },
+    {
+      "time": "Mon 4:06 AM ET",
+      "source": "CNBC",
+      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Mon 4:05 AM ET",
+      "source": "Google News",
+      "title": "Global equity funds draw largest weekly inflow in five weeks - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWExMnc1eldTSzZDYXZaeTlxaUZ6VlRfRnZWM2kwdXBOckpPeFN3RTJlVExCS2ZrMW83dEtRX1BfeXNseDh2Q3Vmbzc4aGtNMXYwMmVYZm42Zlpydk1xNE1MamRTRUdwemI5ZkhwZHVJMmllOXRaVUdkcmlWWjVYVW5NT19FVlVxdEdXbGFQMlhDekw1YUljRk1lWFNrQQ?oc=5",
       "tag": "MARKETS"
     }
   ],
   "earnings": [],
   "watch": [
-    "Risk snapshot at sweep: VIX 14.82, 10Y 5.028%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Risk snapshot at sweep: VIX 17.04, 10Y 5.017%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
     "Highest-profile mover: FBLG +105.50% on 554,885,514 volume — check its news catalyst before touching it."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError earnings calendar unavailable: ReadTimeout"
