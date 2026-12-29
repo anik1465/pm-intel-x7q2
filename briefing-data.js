@@ -1,311 +1,311 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 28, 2026 · 12:51 AM PT",
-  "tradingDate": "Mon Dec 28",
+  "generatedAtPT": "Dec 29, 2026 · 12:28 PM PT",
+  "tradingDate": "Tue Dec 29",
   "futures": [
     {
       "label": "VIX",
-      "value": "17.04",
-      "chg": "+14.98%"
+      "value": "15.53",
+      "chg": "+0.65%"
     },
     {
       "label": "US 10Y",
-      "value": "5.017%",
-      "chg": "-0.2981%"
+      "value": "5.066%",
+      "chg": "+0.5957%"
     },
     {
       "label": "WTI CRUDE",
-      "value": "81.03",
-      "chg": "+0.12%"
+      "value": "78.79",
+      "chg": "-1.38%"
     },
     {
       "label": "GOLD",
-      "value": "3,614.10",
-      "chg": "-0.89%"
+      "value": "3,555.50",
+      "chg": "-1.32%"
     },
     {
       "label": "DXY",
-      "value": "106.449",
-      "chg": "+0.36%"
+      "value": "106.801",
+      "chg": "+0.38%"
     },
     {
       "label": "BITCOIN",
-      "value": "48,225.63",
-      "chg": "-3.50%"
+      "value": "47,890.80",
+      "chg": "-1.45%"
     }
   ],
   "movers": [
     {
-      "ticker": "FBLG",
-      "price": "0.04",
-      "chg": "+105.50%",
-      "volume": "554,885,514",
-      "catalyst": "FibroBiologics announces changes to Board of Directors, CFO",
+      "ticker": "SEED",
+      "price": "0.91",
+      "chg": "+124.69%",
+      "volume": "55,788,255",
+      "catalyst": "Origin Agritech announces $2.94M private placement at $1.40 per share",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/fibrobiologics-announces-changes-to-board-of-directors-cfo-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/origin-agritech-announces-2-94m-private-placement-at-1-40-per-share-thefly-news",
       "spark": [
-        0.04,
-        0.04,
-        0.03,
-        0.02,
-        0.03
+        0.51,
+        0.49,
+        0.46,
+        0.41,
+        1.06
       ]
     },
     {
-      "ticker": "XIFR",
-      "price": "10.85",
-      "chg": "+96.92%",
-      "volume": "9,338,561",
-      "catalyst": "Why Did XPLR Infrastructure Stock Surge 95.6% on Thursday?",
+      "ticker": "RMSG",
+      "price": "0.14",
+      "chg": "+50.56%",
+      "volume": "200,090,575",
+      "catalyst": "Real Messenger regains compliance with Nasdaq",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/why-did-xplr-infrastructure-stock-surge-95-6-on-thursday",
+      "url": "https://www.tipranks.com/news/the-fly/real-messenger-regains-compliance-with-nasdaq-thefly-news",
       "spark": [
-        5.36,
-        5.5,
-        5.5,
-        5.51,
-        10.78
+        0.14,
+        0.13,
+        0.12,
+        0.09,
+        0.18
       ]
     },
     {
-      "ticker": "CLRB",
-      "price": "1.04",
-      "chg": "+78.24%",
-      "volume": "60,186,723",
-      "catalyst": "Cellectar reports complete response in central nervous system lymphoma patient",
+      "ticker": "SNTI",
+      "price": "1.71",
+      "chg": "+44.92%",
+      "volume": "9,276,316",
+      "catalyst": "Senti Biosciences Holdings Inc trading halted, news pending",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/cellectar-reports-complete-response-in-central-nervous-system-lymphoma-patient-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/senti-biosciences-holdings-inc-trading-halted-news-pending-thefly-news",
       "spark": [
-        0.5,
-        0.47,
-        0.45,
-        0.58,
-        1.2
+        1.32,
+        1.11,
+        1.18,
+        1.18,
+        1.86
+      ]
+    },
+    {
+      "ticker": "POAS",
+      "price": "1.05",
+      "chg": "+33.07%",
+      "volume": "3,820,330",
+      "catalyst": "Phaos Technology to acquire 20% interest in Universal Consultants",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/phaos-technology-to-acquire-20-interest-in-universal-consultants-thefly-news",
+      "spark": [
+        1.09,
+        0.99,
+        0.91,
+        0.79,
+        0.96
       ]
     },
     {
       "ticker": "FOFO",
-      "price": "0.27",
-      "chg": "+76.03%",
-      "volume": "15,822,435",
-      "catalyst": "Hang Fengâs physical AI business delivers first robot training data to customers",
+      "price": "0.13",
+      "chg": "+32.08%",
+      "volume": "142,097,359",
+      "catalyst": "Hang Feng Technology Innovation suspends at-the-market offering sales",
       "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/hang-fengs-physical-ai-business-delivers-first-robot-training-data-to-customers-thefly-news",
+      "url": "https://www.tipranks.com/news/the-fly/hang-feng-technology-innovation-suspends-at-the-market-offering-sales-thefly-news",
       "spark": [
-        0.23,
-        0.21,
         0.18,
         0.15,
-        0.11
+        0.11,
+        0.1,
+        0.13
+      ]
+    },
+    {
+      "ticker": "SGLY",
+      "price": "6.69",
+      "chg": "+31.43%",
+      "volume": "3,956,984",
+      "catalyst": "Singularity Future Technology and AKD sign agreement for data center",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/singularity-future-technology-and-akd-sign-agreement-for-data-center-thefly-news",
+      "spark": [
+        1.74,
+        1.87,
+        4.24,
+        5.09,
+        6.2
       ]
     },
     {
       "ticker": "TAOP",
-      "price": "0.30",
-      "chg": "+66.11%",
-      "volume": "46,264,494",
+      "price": "0.26",
+      "chg": "+29.73%",
+      "volume": "36,218,127",
       "catalyst": "Taoping receives minimum bid price deficiency notification from Nasdaq",
       "source": "tipranks.com",
       "url": "https://www.tipranks.com/news/the-fly/taoping-receives-minimum-bid-price-deficiency-notification-from-nasdaq-thefly-news",
       "spark": [
+        0.18,
+        0.18,
+        0.29,
         0.2,
-        0.19,
-        0.18,
-        0.18,
-        0.29
+        0.26
       ]
     },
     {
-      "ticker": "PMA",
-      "price": "1.73",
-      "chg": "+38.25%",
-      "volume": "-",
-      "catalyst": "",
-      "source": "stockanalysis",
-      "url": "https://stockanalysis.com/stocks/pma/",
+      "ticker": "CLRO",
+      "price": "4.86",
+      "chg": "+25.45%",
+      "volume": "169,277",
+      "catalyst": "Vivani Medicalâs Cortigent subsidiary engages PatentVest for IP strategy",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/vivani-medicals-cortigent-subsidiary-engages-patentvest-for-ip-strategy-thefly-news",
       "spark": [
-        1.33,
-        1.33,
+        3.97,
+        5.44,
+        4.37,
+        3.87,
+        4.19
+      ]
+    },
+    {
+      "ticker": "NCPL",
+      "price": "0.54",
+      "chg": "+20.99%",
+      "volume": "5,145,644",
+      "catalyst": "Netcapital receives Nasdaq extension to file overdue reports by February 9",
+      "source": "tipranks.com",
+      "url": "https://www.tipranks.com/news/the-fly/netcapital-receives-nasdaq-extension-to-file-overdue-reports-by-february-9-thefly-news",
+      "spark": [
+        0.3,
+        0.47,
+        0.5,
+        0.44,
+        0.46
+      ]
+    },
+    {
+      "ticker": "BDAI",
+      "price": "2.82",
+      "chg": "+17.01%",
+      "volume": "5,886,946",
+      "catalyst": "Hitek Announces Entry into Share Purchase Agreement to Acquire an Advertising and Digital Marketing Company",
+      "source": "prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/hitek-announces-entry-into-share-purchase-agreement-to-acquire-an-advertising-and-digital-marketing-company-302841008.html",
+      "spark": [
+        1.31,
+        1.42,
         1.32,
-        1.25,
-        1.37
-      ]
-    },
-    {
-      "ticker": "JUNS",
-      "price": "3.98",
-      "chg": "+35.37%",
-      "volume": "14,965,346",
-      "catalyst": "3 Penny Stocks to Watch Today, December 23",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/3-penny-stocks-to-watch-today-december-23",
-      "spark": [
-        3.2,
-        2.15,
-        2.84,
-        2.94,
-        3.91
-      ]
-    },
-    {
-      "ticker": "EHGO",
-      "price": "3.80",
-      "chg": "+35.05%",
-      "volume": "13,607,908",
-      "catalyst": "Eshallgo Inc trading halted, news pending",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/eshallgo-inc-trading-halted-news-pending-thefly-news-2",
-      "spark": [
-        1.5,
-        1.38,
-        1.44,
-        2.81,
-        3.44
-      ]
-    },
-    {
-      "ticker": "RGP",
-      "price": "2.70",
-      "chg": "+33.66%",
-      "volume": "1,889,713",
-      "catalyst": "Noble says unit sale highlights Resources Connection as âundervaluedâ",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/noble-says-unit-sale-highlights-resources-connection-as-undervalued-thefly-news",
-      "spark": [
-        2.09,
-        2.14,
-        2.06,
-        2.02,
-        2.87
-      ]
-    },
-    {
-      "ticker": "AURE",
-      "price": "0.86",
-      "chg": "+28.77%",
-      "volume": "7,216",
-      "catalyst": "Aurelion  announces $4M share repurchase program",
-      "source": "tipranks.com",
-      "url": "https://www.tipranks.com/news/the-fly/aurelion-announces-4m-share-repurchase-program-thefly-news",
-      "spark": [
-        0.9,
-        0.89,
-        0.79,
-        0.67,
-        0.74
+        2.41,
+        2.69
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Mon 4:43 AM ET",
+      "time": "Tue 4:16 PM ET",
       "source": "Google News",
-      "title": "Why CVS Health Stock Costs Less Than Slower-Growing Peers - Trefis",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnpGWkVjM0xGNXpTRUJMT1puNzUzNnBnN1d1NnVLdGNoOGc4SWlpeW9tLWlpQmctNU40ajFicVlQOEZTajZHdEtBTFhlSXhpMEtDRDM1LTN2ZUwwTU1CMkFkNTNIdlU5ZUdMRThQZTRlVFpFY0dPcVhzZkJaMzBOOXJHbVVrLWdReUhDLTRLazA3YW1uSUdsMDlobHpqWlo2NDRHQmFPbERxckJBeDE2OFpMcllTNVZw?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:43 AM ET",
-      "source": "Google News",
-      "title": "7 Charts on Another Wild Year for the Markets - Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktKVktmeDFjNTIyYWcxSDVGQmw3OTJUbmxhcHRNM2VCdUFDM1pwclNiQkpGaUFRd0tqdUlWWC1nUU9jdUt3Z01JcWVuOTZvbTFISVJXWjNuTFBpMVREMGtERHNidDhKQ00wR1VHa3hpdVYxd3kxVkZ5blJzSTNCa3NTX3lCZw?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:41 AM ET",
-      "source": "Google News",
-      "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVzhuLXh3TmRYa29NYVNnOGtkOXM0WFhEZ1duX1dPVnZPcU91ekg4SHZSRTlGTDF0YWtVekgxcHNLVGwxbW1URXVIWXgxRGZLZkJZV3I5cEg5MFlaU0lWZTdDb1NPLVgzWUlpbm92M0dXaHdQQ1p1VnZTb2tzTU81OUtlT1hZWkF5WVlrRVhVSk9rZ0VOX2RDaktuS0ZyUDBmSlU5R1Q2VFY1TWZPNDY5aVZ5YU45MmxwNTlKd0h1Nk5SWk1JbXlxNEZMSzJhU2ZBWnVwakU2bkxqZElDYXZ2dWYzQ2hPTzZy?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:39 AM ET",
-      "source": "FT",
-      "title": "Trump says US has launched ‘precision strike’ on Cuba",
-      "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:34 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Nomura agrees to sell crypto arm Laser Digital to Marex Group",
-      "url": "https://seekingalpha.com/news/4686776-nomura-agrees-to-sell-crypto-arm-laser-digital-to-marex-group?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "CRYPTO"
-    },
-    {
-      "time": "Mon 4:27 AM ET",
-      "source": "FT",
-      "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
-      "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:27 AM ET",
-      "source": "Google News",
-      "title": "European stock market open: A cautious start to the final trading week of the year - investingLive",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTTJodnZaWUtGTVpmRHhHLXhhM1RNaU4tbWlzaDBwVTZFcGZVd3BCaHZtV3RHUmVrZ1lhMElkaWNEUkFHaXpNdEQ4RVhWQ2tVYXlxUGFJM1VSVF9qckdRWVc3V21JNGVDX1JmQ3Blc3lqWEhTUTA4dFhzWkxLTVBoTmUtSFkyZW1EQUpvX3l5bzQ5QnRUd2ZyTlJHYVJZOGFBcTFiYVZGOHJ5bjB6Q2ZOaUV6RHMxdw?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:22 AM ET",
-      "source": "FT",
-      "title": "US attack targets Cuba’s drone and missile programme, Trump says",
-      "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:20 AM ET",
-      "source": "Google News",
-      "title": "Why Pfizer Stock Looks Like A Business On Sale - Trefis",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2JXN1FuenQwUGlXdUdBYTR3SGlNR0tCSUlMVnhnbzZXZmlDMy1JYnNHZnpzUG91d0xOQWtHdTRFU3lOLVZLelBhMVlfeG9HMklXOENDZ01jMG5HQ3BfUmpyN1EtajZrYkxZN2QyQ2tjRDhsb3IzYk5YaTBIMjRIMzg3VkxKWkJXd1hlSkl1Qm1fYUdteWstTkxjQkw3Q3pvT0RBdXM1S0c1dw?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:19 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Rocket Lab wraps record-breaking 2026, eyes Neutron debut in 2027",
-      "url": "https://seekingalpha.com/news/4686778-rocket-lab-wraps-record-breaking-2026-eyes-neutron-debut-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:18 AM ET",
-      "source": "Google News",
-      "title": "Why Is SMCI Down 7% Overnight? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2VGQURQMVZDc3ZJS08zcWRGZU91NFpwOGpRSTFEbDJPLVQ2d0h6bUt0eGVrZnE0VUlrOEU3Ujktd083amE3dFZHcEVVR2R1aURrbUs2UXZNR3A5bWlHSjlNdGxkd1ZRbVp0cFdRMlVXMjhyMGVzMVFkbnBRazRTZG9NRHFzMjc4YU1yOGpudmtQdWZE?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Mon 4:11 AM ET",
-      "source": "Google News",
-      "title": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM21hT193QllDR0ltUUQ3THFsN2RGZllyZ2R5UGUydi1wR04wSW1mZUpfS3VYYmhGMjhMX2NtbnRMb2JaUzctQS00Z3VjZ1NpWHFnNUhkemVLaVlwcFF2RUR2RGhrNzBwUkYyRkhzM3NiUnQyVnpTMUM1YVVMLWpJRXd1cmU3eU9vTFJxMVRFUmJ3ajJtX3lST0Fn?oc=5",
-      "tag": "EARNINGS"
-    },
-    {
-      "time": "Mon 4:08 AM ET",
-      "source": "Seeking Alpha",
-      "title": "Singapore charges Megaspeed in Nvidia chip smuggling probe",
-      "url": "https://seekingalpha.com/news/4686775-singapore-charges-megaspeed-in-nvidia-chip-smuggling-probe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDBKT3pZWFVKZldTZXkyY3QwcEo1Z2d1RWozRkFRU3lHazd6bXdmT3dSbVZCdkN2emVteEx6OU1MNTNrdFM0bkV0WlJJOEhFak80cERzWmtkVkNobk0yX3J1UFNBYU9rMFF4MVA2dlEzZzB3VHpjV2QwRGhYakNGZTlaU0plNnVMcTB6cDQ2RG1uaEZoUlpDY1U1YkxRV1l0VEVRS0lLcFZ4Z2FfZUJTc3BOZ29KZy1yMkNkQzBuaw?oc=5",
       "tag": "TECH"
     },
     {
-      "time": "Mon 4:06 AM ET",
-      "source": "CNBC",
-      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "time": "Tue 4:16 PM ET",
+      "source": "Google News",
+      "title": "Why USA Rare Earth Stock Is Gaining Today - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaHFYUXlUYVhINE1sXzdOblFpN0J5aXBZem10d3ZCMjgtT3psYlM3azVoUXlobThka3JfSmdPRTd5UnRNelU5ZXZGdUNZZWZNYVcycEhKQnFEbGhlS3BVSU9sYXZianhHSDE1YUZDTDdzdUI3Y21KUlktN2s4b2N3R05PMHdfSGN2VHVJWA?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Mon 4:05 AM ET",
+      "time": "Tue 4:13 PM ET",
       "source": "Google News",
-      "title": "Global equity funds draw largest weekly inflow in five weeks - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWExMnc1eldTSzZDYXZaeTlxaUZ6VlRfRnZWM2kwdXBOckpPeFN3RTJlVExCS2ZrMW83dEtRX1BfeXNseDh2Q3Vmbzc4aGtNMXYwMmVYZm42Zlpydk1xNE1MamRTRUdwemI5ZkhwZHVJMmllOXRaVUdkcmlWWjVYVW5NT19FVlVxdEdXbGFQMlhDekw1YUljRk1lWFNrQQ?oc=5",
+      "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2RYSFFhR1dneDlHLXJVX0RwWkM5cnJOTFktU2wxR1RyYWxqb2xJYlg5dWlRaEh2RGxmTjZKdi1vLWR4aXN4TTRIOVVpaXcwVmJuOFNtLXRYVE1WbDRaM2lJMmhvNWdzWGFHa2NxQWVva01jM3Z1NFAyLUlKTXdKSmRjWVhHX0NidmRLY01BRnB1anVoTW9pUEtaN3JpdnVCVE1saTFHbzRuRl9iSTZNdjhUTi1Xa2IxVUpGSm5uUmRvQ0xzcGdtb1ZzQWV6RUtQTHc1bUR1dGFpRzA?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 4:07 PM ET",
+      "source": "Seeking Alpha",
+      "title": "U.S. 7-year notes draw weakest demand in years at the final 2026 coupon auction",
+      "url": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 4:01 PM ET",
+      "source": "Benzinga",
+      "title": "Wells Fargo Sees a Commodity Comeback in 2027: 3 ETFs to Watch as Supply Risks Mount",
+      "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64491443/wells-fargo-commodity-comeback-2027-3-etfs-supply-risks-mount",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 4:00 PM ET",
+      "source": "Google News",
+      "title": "3 Reasons Why You Should Not Buy the S&P 500 in 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSzViOWFMU0dHMnpKal9DV2xkdFd0Rkphb1lQbkxib2xScE5kbHhpYTRuMGdMZ3FOWV8tN2ZhVzc5cDZEcU0yTk85MTlrVWM5WlFDRXBqaXFjbGJ2OVNnTEpxbHVjZGdZNlY5Tl9rVklCS0laZ1lXeG1oX0ZQUnlKNXprQi1ZT1phMk05TUQ3akc2TENmVnltVGFZM0dnVWhJ?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 4:00 PM ET",
+      "source": "Google News",
+      "title": "Could Amazon Stock Be Worth $5 Trillion by 2028? - MarketWise",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTlrNE1uOVRrdEtvb21jS3RFS0c0YThNYUkwNDh1VHNDSE9WdUtiYnVjR2dTMTRnaUIyeVhWTUpnSGtNMkFxc2NyV0JKWGNfTWFYaExQSGJ6b0dqNnluZ0czY0RjQ292VDR6Mjd4ZkRqa3F0bDBIY2o5ZVlzaWtJYXROdjdjTHpPblQzeFg5dE4ydVEtTlpiblpJVVlpTzlH?oc=5",
+      "tag": "TECH"
+    },
+    {
+      "time": "Tue 3:51 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Democrats name Senate committee assignments for 120th Congress",
+      "url": "https://seekingalpha.com/news/4687334-democrats-name-senate-committee-assignments-for-120th-congress?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:49 PM ET",
+      "source": "Google News",
+      "title": "A Closed-End Fund Can Sell for Less Than the Investments Inside It. The Bigger Payout That Creates Isn’t Always Income - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORlRKelRZaTdrbVh0bXVHTTlHaVVBdnVtMVFaNVNDeWRORWY3cmhYQ1lSZWJkbktOLXNpaU1kNDhyanpERFhja3AydXlQQkYzVGxxY0JWVzNJXzZPRXotbzBHSlliTUpQRlVlRmlWN0ZGR3ZXaUp4REh2dWdlTW9VM2podEgtYkM0ZXppM09OSEtjVlRZcmc?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:49 PM ET",
+      "source": "Seeking Alpha",
+      "title": "World Acceptance retreats 9% amid S&P SmallCap 600 removal",
+      "url": "https://seekingalpha.com/news/4687331-world-acceptance-retreats-9-amid-sp-smallcap-600-removal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:49 PM ET",
+      "source": "Google News",
+      "title": "Why Is The Market Ignoring Snap Stock's Cash Yield? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXBsVV9HZG93MnV6c05BRHN1ejNzMlp5OE5IZnlfQ21oVGxreTU2YlZzUUFkUUhWNVI0QS1haW1mVnVMUDVNU3ljaTFBbUE1U3pXLUVXWEZoQWNuTlg4THZXSWV3SXF3M016Ni1XSnhQc2FNd19MTm9Rd0NRaFNkVlRXV0tvY2V3cGIzTU1NM1V6TUc1akY0ZFVaeXg?oc=5",
+      "tag": "FED"
+    },
+    {
+      "time": "Tue 3:47 PM ET",
+      "source": "Seeking Alpha",
+      "title": "Whirlpool resumes slide after brief rebound",
+      "url": "https://seekingalpha.com/news/4687332-whirlpool-resumes-slide-after-brief-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:44 PM ET",
+      "source": "Seeking Alpha",
+      "title": "WhiteFiber extends slide, drops another 10%",
+      "url": "https://seekingalpha.com/news/4687330-whitefiber-extends-slide-drops-another-10?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Tue 3:44 PM ET",
+      "source": "CNBC",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "tag": "TECH"
+    },
+    {
+      "time": "Tue 3:42 PM ET",
+      "source": "Google News",
+      "title": "Why Okta Stock Rallied on Tuesday - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOckNYT3FNN1dEREJiU3hiWU9zUkdrVTc3eUliODRkeDI0V29QZ2JYTnhvX0NGa0M0Wm5uUWlWbVNRQk5Ec2dHeU1fc1g2b0VOVFFoU0UtRy10Z3BJNUdGUTY3bl8yM2ZEOXo1QWNmV2x5amhPeGVON2ZVMWlCREktcGFYWHhMNkRqOFNKUG9HekdFSlpwa1ZhcE5DMA?oc=5",
       "tag": "MARKETS"
     }
   ],
   "earnings": [],
   "watch": [
-    "Risk snapshot at sweep: VIX 17.04, 10Y 5.017%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: FBLG +105.50% on 554,885,514 volume — check its news catalyst before touching it."
+    "Risk snapshot at sweep: VIX 15.53, 10Y 5.066%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: SEED +124.69% on 55,788,255 volume — check its news catalyst before touching it."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError earnings calendar unavailable: ReadTimeout"
 };
