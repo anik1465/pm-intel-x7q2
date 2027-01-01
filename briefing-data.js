@@ -1,11 +1,11 @@
 window.BRIEFING = {
-  "generatedAtPT": "Dec 31, 2026 · 12:14 PM PT",
-  "tradingDate": "Thu Dec 31",
+  "generatedAtPT": "Jan 1, 2027 · 12:31 PM PT",
+  "tradingDate": "Fri Jan 1",
   "futures": [
     {
       "label": "VIX",
-      "value": "18.10",
-      "chg": "+7.61%"
+      "value": "17.69",
+      "chg": "+UNCH%"
     },
     {
       "label": "US 10Y",
@@ -14,23 +14,23 @@ window.BRIEFING = {
     },
     {
       "label": "WTI CRUDE",
-      "value": "80.69",
-      "chg": "+5.67%"
+      "value": "80.64",
+      "chg": "+5.61%"
     },
     {
       "label": "GOLD",
-      "value": "3,587.90",
-      "chg": "+1.54%"
+      "value": "3,588.90",
+      "chg": "+1.56%"
     },
     {
       "label": "DXY",
-      "value": "107.471",
-      "chg": "+0.44%"
+      "value": "107.44",
+      "chg": "+UNCH%"
     },
     {
       "label": "BITCOIN",
-      "value": "49,193.90",
-      "chg": "+1.90%"
+      "value": "48,859.41",
+      "chg": "-0.67%"
     }
   ],
   "movers": [
@@ -47,7 +47,7 @@ window.BRIEFING = {
         0.72,
         0.88,
         0.61,
-        5.16
+        5.25
       ]
     },
     {
@@ -63,7 +63,7 @@ window.BRIEFING = {
         0.64,
         0.51,
         0.56,
-        0.98
+        1.03
       ]
     },
     {
@@ -79,7 +79,7 @@ window.BRIEFING = {
         0.58,
         0.52,
         0.46,
-        0.76
+        0.8
       ]
     },
     {
@@ -95,7 +95,7 @@ window.BRIEFING = {
         4.95,
         5.88,
         3.36,
-        5.98
+        5.83
       ]
     },
     {
@@ -111,7 +111,7 @@ window.BRIEFING = {
         1.7,
         1.61,
         1.36,
-        1.91
+        1.92
       ]
     },
     {
@@ -127,7 +127,7 @@ window.BRIEFING = {
         0.79,
         1.0,
         1.03,
-        1.4
+        1.38
       ]
     },
     {
@@ -143,7 +143,7 @@ window.BRIEFING = {
         1.46,
         1.46,
         4.0,
-        5.18
+        5.15
       ]
     },
     {
@@ -159,7 +159,7 @@ window.BRIEFING = {
         2.25,
         2.12,
         2.27,
-        1.99
+        2.11
       ]
     },
     {
@@ -175,7 +175,7 @@ window.BRIEFING = {
         1.11,
         1.07,
         1.06,
-        1.3
+        1.25
       ]
     },
     {
@@ -191,122 +191,121 @@ window.BRIEFING = {
         1.4,
         1.32,
         1.56,
-        1.84
+        1.87
       ]
     }
   ],
   "headlines": [
     {
-      "time": "Thu 4:00 PM ET",
-      "source": "MarketWatch",
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 4:00 PM ET",
+      "time": "Fri 4:20 PM ET",
       "source": "Google News",
-      "title": "Why obsessing over financial forecasts and stock picks is a loser’s game. Do this instead. - MarketWise",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQmZsNWRVTG1Vb2s4UExBSzZXWEdOcWZOZVFEZ0NRMlV3SzJwN2hmYW84X1VMQWZmWkl3WGFpZnhhMllNUF9RdlBZTW45RHVYNUhvU1ZrRjNyRHliVmJiT0dKUjdnZlN1bVJkX3BtUFFRRU5Bdi1aWUxYcnRzVm5pYWxBc1lQWXNtOUszT3dtdEtfTzhuVjRIdjFOSlBLaW9oVkJ0UlRzNmswUGpnMjFSbGlHYk5oeFppb0tsZl85SkJhYVhMS2VR?oc=5",
+      "title": "Robinhood CEO Vlad Tenev Targets January for Weekend Trading as Rivals Move Ahead - observer.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0ZDWmRZem5NWXFwX0R4b2hjbXBoNFNoVVJOemlIbE41dThDcWFVZjlRZXV3M0U0U2EwS0RRbTlmRExxOG5CNjJDQmtjcF9DODRubTU4Q2xweTBicDJJZXdWRGczOUtIREVHSm9LRVRJV3VRNk9TU0FQcXpoZ3kyNHpxb0kzYTBYTFc3cFZpbGZCTEE4cjZ3ejRjaFRYcUdjVzQzLWloWG1oRG5DV0JGLQ?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 3:54 PM ET",
-      "source": "Google News",
-      "title": "Investment Outlook 2027: Stock Market Forecast for the Next 6 Months - U.S. News - Money",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVG5DUW56S0xlWmpKa0UxNHJfdlNsN0piNmswbFNfQ051QXJXTkN4cm5sN2NQazluejdpTEl5YVJqR2l5eHpjeVRxT29EYjNXNkZQY19ieXZsYlBCdy1reXNhYjEyYlhEU05nMTBDbXc1bEJaMHc?oc=5",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 3:53 PM ET",
-      "source": "Google News",
-      "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDJlWWFFX19ta2tYOUZJM1pwbzJwVGtfWGE3aXMybi13ejFsYlA1S1JoeTJGY0d6RkFodWpNM05nRThmZUs3cVkwMzRrRWFhNUVzTEw0cG9VUE15cUtWcUN3dHAxUUNYLUMzUjVhZEl2cnpMck55VVBxanYzcnNaU3h2d3Z4dXk4Tk81UDk0R2pma2JwZDJFXw?oc=5",
-      "tag": "FED"
-    },
-    {
-      "time": "Thu 3:52 PM ET",
-      "source": "Seeking Alpha",
-      "title": "FDA drug approvals hit a record in 2026 despite internal turmoil",
-      "url": "https://seekingalpha.com/news/4687868-fda-drug-approvals-hit-record-in-2026-despite-turmoil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 3:39 PM ET",
-      "source": "Google News",
-      "title": "Stock Market declines amidst oil price surge and Iran tensions - Nonstop Local News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGZqam0zWjltYmFuSU4zOElTQm5xM19aRGo2NFZhZXUzTGZhTEkzOXJoSGZMeGdXbkFQZGxBTEp5V0dpbmJVM205WVNlM0lWemNWWU1YeWp2cWxiLWMyR1dqOWQ5ZW1oWVRwamJPT3huMk1VbHZTbjItWWFMdDdEMmRDX0ZWSjNMbkdKY3FrS0hDd3JtVmwxVFhUY3J5V2FCMlRkV2w5MzlEMjVKYzZMdmRnYWVzMkVQREFwUURld2FQeVp3bS1XYncwdVl6WUhEaDJobA?oc=5",
-      "tag": "ENERGY"
-    },
-    {
-      "time": "Thu 3:39 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Micron stock on track for first 9-day losing streak since 2015",
-      "url": "https://seekingalpha.com/news/4687867-micron-stock-on-track-for-first-9-day-losing-streak-since-2015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 3:38 PM ET",
-      "source": "FT",
-      "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-      "tag": "FED"
-    },
-    {
-      "time": "Thu 3:37 PM ET",
-      "source": "Seeking Alpha",
-      "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
-      "url": "https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "TECH"
-    },
-    {
-      "time": "Thu 3:33 PM ET",
-      "source": "Seeking Alpha",
-      "title": "After late 2026 defensive rotation, Deutsche turns cautious on CPG valuations",
-      "url": "https://seekingalpha.com/news/4687865-after-late-2026-defensive-rotation-deutsche-turns-cautious-on-cpg-valuations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "tag": "MARKETS"
-    },
-    {
-      "time": "Thu 3:30 PM ET",
+      "time": "Fri 4:15 PM ET",
       "source": "Benzinga",
-      "title": "Bitcoin May Still Be a 'Falling Knife, Michael Howell Argues",
-      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64541366/bitcoin-may-still-be-a-falling-knife-michael-howell-argues",
+      "title": "Grayscale's 2027 Crypto Outlook: Bitcoin to $100,000 Is a Long Shot",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/01/64548455/grayscales-2027-crypto-outlook-bitcoin-to-100000-is-a-long-shot",
       "tag": "CRYPTO"
     },
     {
-      "time": "Thu 3:30 PM ET",
+      "time": "Fri 4:07 PM ET",
       "source": "Google News",
-      "title": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMERaal90bGdOb3hMVXVhUjJFa2w3RE9zX3IzTTJEZ1Q5aVNsTEdGb2YwQzJDS0lfNWQyYjZzX2o5UExwY2NTSkN5cHdyLXY3WjRjbnJsaVllN3ZkY29kLTV2QW9EeUFkQmVFYTBkYVJLSHpIWkROUkdzcEk4cEZtbklBU2tuRXVrLVlBUWpfQVRIMHlaQVg3N2RrOXBVaHhBOHoyRUxhUzFVQklXbkhkeVNfSmNmOWRDUmlnYmppOWpMX0xOTGc?oc=5",
+      "title": "Honeywell International (HON) Dropped, What Is Behind The Latest Shift? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzk5V3hEZTFQdjVYUFE4UHBubzVKQVZ4cWlpZ2JpWVJRbHpaVTAzMm9QN1ZEX2g0c2J4N0JKMVJkU19UNE1aNGkzNlV4bmFPc0dzaUpObFRBNERpalpDTU9mMzU1Qk9ZU2FkanJsVGlhbEFCZWhMZmxLVUkwRGFkNFlyeXU4SkwtUVQwbjdVSlcyZTBkWTRhZElSal93dHFQN2JBRDdmQkVKVTA?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 3:29 PM ET",
-      "source": "CNBC",
-      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "time": "Fri 4:07 PM ET",
+      "source": "Google News",
+      "title": "Anthropic (ANT) Stock May Trade At A Discount After Privacy Breach - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNURWRXpoZ2NYamZ4eVhycXdEYXRyaVdIRndzS2hBYW9IaWlOM3VnX3R6SVdrNGdWNUhKQlRkZGVjUXhPcDVPakVrVW0wQ09HOVdrbWhubXVUNWNyWDVwYWl3VjVSQUNTWDFQbTlFWXQzMlFHZW9PRDZRdjdHVGRQRTMtNk9yclY2NGZjWnhMLTZoRXBlMWRlcUZR?oc=5",
       "tag": "MARKETS"
     },
     {
-      "time": "Thu 3:21 PM ET",
-      "source": "CNBC",
-      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "tag": "GEOPOLITICS"
+      "time": "Fri 4:07 PM ET",
+      "source": "Google News",
+      "title": "T Mobile US (TMUS) In Focus As Universal Service Charge Change Tests Undervalued View - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWXE4MzJKV3MxWUt0SUliZlZHUm4xLXFreG5lM1Y3VUxiMXF4eC12U0t6dFRoNF8xMERqemNYZFJ6VGdrbVY1VTNNSXJQOUhUMG82d0hOb3pncWRPaUk1TllpYXZvQnprYVJ4cE5uaFNFeHQxR29pSlNrTEtKeDR2RXFjMDZCX0VaaWRiRmR3ZWI?oc=5",
+      "tag": "MARKETS"
     },
     {
-      "time": "Thu 3:21 PM ET",
-      "source": "MarketWatch",
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "time": "Fri 4:07 PM ET",
+      "source": "Google News",
+      "title": "Has Seaboard (SEB) Fallen Far Enough After Its $200 Million Buyback? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzBjTmtERld3dmVIZVNOWjlhZWdGUEhCQW1GUEtxajFva24yQjhWYWFFa2FuQ2YzUXdfM1hFcnViSU44T3RsMW1FTWcyMjJIUUFYVmU0QVppUWFFb3Z3WUV6UGlnYkZyamI5Z2tXUlYwbVJ0THBlaENQazQxSnctdVFkbTJmM2lReGp3S3o4WEdaNW5fQmdkMVhPRQ?oc=5",
+      "tag": "DEALS"
+    },
+    {
+      "time": "Fri 4:07 PM ET",
+      "source": "Google News",
+      "title": "What Johnson Matthey (LSE:JMAT) Doubters Missed - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnlPVEtzZjBTTmVVbTdZMkJXMWFaajYxZXFDNnl0WUt0bWhmdjBFZm11YXdvbzNhVmFhTmpCaFVYTTNyYjV2cEJrdE4xYUNXX3VpS293bTVkRHBaVTlNRU9YOFhoZ0RKSll3VVVSU2V2ZlFKT2lwb0N2MUdhdl8xc3lZd1JfVVNCVU5ReXNSak9VY3dEYWtpanBhNE1NOVE?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 4:06 PM ET",
+      "source": "Google News",
+      "title": "PayPal (PYPL) Stock Looks Like A Bargain On Earnings - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVlHUXkxOXR4VWd3TFpULWRPUnNxNkhPZHU5a3RRUm5nWDB3YWctTldYcWctM1pPR1g2SFRwbE5weE1GaFhnR1NtVUpCSlVaQ3dDdUkyRmNjRTlMX3pETUdpZ0RIeDRCTVFGeDY2N3VSUzRyeFRjZDVGY2JXU1VsR0FBU19oX3hKSDRQbnFwRVhwX19wcWJLanNIQTg?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 4:02 PM ET",
+      "source": "Google News",
+      "title": "Getty Images Shareholders Are Getting Wiped Out - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVU5xbUhHc1ctRHNhSnFJUTI4eWJNSElFaXU4TTBLRjl1LTFnbXNScXExeDVEeENqZlNNVEVwYkFZUXFoajg1bHZtaXdqQWtyVXpyUFZ2cDlQbl9zTjdLajRiWUtCN0dlTjNMbmhJVFpDOG5odXhkS1N1RWN2VExFLWZIM3psRlVqTFYtaWhBUlVhRGJ6QzR0UkxHVTRoaER2NDVjNkJqdw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 4:00 PM ET",
+      "source": "Google News",
+      "title": "History Says This ETF Could Make You a Millionaire. Here's How. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNlhTMHpuQWYyMVZPNFlzbjdNY0ktZlRHd3d1NUhWV1lNTDltQURMUzU1b00wTUFTMVE5TmYtZk9icFFGYWJBTmw2MnR2VUhkX1pOWW9lQlNQMXdwcVBMMi1DNmdxVGRwRlFYd3hJaGgzUHhoRTJEOUV3MFJVS1M2akg0VnVfZWZJYWtoNF9KV2locEhETkNhcWc1blI1a0ZycHJWbXJR?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 4:00 PM ET",
+      "source": "Google News",
+      "title": "The most important lesson you can learn from the best book on trading - MarketWise",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakVmY1lRZ1FYeVRRNkw0eS16NUtIODZVZ3BHODI5LUFJMFBqYmJ2NEZNdE9Pc2lJZTNiRUN0WDhMVUZsYzY2bDJ2aGR6Ym5QVkhMVFZJUmY1bWRub1RSdlNKa1d0TG9xVkhIbHBVRkxIS3B6QVp4MTRxRk5HRDFBOUZISktjbjdIYmxvNHBidEVWeUlaS2d6ZVNJQ2NRMmRsYUNXeUpwZmhUR2tEelVr?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 3:52 PM ET",
+      "source": "Google News",
+      "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 3:50 PM ET",
+      "source": "Google News",
+      "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS0hGMmdYajU5NUxzMVFBb2psMVpZSkMxSUdRbnVqV092MXd0MnduWHRYVTg2WWh6eHphR1RqUXFZaEtFY05HUGI0ckp2UEtaSkRkb3NSN3F3SmRxQXFpOXNKLXp0YjF1VjhLTG9tU2F6R2JHZnZyLXEybnFWWmo1bTRaXzRDdUFXRTdxZWlHQVVQa0twUVBkalJWYy1ldw?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 3:30 PM ET",
+      "source": "Google News",
+      "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0JOSlpaUm5xeU9KdmQ0cHVrS0Zza1IzOUozQS1KX1R1V3NMVjRuMGRiRHd2NUxTa0hDUjEtdmV1N2d6YUE3eXRlVVVxWFplMlBmUm1qM1FQQmJIc19iMHpYN0pGcEJyY1YtelY5a1VZWDlvUDZ3Qm8zMU9YMkpTV0JmaVNZMjdWNDdjaW91MVN3bnNWQVJSbmpFVE0xT1c3MS00X1VERQ?oc=5",
+      "tag": "MARKETS"
+    },
+    {
+      "time": "Fri 3:18 PM ET",
+      "source": "Google News",
+      "title": "Why Rubrik Stock Surged 17.6% This Week - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMlRRZ01FVFhGb2dqYS1fOEJQY3RPN0hfRExoeDZJV3lQd2Q1cXBIYTAwM2c2X3YxVzUxZFREbG1xNnhzOVdtdXREN0prUm91NUEyZ0lpc2pUUlh1dWU3Z083MGNiT0V0Yjh3LUxDS19mMmpNQ1NueUI4Qm5WWjMyamR1SDBMNFZxeTkzb3NobnhjTkpYLVQwaE9n?oc=5",
       "tag": "MARKETS"
     }
   ],
   "earnings": [],
   "watch": [
-    "Risk snapshot at sweep: VIX 18.10, 10Y 5.20%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
-    "Highest-profile mover: WNW +75.96% on 20,492,090 volume — check its news catalyst before touching it.",
-    "Overnight risk headline: Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+    "Risk snapshot at sweep: VIX 17.69, 10Y 5.20%. Index futures feed unavailable — verify direction on your broker screen at 6:15.",
+    "Highest-profile mover: WNW +75.96% on 20,492,090 volume — check its news catalyst before touching it."
   ],
   "notes": "Cloud sweep (deterministic — no AI analysis this run). index futures quotes unavailable from the cloud feed this run feed failed (Yahoo Finance): HTTPError earnings calendar unavailable: ReadTimeout"
 };
